@@ -1,0 +1,4730 @@
+{
+  "data_file": "../data/MLNN_assignment_data_2026A.xlsx",
+  "seed": 701,
+  "records": 776,
+  "audit": {
+    "blanks_and_placeholders": {
+      "placeholder: ' missing '": {
+        "pregnancies": 0,
+        "glucose": 0,
+        "blood_pressure": 0,
+        "skin_thickness": 0,
+        "insulin": 0,
+        "bmi": 21,
+        "dpf": 0,
+        "age": 0
+      },
+      "placeholder: '-999'": {
+        "pregnancies": 0,
+        "glucose": 0,
+        "blood_pressure": 9,
+        "skin_thickness": 0,
+        "insulin": 0,
+        "bmi": 0,
+        "dpf": 0,
+        "age": 0
+      },
+      "placeholder: '? '": {
+        "pregnancies": 25,
+        "glucose": 0,
+        "blood_pressure": 0,
+        "skin_thickness": 0,
+        "insulin": 0,
+        "bmi": 0,
+        "dpf": 0,
+        "age": 0
+      },
+      "placeholder: '?'": {
+        "pregnancies": 0,
+        "glucose": 11,
+        "blood_pressure": 4,
+        "skin_thickness": 0,
+        "insulin": 0,
+        "bmi": 0,
+        "dpf": 0,
+        "age": 0
+      },
+      "placeholder: 'N/A'": {
+        "pregnancies": 0,
+        "glucose": 9,
+        "blood_pressure": 0,
+        "skin_thickness": 0,
+        "insulin": 47,
+        "bmi": 0,
+        "dpf": 0,
+        "age": 0
+      },
+      "placeholder: 'None'": {
+        "pregnancies": 0,
+        "glucose": 0,
+        "blood_pressure": 8,
+        "skin_thickness": 0,
+        "insulin": 0,
+        "bmi": 0,
+        "dpf": 0,
+        "age": 0
+      },
+      "placeholder: 'missing'": {
+        "pregnancies": 0,
+        "glucose": 8,
+        "blood_pressure": 0,
+        "skin_thickness": 0,
+        "insulin": 0,
+        "bmi": 0,
+        "dpf": 0,
+        "age": 0
+      },
+      "placeholder: 'n/a'": {
+        "pregnancies": 0,
+        "glucose": 0,
+        "blood_pressure": 9,
+        "skin_thickness": 0,
+        "insulin": 0,
+        "bmi": 0,
+        "dpf": 0,
+        "age": 0
+      },
+      "placeholder: 'null'": {
+        "pregnancies": 0,
+        "glucose": 6,
+        "blood_pressure": 0,
+        "skin_thickness": 0,
+        "insulin": 0,
+        "bmi": 0,
+        "dpf": 0,
+        "age": 0
+      },
+      "TOTAL": {
+        "pregnancies": 25,
+        "glucose": 34,
+        "blood_pressure": 30,
+        "skin_thickness": 0,
+        "insulin": 47,
+        "bmi": 21,
+        "dpf": 0,
+        "age": 0
+      }
+    },
+    "repairs": {
+      "repaired: comma decimal": {
+        "pregnancies": 0,
+        "glucose": 0,
+        "blood_pressure": 0,
+        "skin_thickness": 0,
+        "insulin": 0,
+        "bmi": 27,
+        "dpf": 82,
+        "age": 0
+      },
+      "repaired: quoted number": {
+        "pregnancies": 43,
+        "glucose": 0,
+        "blood_pressure": 0,
+        "skin_thickness": 0,
+        "insulin": 0,
+        "bmi": 0,
+        "dpf": 37,
+        "age": 0
+      },
+      "repaired: unit suffix": {
+        "pregnancies": 0,
+        "glucose": 66,
+        "blood_pressure": 67,
+        "skin_thickness": 0,
+        "insulin": 0,
+        "bmi": 58,
+        "dpf": 0,
+        "age": 0
+      },
+      "repaired: word number": {
+        "pregnancies": 0,
+        "glucose": 0,
+        "blood_pressure": 0,
+        "skin_thickness": 0,
+        "insulin": 16,
+        "bmi": 0,
+        "dpf": 0,
+        "age": 0
+      },
+      "TOTAL": {
+        "pregnancies": 43,
+        "glucose": 66,
+        "blood_pressure": 67,
+        "skin_thickness": 0,
+        "insulin": 16,
+        "bmi": 85,
+        "dpf": 119,
+        "age": 0
+      }
+    },
+    "cell_classes": {
+      "numeric as stored": {
+        "pregnancies": 708,
+        "glucose": 676,
+        "blood_pressure": 679,
+        "skin_thickness": 776,
+        "insulin": 713,
+        "bmi": 670,
+        "dpf": 657,
+        "age": 776
+      },
+      "placeholder": {
+        "pregnancies": 25,
+        "glucose": 34,
+        "blood_pressure": 30,
+        "skin_thickness": 0,
+        "insulin": 47,
+        "bmi": 21,
+        "dpf": 0,
+        "age": 0
+      },
+      "repaired": {
+        "pregnancies": 43,
+        "glucose": 66,
+        "blood_pressure": 67,
+        "skin_thickness": 0,
+        "insulin": 16,
+        "bmi": 85,
+        "dpf": 119,
+        "age": 0
+      }
+    },
+    "target_spellings": {
+      "int: 0": 292,
+      "int: 1": 158,
+      "str: '0'": 69,
+      "str: ' false '": 43,
+      "str: 'Negative'": 37,
+      "str: '1'": 37,
+      "str: 'Neg'": 34,
+      "str: 'No'": 30,
+      "str: 'Yes'": 25,
+      "str: ' true '": 18,
+      "str: 'Pos'": 17,
+      "str: 'Positive'": 16
+    }
+  },
+  "outcome_counts": {
+    "negative": 505,
+    "positive": 271,
+    "majority_baseline_share": 0.6507731958762887
+  },
+  "duplicate_groups": {
+    "groups": 768,
+    "rows_repeating_an_earlier_original_row": 8,
+    "groups_with_more_than_one_row": 8,
+    "largest_group": 2,
+    "info_rows_repeating_after_repair": 8
+  },
+  "cuts": {
+    "83/17": {
+      "test_share_of_all_records": 0.17,
+      "curve_share_of_development_part": 0.2,
+      "parts": {
+        "fit": {
+          "rows": 516,
+          "share": 0.6649484536082474,
+          "positive_rate": 0.36046511627906974
+        },
+        "curve": {
+          "rows": 129,
+          "share": 0.16623711340206185,
+          "positive_rate": 0.31007751937984496
+        },
+        "test": {
+          "rows": 131,
+          "share": 0.16881443298969073,
+          "positive_rate": 0.3435114503816794
+        }
+      }
+    },
+    "67/33": {
+      "test_share_of_all_records": 0.33,
+      "curve_share_of_development_part": 0.2,
+      "parts": {
+        "fit": {
+          "rows": 416,
+          "share": 0.5360824742268041,
+          "positive_rate": 0.3269230769230769
+        },
+        "curve": {
+          "rows": 105,
+          "share": 0.13530927835051546,
+          "positive_rate": 0.3619047619047619
+        },
+        "test": {
+          "rows": 255,
+          "share": 0.3286082474226804,
+          "positive_rate": 0.3803921568627451
+        }
+      }
+    }
+  },
+  "test_overlap_between_cuts": {
+    "records_in_both_test_parts": 131,
+    "83/17_test_rows": 131,
+    "67/33_test_rows": 255
+  },
+  "cv_folds": [
+    {
+      "cut": "83/17",
+      "fold": 1,
+      "train rows": 413,
+      "validation rows": 103,
+      "validation positive rate": 0.3592233009708738
+    },
+    {
+      "cut": "83/17",
+      "fold": 2,
+      "train rows": 413,
+      "validation rows": 103,
+      "validation positive rate": 0.3592233009708738
+    },
+    {
+      "cut": "83/17",
+      "fold": 3,
+      "train rows": 413,
+      "validation rows": 103,
+      "validation positive rate": 0.3592233009708738
+    },
+    {
+      "cut": "83/17",
+      "fold": 4,
+      "train rows": 413,
+      "validation rows": 103,
+      "validation positive rate": 0.3592233009708738
+    },
+    {
+      "cut": "83/17",
+      "fold": 5,
+      "train rows": 412,
+      "validation rows": 104,
+      "validation positive rate": 0.36538461538461536
+    },
+    {
+      "cut": "67/33",
+      "fold": 1,
+      "train rows": 333,
+      "validation rows": 83,
+      "validation positive rate": 0.3253012048192771
+    },
+    {
+      "cut": "67/33",
+      "fold": 2,
+      "train rows": 333,
+      "validation rows": 83,
+      "validation positive rate": 0.3253012048192771
+    },
+    {
+      "cut": "67/33",
+      "fold": 3,
+      "train rows": 332,
+      "validation rows": 84,
+      "validation positive rate": 0.3333333333333333
+    },
+    {
+      "cut": "67/33",
+      "fold": 4,
+      "train rows": 333,
+      "validation rows": 83,
+      "validation positive rate": 0.3253012048192771
+    },
+    {
+      "cut": "67/33",
+      "fold": 5,
+      "train rows": 333,
+      "validation rows": 83,
+      "validation positive rate": 0.3253012048192771
+    }
+  ],
+  "fixed_settings": {
+    "random_forest": {
+      "random_state": 701,
+      "n_jobs": 1,
+      "class_weight": null
+    },
+    "xgboost": {
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "n_jobs": 1,
+      "nthread": 1,
+      "random_state": 701
+    }
+  },
+  "searches": {
+    "83/17 RF tuned": {
+      "cut": "83/17",
+      "scoring": "f1",
+      "n_iter": 25,
+      "cv": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=701)",
+      "best_cv_f1": 0.6389699474636527,
+      "best_params": {
+        "criterion": "gini",
+        "max_depth": 12,
+        "max_features": "log2",
+        "max_samples": 0.8,
+        "min_samples_leaf": 1,
+        "min_samples_split": 12,
+        "n_estimators": 201
+      },
+      "candidates": [
+        {
+          "candidate": 0,
+          "params": {
+            "criterion": "log_loss",
+            "max_depth": 6,
+            "max_features": null,
+            "max_samples": 0.6,
+            "min_samples_leaf": 7,
+            "min_samples_split": 20,
+            "n_estimators": 406
+          },
+          "cv_f1_mean": 0.6205364129649504,
+          "cv_f1_sd": 0.06662481274295816,
+          "cv_f1_by_fold": [
+            0.5846153846153846,
+            0.6197183098591549,
+            0.6865671641791045,
+            0.5161290322580645,
+            0.6956521739130435
+          ],
+          "rank": 7
+        },
+        {
+          "candidate": 1,
+          "params": {
+            "criterion": "gini",
+            "max_depth": 4,
+            "max_features": "log2",
+            "max_samples": null,
+            "min_samples_leaf": 7,
+            "min_samples_split": 11,
+            "n_estimators": 459
+          },
+          "cv_f1_mean": 0.5929957552188704,
+          "cv_f1_sd": 0.08444735605294047,
+          "cv_f1_by_fold": [
+            0.5172413793103449,
+            0.5538461538461539,
+            0.6666666666666666,
+            0.5084745762711864,
+            0.71875
+          ],
+          "rank": 24
+        },
+        {
+          "candidate": 2,
+          "params": {
+            "criterion": "gini",
+            "max_depth": 10,
+            "max_features": null,
+            "max_samples": 0.6,
+            "min_samples_leaf": 8,
+            "min_samples_split": 2,
+            "n_estimators": 576
+          },
+          "cv_f1_mean": 0.6263898546795998,
+          "cv_f1_sd": 0.06934863086465004,
+          "cv_f1_by_fold": [
+            0.6031746031746031,
+            0.6111111111111112,
+            0.7058823529411765,
+            0.5161290322580645,
+            0.6956521739130435
+          ],
+          "rank": 3
+        },
+        {
+          "candidate": 3,
+          "params": {
+            "criterion": "gini",
+            "max_depth": 4,
+            "max_features": "sqrt",
+            "max_samples": 0.8,
+            "min_samples_leaf": 7,
+            "min_samples_split": 8,
+            "n_estimators": 266
+          },
+          "cv_f1_mean": 0.5926107408074621,
+          "cv_f1_sd": 0.06107405694063531,
+          "cv_f1_by_fold": [
+            0.5573770491803278,
+            0.5396825396825397,
+            0.6557377049180327,
+            0.5333333333333333,
+            0.676923076923077
+          ],
+          "rank": 25
+        },
+        {
+          "candidate": 4,
+          "params": {
+            "criterion": "entropy",
+            "max_depth": 6,
+            "max_features": null,
+            "max_samples": 0.8,
+            "min_samples_leaf": 3,
+            "min_samples_split": 18,
+            "n_estimators": 632
+          },
+          "cv_f1_mean": 0.6032346053175368,
+          "cv_f1_sd": 0.07196686628122184,
+          "cv_f1_by_fold": [
+            0.5714285714285714,
+            0.6,
+            0.6470588235294118,
+            0.4918032786885246,
+            0.7058823529411765
+          ],
+          "rank": 20
+        },
+        {
+          "candidate": 5,
+          "params": {
+            "criterion": "entropy",
+            "max_depth": 5,
+            "max_features": "sqrt",
+            "max_samples": 0.6,
+            "min_samples_leaf": 1,
+            "min_samples_split": 6,
+            "n_estimators": 624
+          },
+          "cv_f1_mean": 0.6206574786847603,
+          "cv_f1_sd": 0.07084603121827936,
+          "cv_f1_by_fold": [
+            0.5901639344262295,
+            0.5846153846153846,
+            0.6875,
+            0.5245901639344263,
+            0.7164179104477612
+          ],
+          "rank": 6
+        },
+        {
+          "candidate": 6,
+          "params": {
+            "criterion": "log_loss",
+            "max_depth": 4,
+            "max_features": "sqrt",
+            "max_samples": 0.6,
+            "min_samples_leaf": 3,
+            "min_samples_split": 2,
+            "n_estimators": 517
+          },
+          "cv_f1_mean": 0.6069217029150344,
+          "cv_f1_sd": 0.06390415056913018,
+          "cv_f1_by_fold": [
+            0.5423728813559322,
+            0.5714285714285714,
+            0.6557377049180327,
+            0.5573770491803278,
+            0.7076923076923077
+          ],
+          "rank": 19
+        },
+        {
+          "candidate": 7,
+          "params": {
+            "criterion": "log_loss",
+            "max_depth": 12,
+            "max_features": 0.8,
+            "max_samples": 0.6,
+            "min_samples_leaf": 1,
+            "min_samples_split": 6,
+            "n_estimators": 252
+          },
+          "cv_f1_mean": 0.6020030505662917,
+          "cv_f1_sd": 0.062434852963735125,
+          "cv_f1_by_fold": [
+            0.5573770491803278,
+            0.6111111111111112,
+            0.6575342465753424,
+            0.5079365079365079,
+            0.676056338028169
+          ],
+          "rank": 21
+        },
+        {
+          "candidate": 8,
+          "params": {
+            "criterion": "gini",
+            "max_depth": 8,
+            "max_features": 0.8,
+            "max_samples": 0.8,
+            "min_samples_leaf": 5,
+            "min_samples_split": 2,
+            "n_estimators": 221
+          },
+          "cv_f1_mean": 0.6111022016314247,
+          "cv_f1_sd": 0.07430022152722955,
+          "cv_f1_by_fold": [
+            0.5625,
+            0.6388888888888888,
+            0.6666666666666666,
+            0.4918032786885246,
+            0.6956521739130435
+          ],
+          "rank": 14
+        },
+        {
+          "candidate": 9,
+          "params": {
+            "criterion": "log_loss",
+            "max_depth": 5,
+            "max_features": null,
+            "max_samples": null,
+            "min_samples_leaf": 6,
+            "min_samples_split": 4,
+            "n_estimators": 214
+          },
+          "cv_f1_mean": 0.6166865079365079,
+          "cv_f1_sd": 0.06756831924193575,
+          "cv_f1_by_fold": [
+            0.59375,
+            0.6285714285714286,
+            0.6666666666666666,
+            0.5,
+            0.6944444444444444
+          ],
+          "rank": 10
+        },
+        {
+          "candidate": 10,
+          "params": {
+            "criterion": "gini",
+            "max_depth": 10,
+            "max_features": "log2",
+            "max_samples": 0.8,
+            "min_samples_leaf": 3,
+            "min_samples_split": 9,
+            "n_estimators": 793
+          },
+          "cv_f1_mean": 0.6313047223380065,
+          "cv_f1_sd": 0.05431237206916059,
+          "cv_f1_by_fold": [
+            0.625,
+            0.6197183098591549,
+            0.6764705882352942,
+            0.5396825396825397,
+            0.6956521739130435
+          ],
+          "rank": 2
+        },
+        {
+          "candidate": 11,
+          "params": {
+            "criterion": "log_loss",
+            "max_depth": 5,
+            "max_features": 0.5,
+            "max_samples": 0.8,
+            "min_samples_leaf": 5,
+            "min_samples_split": 6,
+            "n_estimators": 733
+          },
+          "cv_f1_mean": 0.616169573890162,
+          "cv_f1_sd": 0.06720787211753397,
+          "cv_f1_by_fold": [
+            0.59375,
+            0.5757575757575758,
+            0.6363636363636364,
+            0.5396825396825397,
+            0.7352941176470589
+          ],
+          "rank": 11
+        },
+        {
+          "candidate": 12,
+          "params": {
+            "criterion": "entropy",
+            "max_depth": 4,
+            "max_features": 0.5,
+            "max_samples": null,
+            "min_samples_leaf": 2,
+            "min_samples_split": 6,
+            "n_estimators": 772
+          },
+          "cv_f1_mean": 0.6134145362833887,
+          "cv_f1_sd": 0.06540586907392508,
+          "cv_f1_by_fold": [
+            0.625,
+            0.5538461538461539,
+            0.6666666666666666,
+            0.5245901639344263,
+            0.696969696969697
+          ],
+          "rank": 13
+        },
+        {
+          "candidate": 13,
+          "params": {
+            "criterion": "log_loss",
+            "max_depth": 5,
+            "max_features": 0.8,
+            "max_samples": 0.8,
+            "min_samples_leaf": 7,
+            "min_samples_split": 8,
+            "n_estimators": 376
+          },
+          "cv_f1_mean": 0.616830543692887,
+          "cv_f1_sd": 0.07502845409166266,
+          "cv_f1_by_fold": [
+            0.59375,
+            0.6176470588235294,
+            0.6666666666666666,
+            0.4918032786885246,
+            0.7142857142857143
+          ],
+          "rank": 9
+        },
+        {
+          "candidate": 14,
+          "params": {
+            "criterion": "gini",
+            "max_depth": 10,
+            "max_features": null,
+            "max_samples": 0.8,
+            "min_samples_leaf": 8,
+            "min_samples_split": 18,
+            "n_estimators": 299
+          },
+          "cv_f1_mean": 0.614902610148049,
+          "cv_f1_sd": 0.06763906173888752,
+          "cv_f1_by_fold": [
+            0.5846153846153846,
+            0.5915492957746479,
+            0.6865671641791045,
+            0.5161290322580645,
+            0.6956521739130435
+          ],
+          "rank": 12
+        },
+        {
+          "candidate": 15,
+          "params": {
+            "criterion": "gini",
+            "max_depth": 12,
+            "max_features": "log2",
+            "max_samples": 0.8,
+            "min_samples_leaf": 1,
+            "min_samples_split": 12,
+            "n_estimators": 201
+          },
+          "cv_f1_mean": 0.6389699474636527,
+          "cv_f1_sd": 0.07295615330261113,
+          "cv_f1_by_fold": [
+            0.6153846153846154,
+            0.6086956521739131,
+            0.704225352112676,
+            0.53125,
+            0.7352941176470589
+          ],
+          "rank": 1
+        },
+        {
+          "candidate": 16,
+          "params": {
+            "criterion": "log_loss",
+            "max_depth": 4,
+            "max_features": 0.8,
+            "max_samples": 0.8,
+            "min_samples_leaf": 10,
+            "min_samples_split": 15,
+            "n_estimators": 715
+          },
+          "cv_f1_mean": 0.6107083841180336,
+          "cv_f1_sd": 0.06592589467996858,
+          "cv_f1_by_fold": [
+            0.5806451612903226,
+            0.5757575757575758,
+            0.6666666666666666,
+            0.5245901639344263,
+            0.7058823529411765
+          ],
+          "rank": 15
+        },
+        {
+          "candidate": 17,
+          "params": {
+            "criterion": "gini",
+            "max_depth": 5,
+            "max_features": 0.8,
+            "max_samples": 0.8,
+            "min_samples_leaf": 2,
+            "min_samples_split": 6,
+            "n_estimators": 725
+          },
+          "cv_f1_mean": 0.6100457843345983,
+          "cv_f1_sd": 0.08656579448647399,
+          "cv_f1_by_fold": [
+            0.5625,
+            0.5757575757575758,
+            0.7058823529411765,
+            0.4918032786885246,
+            0.7142857142857143
+          ],
+          "rank": 16
+        },
+        {
+          "candidate": 18,
+          "params": {
+            "criterion": "log_loss",
+            "max_depth": 12,
+            "max_features": "sqrt",
+            "max_samples": 0.8,
+            "min_samples_leaf": 10,
+            "min_samples_split": 2,
+            "n_estimators": 509
+          },
+          "cv_f1_mean": 0.6239915639915641,
+          "cv_f1_sd": 0.06468361369934413,
+          "cv_f1_by_fold": [
+            0.5666666666666667,
+            0.5757575757575758,
+            0.6984126984126984,
+            0.5714285714285714,
+            0.7076923076923077
+          ],
+          "rank": 5
+        },
+        {
+          "candidate": 19,
+          "params": {
+            "criterion": "gini",
+            "max_depth": 6,
+            "max_features": 0.8,
+            "max_samples": null,
+            "min_samples_leaf": 3,
+            "min_samples_split": 10,
+            "n_estimators": 636
+          },
+          "cv_f1_mean": 0.6014295503948539,
+          "cv_f1_sd": 0.07782560322075638,
+          "cv_f1_by_fold": [
+            0.5625,
+            0.5797101449275363,
+            0.6567164179104478,
+            0.4918032786885246,
+            0.7164179104477612
+          ],
+          "rank": 22
+        },
+        {
+          "candidate": 20,
+          "params": {
+            "criterion": "log_loss",
+            "max_depth": 4,
+            "max_features": 0.8,
+            "max_samples": 0.6,
+            "min_samples_leaf": 8,
+            "min_samples_split": 14,
+            "n_estimators": 258
+          },
+          "cv_f1_mean": 0.6199222161983073,
+          "cv_f1_sd": 0.0721727984917071,
+          "cv_f1_by_fold": [
+            0.5806451612903226,
+            0.6176470588235294,
+            0.6875,
+            0.5079365079365079,
+            0.7058823529411765
+          ],
+          "rank": 8
+        },
+        {
+          "candidate": 21,
+          "params": {
+            "criterion": "gini",
+            "max_depth": 4,
+            "max_features": "log2",
+            "max_samples": 0.8,
+            "min_samples_leaf": 9,
+            "min_samples_split": 4,
+            "n_estimators": 695
+          },
+          "cv_f1_mean": 0.5961416344160833,
+          "cv_f1_sd": 0.06381085255329644,
+          "cv_f1_by_fold": [
+            0.5172413793103449,
+            0.5625,
+            0.6666666666666666,
+            0.5573770491803278,
+            0.676923076923077
+          ],
+          "rank": 23
+        },
+        {
+          "candidate": 22,
+          "params": {
+            "criterion": "log_loss",
+            "max_depth": 10,
+            "max_features": 0.8,
+            "max_samples": null,
+            "min_samples_leaf": 3,
+            "min_samples_split": 6,
+            "n_estimators": 651
+          },
+          "cv_f1_mean": 0.6071778644842025,
+          "cv_f1_sd": 0.06737048188347991,
+          "cv_f1_by_fold": [
+            0.59375,
+            0.5915492957746479,
+            0.647887323943662,
+            0.5,
+            0.7027027027027027
+          ],
+          "rank": 18
+        },
+        {
+          "candidate": 23,
+          "params": {
+            "criterion": "gini",
+            "max_depth": 8,
+            "max_features": "log2",
+            "max_samples": 0.8,
+            "min_samples_leaf": 10,
+            "min_samples_split": 16,
+            "n_estimators": 215
+          },
+          "cv_f1_mean": 0.6242251289859548,
+          "cv_f1_sd": 0.05550515884512753,
+          "cv_f1_by_fold": [
+            0.6031746031746031,
+            0.5970149253731343,
+            0.6666666666666666,
+            0.5483870967741935,
+            0.7058823529411765
+          ],
+          "rank": 4
+        },
+        {
+          "candidate": 24,
+          "params": {
+            "criterion": "gini",
+            "max_depth": 5,
+            "max_features": null,
+            "max_samples": 0.6,
+            "min_samples_leaf": 1,
+            "min_samples_split": 4,
+            "n_estimators": 787
+          },
+          "cv_f1_mean": 0.6084828853137834,
+          "cv_f1_sd": 0.08618227938812167,
+          "cv_f1_by_fold": [
+            0.59375,
+            0.6086956521739131,
+            0.6666666666666666,
+            0.45901639344262296,
+            0.7142857142857143
+          ],
+          "rank": 17
+        }
+      ]
+    },
+    "83/17 XGB tuned": {
+      "cut": "83/17",
+      "scoring": "f1",
+      "n_iter": 25,
+      "cv": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=701)",
+      "best_cv_f1": 0.6441920567695215,
+      "best_params": {
+        "colsample_bytree": 0.7032314694286762,
+        "gamma": 0.9669703427654042,
+        "learning_rate": 0.014815291961726667,
+        "max_depth": 8,
+        "min_child_weight": 8.565810076915604,
+        "n_estimators": 558,
+        "reg_alpha": 0.7074175265925507,
+        "reg_lambda": 0.6445292819898173,
+        "subsample": 0.7918851907267654
+      },
+      "candidates": [
+        {
+          "candidate": 0,
+          "params": {
+            "colsample_bytree": 0.6480576985542362,
+            "gamma": 3.1452467459628903,
+            "learning_rate": 0.029647310385959535,
+            "max_depth": 2,
+            "min_child_weight": 0.820799553979839,
+            "n_estimators": 317,
+            "reg_alpha": 0.5513551778347268,
+            "reg_lambda": 0.512772019891637,
+            "subsample": 0.7995472506765591
+          },
+          "cv_f1_mean": 0.629702441770753,
+          "cv_f1_sd": 0.08323938620647478,
+          "cv_f1_by_fold": [
+            0.6461538461538462,
+            0.6285714285714286,
+            0.6470588235294118,
+            0.4838709677419355,
+            0.7428571428571429
+          ],
+          "rank": 8
+        },
+        {
+          "candidate": 1,
+          "params": {
+            "colsample_bytree": 0.7914474125447378,
+            "gamma": 1.545847047783756,
+            "learning_rate": 0.016058864307411845,
+            "max_depth": 5,
+            "min_child_weight": 2.2180345726235116,
+            "n_estimators": 330,
+            "reg_alpha": 0.0017482906812651842,
+            "reg_lambda": 8.55236139212442,
+            "subsample": 0.6127009675143565
+          },
+          "cv_f1_mean": 0.6362639727252404,
+          "cv_f1_sd": 0.06293367777248503,
+          "cv_f1_by_fold": [
+            0.59375,
+            0.647887323943662,
+            0.6857142857142857,
+            0.5396825396825397,
+            0.7142857142857143
+          ],
+          "rank": 5
+        },
+        {
+          "candidate": 2,
+          "params": {
+            "colsample_bytree": 0.6530990478280929,
+            "gamma": 1.6272422091327798,
+            "learning_rate": 0.27281857758419226,
+            "max_depth": 5,
+            "min_child_weight": 1.6643867644861794,
+            "n_estimators": 539,
+            "reg_alpha": 0.006706778389886215,
+            "reg_lambda": 0.8191124243858484,
+            "subsample": 0.6424366314816424
+          },
+          "cv_f1_mean": 0.5734755529973941,
+          "cv_f1_sd": 0.038558342930021035,
+          "cv_f1_by_fold": [
+            0.5161290322580645,
+            0.631578947368421,
+            0.5822784810126582,
+            0.5507246376811594,
+            0.5866666666666667
+          ],
+          "rank": 25
+        },
+        {
+          "candidate": 3,
+          "params": {
+            "colsample_bytree": 0.9167040009882764,
+            "gamma": 4.84773498813465,
+            "learning_rate": 0.2796185446910636,
+            "max_depth": 2,
+            "min_child_weight": 0.5386484892253359,
+            "n_estimators": 305,
+            "reg_alpha": 0.019840976258091888,
+            "reg_lambda": 1.2514307460901242,
+            "subsample": 0.6297173095110116
+          },
+          "cv_f1_mean": 0.6112907137024444,
+          "cv_f1_sd": 0.06003768582316804,
+          "cv_f1_by_fold": [
+            0.5454545454545454,
+            0.6666666666666666,
+            0.6197183098591549,
+            0.5396825396825397,
+            0.684931506849315
+          ],
+          "rank": 19
+        },
+        {
+          "candidate": 4,
+          "params": {
+            "colsample_bytree": 0.8238047298142308,
+            "gamma": 3.8403769671683614,
+            "learning_rate": 0.17812780181430646,
+            "max_depth": 7,
+            "min_child_weight": 7.35637846380051,
+            "n_estimators": 260,
+            "reg_alpha": 0.0021524752648168504,
+            "reg_lambda": 0.23362448614098702,
+            "subsample": 0.8466822666806508
+          },
+          "cv_f1_mean": 0.6237301158033424,
+          "cv_f1_sd": 0.08379913705898714,
+          "cv_f1_by_fold": [
+            0.5454545454545454,
+            0.6842105263157895,
+            0.6956521739130435,
+            0.5,
+            0.6933333333333334
+          ],
+          "rank": 12
+        },
+        {
+          "candidate": 5,
+          "params": {
+            "colsample_bytree": 0.9231003677070105,
+            "gamma": 3.9617869374334536,
+            "learning_rate": 0.05078802571658081,
+            "max_depth": 5,
+            "min_child_weight": 8.04576907348018,
+            "n_estimators": 356,
+            "reg_alpha": 0.5196157220658875,
+            "reg_lambda": 0.4537283597639745,
+            "subsample": 0.8684366392406286
+          },
+          "cv_f1_mean": 0.6185098917076018,
+          "cv_f1_sd": 0.07193115541743995,
+          "cv_f1_by_fold": [
+            0.5846153846153846,
+            0.6388888888888888,
+            0.6567164179104478,
+            0.5,
+            0.7123287671232876
+          ],
+          "rank": 14
+        },
+        {
+          "candidate": 6,
+          "params": {
+            "colsample_bytree": 0.6725704313075127,
+            "gamma": 2.4226152980565816,
+            "learning_rate": 0.0883582872344214,
+            "max_depth": 6,
+            "min_child_weight": 7.67874799473482,
+            "n_estimators": 213,
+            "reg_alpha": 0.0031855132325721734,
+            "reg_lambda": 2.457577276239513,
+            "subsample": 0.6633473054585775
+          },
+          "cv_f1_mean": 0.628272999831219,
+          "cv_f1_sd": 0.06161574011807737,
+          "cv_f1_by_fold": [
+            0.5846153846153846,
+            0.6575342465753424,
+            0.6666666666666666,
+            0.53125,
+            0.7012987012987013
+          ],
+          "rank": 10
+        },
+        {
+          "candidate": 7,
+          "params": {
+            "colsample_bytree": 0.6466328808178138,
+            "gamma": 0.5059177472888626,
+            "learning_rate": 0.05739141054638264,
+            "max_depth": 8,
+            "min_child_weight": 1.4680943695560789,
+            "n_estimators": 121,
+            "reg_alpha": 0.5885914800687757,
+            "reg_lambda": 0.6042143737165206,
+            "subsample": 0.9354362784908807
+          },
+          "cv_f1_mean": 0.6008886879730466,
+          "cv_f1_sd": 0.05499294930289701,
+          "cv_f1_by_fold": [
+            0.5846153846153846,
+            0.6197183098591549,
+            0.6176470588235294,
+            0.5074626865671642,
+            0.675
+          ],
+          "rank": 23
+        },
+        {
+          "candidate": 8,
+          "params": {
+            "colsample_bytree": 0.7048871042552936,
+            "gamma": 1.166300498176132,
+            "learning_rate": 0.02481275596575479,
+            "max_depth": 6,
+            "min_child_weight": 0.9351140585636186,
+            "n_estimators": 450,
+            "reg_alpha": 0.12124811049491234,
+            "reg_lambda": 5.66834791007376,
+            "subsample": 0.8459762598119852
+          },
+          "cv_f1_mean": 0.6254461898297515,
+          "cv_f1_sd": 0.062009127047465674,
+          "cv_f1_by_fold": [
+            0.6031746031746031,
+            0.6486486486486487,
+            0.684931506849315,
+            0.5151515151515151,
+            0.6753246753246753
+          ],
+          "rank": 11
+        },
+        {
+          "candidate": 9,
+          "params": {
+            "colsample_bytree": 0.7483286070263788,
+            "gamma": 1.5643138080875207,
+            "learning_rate": 0.022045171516394797,
+            "max_depth": 4,
+            "min_child_weight": 3.9196730503490693,
+            "n_estimators": 199,
+            "reg_alpha": 0.0011642411155949382,
+            "reg_lambda": 0.18963237672987573,
+            "subsample": 0.8251659840172174
+          },
+          "cv_f1_mean": 0.6161530645741171,
+          "cv_f1_sd": 0.07374670019035456,
+          "cv_f1_by_fold": [
+            0.5714285714285714,
+            0.6756756756756757,
+            0.6571428571428571,
+            0.49230769230769234,
+            0.6842105263157895
+          ],
+          "rank": 16
+        },
+        {
+          "candidate": 10,
+          "params": {
+            "colsample_bytree": 0.9978806321110305,
+            "gamma": 2.50737787455579,
+            "learning_rate": 0.012172069997188454,
+            "max_depth": 7,
+            "min_child_weight": 3.5335147463598133,
+            "n_estimators": 221,
+            "reg_alpha": 0.0028334291696003695,
+            "reg_lambda": 0.47833186496419444,
+            "subsample": 0.7746947292527966
+          },
+          "cv_f1_mean": 0.6074284621757695,
+          "cv_f1_sd": 0.0657161982442006,
+          "cv_f1_by_fold": [
+            0.5846153846153846,
+            0.6,
+            0.6764705882352942,
+            0.5,
+            0.676056338028169
+          ],
+          "rank": 21
+        },
+        {
+          "candidate": 11,
+          "params": {
+            "colsample_bytree": 0.7979969542344457,
+            "gamma": 2.7603169855908023,
+            "learning_rate": 0.019985221997307116,
+            "max_depth": 4,
+            "min_child_weight": 4.468146265507289,
+            "n_estimators": 435,
+            "reg_alpha": 0.003076496277337879,
+            "reg_lambda": 0.13415030087099886,
+            "subsample": 0.9615699696264655
+          },
+          "cv_f1_mean": 0.6150442046216693,
+          "cv_f1_sd": 0.07152586898140331,
+          "cv_f1_by_fold": [
+            0.5757575757575758,
+            0.6285714285714286,
+            0.6666666666666666,
+            0.5,
+            0.704225352112676
+          ],
+          "rank": 18
+        },
+        {
+          "candidate": 12,
+          "params": {
+            "colsample_bytree": 0.8514717385254359,
+            "gamma": 1.6150765457888454,
+            "learning_rate": 0.015204138828987515,
+            "max_depth": 5,
+            "min_child_weight": 0.8821682563981231,
+            "n_estimators": 140,
+            "reg_alpha": 0.8909713215945396,
+            "reg_lambda": 1.2632473833279718,
+            "subsample": 0.8818422051884585
+          },
+          "cv_f1_mean": 0.6050610821769374,
+          "cv_f1_sd": 0.0765018748645195,
+          "cv_f1_by_fold": [
+            0.5625,
+            0.6,
+            0.6567164179104478,
+            0.4918032786885246,
+            0.7142857142857143
+          ],
+          "rank": 22
+        },
+        {
+          "candidate": 13,
+          "params": {
+            "colsample_bytree": 0.731908822850681,
+            "gamma": 3.631606143116393,
+            "learning_rate": 0.0911543787234024,
+            "max_depth": 8,
+            "min_child_weight": 1.246985497303663,
+            "n_estimators": 595,
+            "reg_alpha": 0.005079566551801352,
+            "reg_lambda": 1.2297917143648323,
+            "subsample": 0.7031737611236031
+          },
+          "cv_f1_mean": 0.6427582311944244,
+          "cv_f1_sd": 0.06604802309595886,
+          "cv_f1_by_fold": [
+            0.5625,
+            0.6933333333333334,
+            0.684931506849315,
+            0.5625,
+            0.7105263157894737
+          ],
+          "rank": 2
+        },
+        {
+          "candidate": 14,
+          "params": {
+            "colsample_bytree": 0.8565781067637572,
+            "gamma": 3.7914089003805356,
+            "learning_rate": 0.09143428233811172,
+            "max_depth": 6,
+            "min_child_weight": 0.5836349263895095,
+            "n_estimators": 115,
+            "reg_alpha": 0.029929809034543182,
+            "reg_lambda": 0.891101167066115,
+            "subsample": 0.6105752083688808
+          },
+          "cv_f1_mean": 0.6317536420961078,
+          "cv_f1_sd": 0.07444339652502507,
+          "cv_f1_by_fold": [
+            0.625,
+            0.6575342465753424,
+            0.6285714285714286,
+            0.5079365079365079,
+            0.7397260273972602
+          ],
+          "rank": 7
+        },
+        {
+          "candidate": 15,
+          "params": {
+            "colsample_bytree": 0.654694917443869,
+            "gamma": 0.5978400411473078,
+            "learning_rate": 0.2779989244636475,
+            "max_depth": 7,
+            "min_child_weight": 2.0495562319829825,
+            "n_estimators": 251,
+            "reg_alpha": 0.0014555267527155478,
+            "reg_lambda": 7.960950211419152,
+            "subsample": 0.8359342501374583
+          },
+          "cv_f1_mean": 0.6105483358433175,
+          "cv_f1_sd": 0.05582165182628232,
+          "cv_f1_by_fold": [
+            0.5245901639344263,
+            0.6578947368421053,
+            0.6486486486486487,
+            0.5633802816901409,
+            0.6582278481012658
+          ],
+          "rank": 20
+        },
+        {
+          "candidate": 16,
+          "params": {
+            "colsample_bytree": 0.8883568595534119,
+            "gamma": 2.337868632522098,
+            "learning_rate": 0.017594622317404066,
+            "max_depth": 4,
+            "min_child_weight": 1.6712721904522043,
+            "n_estimators": 288,
+            "reg_alpha": 0.18530667984363589,
+            "reg_lambda": 5.231782808759453,
+            "subsample": 0.7392997909625229
+          },
+          "cv_f1_mean": 0.6348770710630294,
+          "cv_f1_sd": 0.09161662714192284,
+          "cv_f1_by_fold": [
+            0.6060606060606061,
+            0.6285714285714286,
+            0.7058823529411765,
+            0.4838709677419355,
+            0.75
+          ],
+          "rank": 6
+        },
+        {
+          "candidate": 17,
+          "params": {
+            "colsample_bytree": 0.6798773787289837,
+            "gamma": 0.13407859924568777,
+            "learning_rate": 0.019691965270484713,
+            "max_depth": 3,
+            "min_child_weight": 0.5125332111373432,
+            "n_estimators": 396,
+            "reg_alpha": 0.009213724622317558,
+            "reg_lambda": 0.8589858033084389,
+            "subsample": 0.7611456354129011
+          },
+          "cv_f1_mean": 0.6183576707247134,
+          "cv_f1_sd": 0.06030815940179157,
+          "cv_f1_by_fold": [
+            0.5625,
+            0.6666666666666666,
+            0.6575342465753424,
+            0.5294117647058824,
+            0.6756756756756757
+          ],
+          "rank": 15
+        },
+        {
+          "candidate": 18,
+          "params": {
+            "colsample_bytree": 0.7464021599488925,
+            "gamma": 0.35242379720071604,
+            "learning_rate": 0.17052558865489548,
+            "max_depth": 3,
+            "min_child_weight": 3.736401924766357,
+            "n_estimators": 315,
+            "reg_alpha": 0.0014232548911259318,
+            "reg_lambda": 8.561466683843742,
+            "subsample": 0.6526177178742002
+          },
+          "cv_f1_mean": 0.6154824097516944,
+          "cv_f1_sd": 0.06149217148822726,
+          "cv_f1_by_fold": [
+            0.5161290322580645,
+            0.6933333333333334,
+            0.6388888888888888,
+            0.5797101449275363,
+            0.6493506493506493
+          ],
+          "rank": 17
+        },
+        {
+          "candidate": 19,
+          "params": {
+            "colsample_bytree": 0.6661657105344482,
+            "gamma": 2.710873119940688,
+            "learning_rate": 0.06620529804268874,
+            "max_depth": 5,
+            "min_child_weight": 1.8098026800594513,
+            "n_estimators": 143,
+            "reg_alpha": 0.00286470731197508,
+            "reg_lambda": 0.24038637796872586,
+            "subsample": 0.807256519261057
+          },
+          "cv_f1_mean": 0.6283334245715675,
+          "cv_f1_sd": 0.06421456408941763,
+          "cv_f1_by_fold": [
+            0.5901639344262295,
+            0.6575342465753424,
+            0.6666666666666666,
+            0.5230769230769231,
+            0.704225352112676
+          ],
+          "rank": 9
+        },
+        {
+          "candidate": 20,
+          "params": {
+            "colsample_bytree": 0.8650602505016002,
+            "gamma": 3.2452075046692657,
+            "learning_rate": 0.0786888340295058,
+            "max_depth": 3,
+            "min_child_weight": 5.673371668024405,
+            "n_estimators": 513,
+            "reg_alpha": 0.01974047389617529,
+            "reg_lambda": 0.2845418524882742,
+            "subsample": 0.7456213320782368
+          },
+          "cv_f1_mean": 0.6376086576869231,
+          "cv_f1_sd": 0.07302729185714138,
+          "cv_f1_by_fold": [
+            0.5901639344262295,
+            0.6933333333333334,
+            0.6857142857142857,
+            0.5161290322580645,
+            0.7027027027027027
+          ],
+          "rank": 3
+        },
+        {
+          "candidate": 21,
+          "params": {
+            "colsample_bytree": 0.9885193732351416,
+            "gamma": 4.388249212549347,
+            "learning_rate": 0.04202789996128965,
+            "max_depth": 3,
+            "min_child_weight": 6.278785801346781,
+            "n_estimators": 512,
+            "reg_alpha": 0.006288898108591733,
+            "reg_lambda": 0.6722933121940805,
+            "subsample": 0.8272594084407371
+          },
+          "cv_f1_mean": 0.6368940965112746,
+          "cv_f1_sd": 0.08700531821008295,
+          "cv_f1_by_fold": [
+            0.6470588235294118,
+            0.6,
+            0.7058823529411765,
+            0.4918032786885246,
+            0.7397260273972602
+          ],
+          "rank": 4
+        },
+        {
+          "candidate": 22,
+          "params": {
+            "colsample_bytree": 0.7032314694286762,
+            "gamma": 0.9669703427654042,
+            "learning_rate": 0.014815291961726667,
+            "max_depth": 8,
+            "min_child_weight": 8.565810076915604,
+            "n_estimators": 558,
+            "reg_alpha": 0.7074175265925507,
+            "reg_lambda": 0.6445292819898173,
+            "subsample": 0.7918851907267654
+          },
+          "cv_f1_mean": 0.6441920567695215,
+          "cv_f1_sd": 0.06637064441844856,
+          "cv_f1_by_fold": [
+            0.625,
+            0.6753246753246753,
+            0.704225352112676,
+            0.5230769230769231,
+            0.6933333333333334
+          ],
+          "rank": 1
+        },
+        {
+          "candidate": 23,
+          "params": {
+            "colsample_bytree": 0.8657541403376177,
+            "gamma": 0.9698464416462277,
+            "learning_rate": 0.10268113524001563,
+            "max_depth": 7,
+            "min_child_weight": 1.1477200030393464,
+            "n_estimators": 222,
+            "reg_alpha": 0.04894582607044077,
+            "reg_lambda": 0.14364243145872801,
+            "subsample": 0.6418546828590533
+          },
+          "cv_f1_mean": 0.5930161926098735,
+          "cv_f1_sd": 0.07880885560517535,
+          "cv_f1_by_fold": [
+            0.4918032786885246,
+            0.6842105263157895,
+            0.6233766233766234,
+            0.5074626865671642,
+            0.6582278481012658
+          ],
+          "rank": 24
+        },
+        {
+          "candidate": 24,
+          "params": {
+            "colsample_bytree": 0.7747011410731509,
+            "gamma": 2.9087207953877376,
+            "learning_rate": 0.010601796094075416,
+            "max_depth": 3,
+            "min_child_weight": 7.571787700275163,
+            "n_estimators": 575,
+            "reg_alpha": 0.02885216362925592,
+            "reg_lambda": 2.6728241130668615,
+            "subsample": 0.9010939396384833
+          },
+          "cv_f1_mean": 0.6187886496306316,
+          "cv_f1_sd": 0.07810484133623981,
+          "cv_f1_by_fold": [
+            0.5846153846153846,
+            0.6176470588235294,
+            0.6956521739130435,
+            0.4918032786885246,
+            0.704225352112676
+          ],
+          "rank": 13
+        }
+      ]
+    },
+    "67/33 RF tuned": {
+      "cut": "67/33",
+      "scoring": "f1",
+      "n_iter": 25,
+      "cv": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=701)",
+      "best_cv_f1": 0.6404863667234488,
+      "best_params": {
+        "criterion": "entropy",
+        "max_depth": 4,
+        "max_features": 0.5,
+        "max_samples": null,
+        "min_samples_leaf": 2,
+        "min_samples_split": 6,
+        "n_estimators": 772
+      },
+      "candidates": [
+        {
+          "candidate": 0,
+          "params": {
+            "criterion": "log_loss",
+            "max_depth": 6,
+            "max_features": null,
+            "max_samples": 0.6,
+            "min_samples_leaf": 7,
+            "min_samples_split": 20,
+            "n_estimators": 406
+          },
+          "cv_f1_mean": 0.6094147627109769,
+          "cv_f1_sd": 0.0713676565851758,
+          "cv_f1_by_fold": [
+            0.6086956521739131,
+            0.6382978723404256,
+            0.5660377358490566,
+            0.723404255319149,
+            0.5106382978723404
+          ],
+          "rank": 16
+        },
+        {
+          "candidate": 1,
+          "params": {
+            "criterion": "gini",
+            "max_depth": 4,
+            "max_features": "log2",
+            "max_samples": null,
+            "min_samples_leaf": 7,
+            "min_samples_split": 11,
+            "n_estimators": 459
+          },
+          "cv_f1_mean": 0.5999022171956364,
+          "cv_f1_sd": 0.05478813087668117,
+          "cv_f1_by_fold": [
+            0.6190476190476191,
+            0.6808510638297872,
+            0.5833333333333334,
+            0.6046511627906976,
+            0.5116279069767442
+          ],
+          "rank": 22
+        },
+        {
+          "candidate": 2,
+          "params": {
+            "criterion": "gini",
+            "max_depth": 10,
+            "max_features": null,
+            "max_samples": 0.6,
+            "min_samples_leaf": 8,
+            "min_samples_split": 2,
+            "n_estimators": 576
+          },
+          "cv_f1_mean": 0.6161040189125295,
+          "cv_f1_sd": 0.0641453292452086,
+          "cv_f1_by_fold": [
+            0.625,
+            0.6382978723404256,
+            0.5555555555555556,
+            0.72,
+            0.5416666666666666
+          ],
+          "rank": 12
+        },
+        {
+          "candidate": 3,
+          "params": {
+            "criterion": "gini",
+            "max_depth": 4,
+            "max_features": "sqrt",
+            "max_samples": 0.8,
+            "min_samples_leaf": 7,
+            "min_samples_split": 8,
+            "n_estimators": 266
+          },
+          "cv_f1_mean": 0.6103371497451053,
+          "cv_f1_sd": 0.053686318229446396,
+          "cv_f1_by_fold": [
+            0.6190476190476191,
+            0.6521739130434783,
+            0.5531914893617021,
+            0.6818181818181818,
+            0.5454545454545454
+          ],
+          "rank": 15
+        },
+        {
+          "candidate": 4,
+          "params": {
+            "criterion": "entropy",
+            "max_depth": 6,
+            "max_features": null,
+            "max_samples": 0.8,
+            "min_samples_leaf": 3,
+            "min_samples_split": 18,
+            "n_estimators": 632
+          },
+          "cv_f1_mean": 0.6374290822712064,
+          "cv_f1_sd": 0.07525305959238988,
+          "cv_f1_by_fold": [
+            0.6382978723404256,
+            0.68,
+            0.5882352941176471,
+            0.75,
+            0.5306122448979592
+          ],
+          "rank": 2
+        },
+        {
+          "candidate": 5,
+          "params": {
+            "criterion": "entropy",
+            "max_depth": 5,
+            "max_features": "sqrt",
+            "max_samples": 0.6,
+            "min_samples_leaf": 1,
+            "min_samples_split": 6,
+            "n_estimators": 624
+          },
+          "cv_f1_mean": 0.5996243188883238,
+          "cv_f1_sd": 0.05603025376515876,
+          "cv_f1_by_fold": [
+            0.6046511627906976,
+            0.6530612244897959,
+            0.5882352941176471,
+            0.6521739130434783,
+            0.5
+          ],
+          "rank": 23
+        },
+        {
+          "candidate": 6,
+          "params": {
+            "criterion": "log_loss",
+            "max_depth": 4,
+            "max_features": "sqrt",
+            "max_samples": 0.6,
+            "min_samples_leaf": 3,
+            "min_samples_split": 2,
+            "n_estimators": 517
+          },
+          "cv_f1_mean": 0.596687370600414,
+          "cv_f1_sd": 0.048667898176659966,
+          "cv_f1_by_fold": [
+            0.6190476190476191,
+            0.6086956521739131,
+            0.5652173913043478,
+            0.6666666666666666,
+            0.5238095238095238
+          ],
+          "rank": 24
+        },
+        {
+          "candidate": 7,
+          "params": {
+            "criterion": "log_loss",
+            "max_depth": 12,
+            "max_features": 0.8,
+            "max_samples": 0.6,
+            "min_samples_leaf": 1,
+            "min_samples_split": 6,
+            "n_estimators": 252
+          },
+          "cv_f1_mean": 0.6240247315439131,
+          "cv_f1_sd": 0.082448819046588,
+          "cv_f1_by_fold": [
+            0.6086956521739131,
+            0.7058823529411765,
+            0.6181818181818182,
+            0.7058823529411765,
+            0.48148148148148145
+          ],
+          "rank": 7
+        },
+        {
+          "candidate": 8,
+          "params": {
+            "criterion": "gini",
+            "max_depth": 8,
+            "max_features": 0.8,
+            "max_samples": 0.8,
+            "min_samples_leaf": 5,
+            "min_samples_split": 2,
+            "n_estimators": 221
+          },
+          "cv_f1_mean": 0.6062855431480768,
+          "cv_f1_sd": 0.07889105341654727,
+          "cv_f1_by_fold": [
+            0.6122448979591837,
+            0.6530612244897959,
+            0.5555555555555556,
+            0.72,
+            0.49056603773584906
+          ],
+          "rank": 18
+        },
+        {
+          "candidate": 9,
+          "params": {
+            "criterion": "log_loss",
+            "max_depth": 5,
+            "max_features": null,
+            "max_samples": null,
+            "min_samples_leaf": 6,
+            "min_samples_split": 4,
+            "n_estimators": 214
+          },
+          "cv_f1_mean": 0.6238525252919931,
+          "cv_f1_sd": 0.06573664673800615,
+          "cv_f1_by_fold": [
+            0.6382978723404256,
+            0.6530612244897959,
+            0.5660377358490566,
+            0.723404255319149,
+            0.5384615384615384
+          ],
+          "rank": 8
+        },
+        {
+          "candidate": 10,
+          "params": {
+            "criterion": "gini",
+            "max_depth": 10,
+            "max_features": "log2",
+            "max_samples": 0.8,
+            "min_samples_leaf": 3,
+            "min_samples_split": 9,
+            "n_estimators": 793
+          },
+          "cv_f1_mean": 0.6061346370185448,
+          "cv_f1_sd": 0.0861232750694574,
+          "cv_f1_by_fold": [
+            0.6521739130434783,
+            0.6530612244897959,
+            0.5490196078431373,
+            0.7083333333333334,
+            0.46808510638297873
+          ],
+          "rank": 19
+        },
+        {
+          "candidate": 11,
+          "params": {
+            "criterion": "log_loss",
+            "max_depth": 5,
+            "max_features": 0.5,
+            "max_samples": 0.8,
+            "min_samples_leaf": 5,
+            "min_samples_split": 6,
+            "n_estimators": 733
+          },
+          "cv_f1_mean": 0.6308390058364483,
+          "cv_f1_sd": 0.08479726547513315,
+          "cv_f1_by_fold": [
+            0.6521739130434783,
+            0.68,
+            0.5769230769230769,
+            0.7450980392156863,
+            0.5
+          ],
+          "rank": 5
+        },
+        {
+          "candidate": 12,
+          "params": {
+            "criterion": "entropy",
+            "max_depth": 4,
+            "max_features": 0.5,
+            "max_samples": null,
+            "min_samples_leaf": 2,
+            "min_samples_split": 6,
+            "n_estimators": 772
+          },
+          "cv_f1_mean": 0.6404863667234488,
+          "cv_f1_sd": 0.08082200317018583,
+          "cv_f1_by_fold": [
+            0.6382978723404256,
+            0.6938775510204082,
+            0.5769230769230769,
+            0.76,
+            0.5333333333333333
+          ],
+          "rank": 1
+        },
+        {
+          "candidate": 13,
+          "params": {
+            "criterion": "log_loss",
+            "max_depth": 5,
+            "max_features": 0.8,
+            "max_samples": 0.8,
+            "min_samples_leaf": 7,
+            "min_samples_split": 8,
+            "n_estimators": 376
+          },
+          "cv_f1_mean": 0.6349043965412251,
+          "cv_f1_sd": 0.06881405932144768,
+          "cv_f1_by_fold": [
+            0.6086956521739131,
+            0.6938775510204082,
+            0.5882352941176471,
+            0.7346938775510204,
+            0.5490196078431373
+          ],
+          "rank": 3
+        },
+        {
+          "candidate": 14,
+          "params": {
+            "criterion": "gini",
+            "max_depth": 10,
+            "max_features": null,
+            "max_samples": 0.8,
+            "min_samples_leaf": 8,
+            "min_samples_split": 18,
+            "n_estimators": 299
+          },
+          "cv_f1_mean": 0.607919621749409,
+          "cv_f1_sd": 0.06047384600711035,
+          "cv_f1_by_fold": [
+            0.5957446808510638,
+            0.6382978723404256,
+            0.5555555555555556,
+            0.7083333333333334,
+            0.5416666666666666
+          ],
+          "rank": 17
+        },
+        {
+          "candidate": 15,
+          "params": {
+            "criterion": "gini",
+            "max_depth": 12,
+            "max_features": "log2",
+            "max_samples": 0.8,
+            "min_samples_leaf": 1,
+            "min_samples_split": 12,
+            "n_estimators": 201
+          },
+          "cv_f1_mean": 0.6174339457550615,
+          "cv_f1_sd": 0.0892343532727324,
+          "cv_f1_by_fold": [
+            0.6382978723404256,
+            0.6666666666666666,
+            0.5769230769230769,
+            0.7346938775510204,
+            0.47058823529411764
+          ],
+          "rank": 11
+        },
+        {
+          "candidate": 16,
+          "params": {
+            "criterion": "log_loss",
+            "max_depth": 4,
+            "max_features": 0.8,
+            "max_samples": 0.8,
+            "min_samples_leaf": 10,
+            "min_samples_split": 15,
+            "n_estimators": 715
+          },
+          "cv_f1_mean": 0.6320762340384982,
+          "cv_f1_sd": 0.07684073093393169,
+          "cv_f1_by_fold": [
+            0.6222222222222222,
+            0.6666666666666666,
+            0.5660377358490566,
+            0.76,
+            0.5454545454545454
+          ],
+          "rank": 4
+        },
+        {
+          "candidate": 17,
+          "params": {
+            "criterion": "gini",
+            "max_depth": 5,
+            "max_features": 0.8,
+            "max_samples": 0.8,
+            "min_samples_leaf": 2,
+            "min_samples_split": 6,
+            "n_estimators": 725
+          },
+          "cv_f1_mean": 0.6160540729112158,
+          "cv_f1_sd": 0.07652407779076731,
+          "cv_f1_by_fold": [
+            0.5833333333333334,
+            0.68,
+            0.5555555555555556,
+            0.7307692307692307,
+            0.5306122448979592
+          ],
+          "rank": 13
+        },
+        {
+          "candidate": 18,
+          "params": {
+            "criterion": "log_loss",
+            "max_depth": 12,
+            "max_features": "sqrt",
+            "max_samples": 0.8,
+            "min_samples_leaf": 10,
+            "min_samples_split": 2,
+            "n_estimators": 509
+          },
+          "cv_f1_mean": 0.5952918597154124,
+          "cv_f1_sd": 0.05552543783086052,
+          "cv_f1_by_fold": [
+            0.6046511627906976,
+            0.6666666666666666,
+            0.5106382978723404,
+            0.6363636363636364,
+            0.5581395348837209
+          ],
+          "rank": 25
+        },
+        {
+          "candidate": 19,
+          "params": {
+            "criterion": "gini",
+            "max_depth": 6,
+            "max_features": 0.8,
+            "max_samples": null,
+            "min_samples_leaf": 3,
+            "min_samples_split": 10,
+            "n_estimators": 636
+          },
+          "cv_f1_mean": 0.6302687716596073,
+          "cv_f1_sd": 0.07420181117086203,
+          "cv_f1_by_fold": [
+            0.64,
+            0.68,
+            0.5660377358490566,
+            0.7346938775510204,
+            0.5306122448979592
+          ],
+          "rank": 6
+        },
+        {
+          "candidate": 20,
+          "params": {
+            "criterion": "log_loss",
+            "max_depth": 4,
+            "max_features": 0.8,
+            "max_samples": 0.6,
+            "min_samples_leaf": 8,
+            "min_samples_split": 14,
+            "n_estimators": 258
+          },
+          "cv_f1_mean": 0.6191768859160163,
+          "cv_f1_sd": 0.06556359665648621,
+          "cv_f1_by_fold": [
+            0.6222222222222222,
+            0.6666666666666666,
+            0.5769230769230769,
+            0.7083333333333334,
+            0.5217391304347826
+          ],
+          "rank": 10
+        },
+        {
+          "candidate": 21,
+          "params": {
+            "criterion": "gini",
+            "max_depth": 4,
+            "max_features": "log2",
+            "max_samples": 0.8,
+            "min_samples_leaf": 9,
+            "min_samples_split": 4,
+            "n_estimators": 695
+          },
+          "cv_f1_mean": 0.6027823156194766,
+          "cv_f1_sd": 0.04894485798944239,
+          "cv_f1_by_fold": [
+            0.5853658536585366,
+            0.6808510638297872,
+            0.5531914893617021,
+            0.6363636363636364,
+            0.5581395348837209
+          ],
+          "rank": 20
+        },
+        {
+          "candidate": 22,
+          "params": {
+            "criterion": "log_loss",
+            "max_depth": 10,
+            "max_features": 0.8,
+            "max_samples": null,
+            "min_samples_leaf": 3,
+            "min_samples_split": 6,
+            "n_estimators": 651
+          },
+          "cv_f1_mean": 0.6121313448456306,
+          "cv_f1_sd": 0.08883992500212848,
+          "cv_f1_by_fold": [
+            0.64,
+            0.6122448979591837,
+            0.6153846153846154,
+            0.7346938775510204,
+            0.4583333333333333
+          ],
+          "rank": 14
+        },
+        {
+          "candidate": 23,
+          "params": {
+            "criterion": "gini",
+            "max_depth": 8,
+            "max_features": "log2",
+            "max_samples": 0.8,
+            "min_samples_leaf": 10,
+            "min_samples_split": 16,
+            "n_estimators": 215
+          },
+          "cv_f1_mean": 0.6016523473228075,
+          "cv_f1_sd": 0.047085872205840026,
+          "cv_f1_by_fold": [
+            0.6046511627906976,
+            0.6382978723404256,
+            0.5531914893617021,
+            0.6666666666666666,
+            0.5454545454545454
+          ],
+          "rank": 21
+        },
+        {
+          "candidate": 24,
+          "params": {
+            "criterion": "gini",
+            "max_depth": 5,
+            "max_features": null,
+            "max_samples": 0.6,
+            "min_samples_leaf": 1,
+            "min_samples_split": 4,
+            "n_estimators": 787
+          },
+          "cv_f1_mean": 0.6193424093636859,
+          "cv_f1_sd": 0.081270974418262,
+          "cv_f1_by_fold": [
+            0.5957446808510638,
+            0.6538461538461539,
+            0.5454545454545454,
+            0.76,
+            0.5416666666666666
+          ],
+          "rank": 9
+        }
+      ]
+    },
+    "67/33 XGB tuned": {
+      "cut": "67/33",
+      "scoring": "f1",
+      "n_iter": 25,
+      "cv": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=701)",
+      "best_cv_f1": 0.6429989534275248,
+      "best_params": {
+        "colsample_bytree": 0.8238047298142308,
+        "gamma": 3.8403769671683614,
+        "learning_rate": 0.17812780181430646,
+        "max_depth": 7,
+        "min_child_weight": 7.35637846380051,
+        "n_estimators": 260,
+        "reg_alpha": 0.0021524752648168504,
+        "reg_lambda": 0.23362448614098702,
+        "subsample": 0.8466822666806508
+      },
+      "candidates": [
+        {
+          "candidate": 0,
+          "params": {
+            "colsample_bytree": 0.6480576985542362,
+            "gamma": 3.1452467459628903,
+            "learning_rate": 0.029647310385959535,
+            "max_depth": 2,
+            "min_child_weight": 0.820799553979839,
+            "n_estimators": 317,
+            "reg_alpha": 0.5513551778347268,
+            "reg_lambda": 0.512772019891637,
+            "subsample": 0.7995472506765591
+          },
+          "cv_f1_mean": 0.634692164519543,
+          "cv_f1_sd": 0.060585556518848345,
+          "cv_f1_by_fold": [
+            0.6382978723404256,
+            0.6666666666666666,
+            0.6181818181818182,
+            0.7169811320754716,
+            0.5333333333333333
+          ],
+          "rank": 4
+        },
+        {
+          "candidate": 1,
+          "params": {
+            "colsample_bytree": 0.7914474125447378,
+            "gamma": 1.545847047783756,
+            "learning_rate": 0.016058864307411845,
+            "max_depth": 5,
+            "min_child_weight": 2.2180345726235116,
+            "n_estimators": 330,
+            "reg_alpha": 0.0017482906812651842,
+            "reg_lambda": 8.55236139212442,
+            "subsample": 0.6127009675143565
+          },
+          "cv_f1_mean": 0.6181826576784559,
+          "cv_f1_sd": 0.09898005629180588,
+          "cv_f1_by_fold": [
+            0.6938775510204082,
+            0.6666666666666666,
+            0.5098039215686274,
+            0.7307692307692307,
+            0.4897959183673469
+          ],
+          "rank": 13
+        },
+        {
+          "candidate": 2,
+          "params": {
+            "colsample_bytree": 0.6530990478280929,
+            "gamma": 1.6272422091327798,
+            "learning_rate": 0.27281857758419226,
+            "max_depth": 5,
+            "min_child_weight": 1.6643867644861794,
+            "n_estimators": 539,
+            "reg_alpha": 0.006706778389886215,
+            "reg_lambda": 0.8191124243858484,
+            "subsample": 0.6424366314816424
+          },
+          "cv_f1_mean": 0.5846350141086983,
+          "cv_f1_sd": 0.06998940228124365,
+          "cv_f1_by_fold": [
+            0.6153846153846154,
+            0.6181818181818182,
+            0.5614035087719298,
+            0.6666666666666666,
+            0.46153846153846156
+          ],
+          "rank": 24
+        },
+        {
+          "candidate": 3,
+          "params": {
+            "colsample_bytree": 0.9167040009882764,
+            "gamma": 4.84773498813465,
+            "learning_rate": 0.2796185446910636,
+            "max_depth": 2,
+            "min_child_weight": 0.5386484892253359,
+            "n_estimators": 305,
+            "reg_alpha": 0.019840976258091888,
+            "reg_lambda": 1.2514307460901242,
+            "subsample": 0.6297173095110116
+          },
+          "cv_f1_mean": 0.6128681806539742,
+          "cv_f1_sd": 0.09551959807427922,
+          "cv_f1_by_fold": [
+            0.625,
+            0.6666666666666666,
+            0.5660377358490566,
+            0.7450980392156863,
+            0.46153846153846156
+          ],
+          "rank": 15
+        },
+        {
+          "candidate": 4,
+          "params": {
+            "colsample_bytree": 0.8238047298142308,
+            "gamma": 3.8403769671683614,
+            "learning_rate": 0.17812780181430646,
+            "max_depth": 7,
+            "min_child_weight": 7.35637846380051,
+            "n_estimators": 260,
+            "reg_alpha": 0.0021524752648168504,
+            "reg_lambda": 0.23362448614098702,
+            "subsample": 0.8466822666806508
+          },
+          "cv_f1_mean": 0.6429989534275248,
+          "cv_f1_sd": 0.05990484596656557,
+          "cv_f1_by_fold": [
+            0.6938775510204082,
+            0.68,
+            0.6071428571428571,
+            0.6923076923076923,
+            0.5416666666666666
+          ],
+          "rank": 1
+        },
+        {
+          "candidate": 5,
+          "params": {
+            "colsample_bytree": 0.9231003677070105,
+            "gamma": 3.9617869374334536,
+            "learning_rate": 0.05078802571658081,
+            "max_depth": 5,
+            "min_child_weight": 8.04576907348018,
+            "n_estimators": 356,
+            "reg_alpha": 0.5196157220658875,
+            "reg_lambda": 0.4537283597639745,
+            "subsample": 0.8684366392406286
+          },
+          "cv_f1_mean": 0.6320074005550416,
+          "cv_f1_sd": 0.07317976839625726,
+          "cv_f1_by_fold": [
+            0.6382978723404256,
+            0.6666666666666666,
+            0.5925925925925926,
+            0.7407407407407407,
+            0.5217391304347826
+          ],
+          "rank": 5
+        },
+        {
+          "candidate": 6,
+          "params": {
+            "colsample_bytree": 0.6725704313075127,
+            "gamma": 2.4226152980565816,
+            "learning_rate": 0.0883582872344214,
+            "max_depth": 6,
+            "min_child_weight": 7.67874799473482,
+            "n_estimators": 213,
+            "reg_alpha": 0.0031855132325721734,
+            "reg_lambda": 2.457577276239513,
+            "subsample": 0.6633473054585775
+          },
+          "cv_f1_mean": 0.6234414278531926,
+          "cv_f1_sd": 0.0683689562814079,
+          "cv_f1_by_fold": [
+            0.7058823529411765,
+            0.625,
+            0.5555555555555556,
+            0.6923076923076923,
+            0.5384615384615384
+          ],
+          "rank": 11
+        },
+        {
+          "candidate": 7,
+          "params": {
+            "colsample_bytree": 0.6466328808178138,
+            "gamma": 0.5059177472888626,
+            "learning_rate": 0.05739141054638264,
+            "max_depth": 8,
+            "min_child_weight": 1.4680943695560789,
+            "n_estimators": 121,
+            "reg_alpha": 0.5885914800687757,
+            "reg_lambda": 0.6042143737165206,
+            "subsample": 0.9354362784908807
+          },
+          "cv_f1_mean": 0.5857777777777777,
+          "cv_f1_sd": 0.12153422522579624,
+          "cv_f1_by_fold": [
+            0.6666666666666666,
+            0.68,
+            0.5555555555555556,
+            0.6666666666666666,
+            0.36
+          ],
+          "rank": 23
+        },
+        {
+          "candidate": 8,
+          "params": {
+            "colsample_bytree": 0.7048871042552936,
+            "gamma": 1.166300498176132,
+            "learning_rate": 0.02481275596575479,
+            "max_depth": 6,
+            "min_child_weight": 0.9351140585636186,
+            "n_estimators": 450,
+            "reg_alpha": 0.12124811049491234,
+            "reg_lambda": 5.66834791007376,
+            "subsample": 0.8459762598119852
+          },
+          "cv_f1_mean": 0.6296870885106179,
+          "cv_f1_sd": 0.09875010028668055,
+          "cv_f1_by_fold": [
+            0.7058823529411765,
+            0.7058823529411765,
+            0.5714285714285714,
+            0.7037037037037037,
+            0.46153846153846156
+          ],
+          "rank": 6
+        },
+        {
+          "candidate": 9,
+          "params": {
+            "colsample_bytree": 0.7483286070263788,
+            "gamma": 1.5643138080875207,
+            "learning_rate": 0.022045171516394797,
+            "max_depth": 4,
+            "min_child_weight": 3.9196730503490693,
+            "n_estimators": 199,
+            "reg_alpha": 0.0011642411155949382,
+            "reg_lambda": 0.18963237672987573,
+            "subsample": 0.8251659840172174
+          },
+          "cv_f1_mean": 0.6230977040388805,
+          "cv_f1_sd": 0.08420862773923228,
+          "cv_f1_by_fold": [
+            0.68,
+            0.68,
+            0.5925925925925926,
+            0.6923076923076923,
+            0.47058823529411764
+          ],
+          "rank": 12
+        },
+        {
+          "candidate": 10,
+          "params": {
+            "colsample_bytree": 0.9978806321110305,
+            "gamma": 2.50737787455579,
+            "learning_rate": 0.012172069997188454,
+            "max_depth": 7,
+            "min_child_weight": 3.5335147463598133,
+            "n_estimators": 221,
+            "reg_alpha": 0.0028334291696003695,
+            "reg_lambda": 0.47833186496419444,
+            "subsample": 0.7746947292527966
+          },
+          "cv_f1_mean": 0.6167195225916454,
+          "cv_f1_sd": 0.08589292780793346,
+          "cv_f1_by_fold": [
+            0.6086956521739131,
+            0.7058823529411765,
+            0.5490196078431373,
+            0.72,
+            0.5
+          ],
+          "rank": 14
+        },
+        {
+          "candidate": 11,
+          "params": {
+            "colsample_bytree": 0.7979969542344457,
+            "gamma": 2.7603169855908023,
+            "learning_rate": 0.019985221997307116,
+            "max_depth": 4,
+            "min_child_weight": 4.468146265507289,
+            "n_estimators": 435,
+            "reg_alpha": 0.003076496277337879,
+            "reg_lambda": 0.13415030087099886,
+            "subsample": 0.9615699696264655
+          },
+          "cv_f1_mean": 0.6260381566701967,
+          "cv_f1_sd": 0.09450220458355842,
+          "cv_f1_by_fold": [
+            0.7083333333333334,
+            0.6382978723404256,
+            0.5384615384615384,
+            0.7450980392156863,
+            0.5
+          ],
+          "rank": 10
+        },
+        {
+          "candidate": 12,
+          "params": {
+            "colsample_bytree": 0.8514717385254359,
+            "gamma": 1.6150765457888454,
+            "learning_rate": 0.015204138828987515,
+            "max_depth": 5,
+            "min_child_weight": 0.8821682563981231,
+            "n_estimators": 140,
+            "reg_alpha": 0.8909713215945396,
+            "reg_lambda": 1.2632473833279718,
+            "subsample": 0.8818422051884585
+          },
+          "cv_f1_mean": 0.594903381642512,
+          "cv_f1_sd": 0.061286833722839766,
+          "cv_f1_by_fold": [
+            0.5777777777777777,
+            0.6666666666666666,
+            0.5416666666666666,
+            0.6666666666666666,
+            0.5217391304347826
+          ],
+          "rank": 21
+        },
+        {
+          "candidate": 13,
+          "params": {
+            "colsample_bytree": 0.731908822850681,
+            "gamma": 3.631606143116393,
+            "learning_rate": 0.0911543787234024,
+            "max_depth": 8,
+            "min_child_weight": 1.246985497303663,
+            "n_estimators": 595,
+            "reg_alpha": 0.005079566551801352,
+            "reg_lambda": 1.2297917143648323,
+            "subsample": 0.7031737611236031
+          },
+          "cv_f1_mean": 0.6289029583264061,
+          "cv_f1_sd": 0.08785716695742964,
+          "cv_f1_by_fold": [
+            0.6792452830188679,
+            0.7058823529411765,
+            0.5964912280701754,
+            0.6923076923076923,
+            0.47058823529411764
+          ],
+          "rank": 7
+        },
+        {
+          "candidate": 14,
+          "params": {
+            "colsample_bytree": 0.8565781067637572,
+            "gamma": 3.7914089003805356,
+            "learning_rate": 0.09143428233811172,
+            "max_depth": 6,
+            "min_child_weight": 0.5836349263895095,
+            "n_estimators": 115,
+            "reg_alpha": 0.029929809034543182,
+            "reg_lambda": 0.891101167066115,
+            "subsample": 0.6105752083688808
+          },
+          "cv_f1_mean": 0.6269893492750636,
+          "cv_f1_sd": 0.07881421870089422,
+          "cv_f1_by_fold": [
+            0.6530612244897959,
+            0.68,
+            0.6181818181818182,
+            0.7037037037037037,
+            0.48
+          ],
+          "rank": 9
+        },
+        {
+          "candidate": 15,
+          "params": {
+            "colsample_bytree": 0.654694917443869,
+            "gamma": 0.5978400411473078,
+            "learning_rate": 0.2779989244636475,
+            "max_depth": 7,
+            "min_child_weight": 2.0495562319829825,
+            "n_estimators": 251,
+            "reg_alpha": 0.0014555267527155478,
+            "reg_lambda": 7.960950211419152,
+            "subsample": 0.8359342501374583
+          },
+          "cv_f1_mean": 0.5893073160242971,
+          "cv_f1_sd": 0.09844074138235419,
+          "cv_f1_by_fold": [
+            0.64,
+            0.6792452830188679,
+            0.5660377358490566,
+            0.6538461538461539,
+            0.4074074074074074
+          ],
+          "rank": 22
+        },
+        {
+          "candidate": 16,
+          "params": {
+            "colsample_bytree": 0.8883568595534119,
+            "gamma": 2.337868632522098,
+            "learning_rate": 0.017594622317404066,
+            "max_depth": 4,
+            "min_child_weight": 1.6712721904522043,
+            "n_estimators": 288,
+            "reg_alpha": 0.18530667984363589,
+            "reg_lambda": 5.231782808759453,
+            "subsample": 0.7392997909625229
+          },
+          "cv_f1_mean": 0.6363324526027905,
+          "cv_f1_sd": 0.07922433692257387,
+          "cv_f1_by_fold": [
+            0.6666666666666666,
+            0.6666666666666666,
+            0.5925925925925926,
+            0.7450980392156863,
+            0.5106382978723404
+          ],
+          "rank": 3
+        },
+        {
+          "candidate": 17,
+          "params": {
+            "colsample_bytree": 0.6798773787289837,
+            "gamma": 0.13407859924568777,
+            "learning_rate": 0.019691965270484713,
+            "max_depth": 3,
+            "min_child_weight": 0.5125332111373432,
+            "n_estimators": 396,
+            "reg_alpha": 0.009213724622317558,
+            "reg_lambda": 0.8589858033084389,
+            "subsample": 0.7611456354129011
+          },
+          "cv_f1_mean": 0.583032967032967,
+          "cv_f1_sd": 0.1049894871707393,
+          "cv_f1_by_fold": [
+            0.5714285714285714,
+            0.68,
+            0.5714285714285714,
+            0.6923076923076923,
+            0.4
+          ],
+          "rank": 25
+        },
+        {
+          "candidate": 18,
+          "params": {
+            "colsample_bytree": 0.7464021599488925,
+            "gamma": 0.35242379720071604,
+            "learning_rate": 0.17052558865489548,
+            "max_depth": 3,
+            "min_child_weight": 3.736401924766357,
+            "n_estimators": 315,
+            "reg_alpha": 0.0014232548911259318,
+            "reg_lambda": 8.561466683843742,
+            "subsample": 0.6526177178742002
+          },
+          "cv_f1_mean": 0.6033938540933614,
+          "cv_f1_sd": 0.07804016409416378,
+          "cv_f1_by_fold": [
+            0.68,
+            0.6666666666666666,
+            0.5172413793103449,
+            0.6530612244897959,
+            0.5
+          ],
+          "rank": 19
+        },
+        {
+          "candidate": 19,
+          "params": {
+            "colsample_bytree": 0.6661657105344482,
+            "gamma": 2.710873119940688,
+            "learning_rate": 0.06620529804268874,
+            "max_depth": 5,
+            "min_child_weight": 1.8098026800594513,
+            "n_estimators": 143,
+            "reg_alpha": 0.00286470731197508,
+            "reg_lambda": 0.24038637796872586,
+            "subsample": 0.807256519261057
+          },
+          "cv_f1_mean": 0.6087175009864085,
+          "cv_f1_sd": 0.10924780337117865,
+          "cv_f1_by_fold": [
+            0.6938775510204082,
+            0.7058823529411765,
+            0.5818181818181818,
+            0.6538461538461539,
+            0.40816326530612246
+          ],
+          "rank": 17
+        },
+        {
+          "candidate": 20,
+          "params": {
+            "colsample_bytree": 0.8650602505016002,
+            "gamma": 3.2452075046692657,
+            "learning_rate": 0.0786888340295058,
+            "max_depth": 3,
+            "min_child_weight": 5.673371668024405,
+            "n_estimators": 513,
+            "reg_alpha": 0.01974047389617529,
+            "reg_lambda": 0.2845418524882742,
+            "subsample": 0.7456213320782368
+          },
+          "cv_f1_mean": 0.6045073375262054,
+          "cv_f1_sd": 0.07322337529199066,
+          "cv_f1_by_fold": [
+            0.625,
+            0.625,
+            0.5555555555555556,
+            0.7169811320754716,
+            0.5
+          ],
+          "rank": 18
+        },
+        {
+          "candidate": 21,
+          "params": {
+            "colsample_bytree": 0.9885193732351416,
+            "gamma": 4.388249212549347,
+            "learning_rate": 0.04202789996128965,
+            "max_depth": 3,
+            "min_child_weight": 6.278785801346781,
+            "n_estimators": 512,
+            "reg_alpha": 0.006288898108591733,
+            "reg_lambda": 0.6722933121940805,
+            "subsample": 0.8272594084407371
+          },
+          "cv_f1_mean": 0.6119893456564295,
+          "cv_f1_sd": 0.07506799337125564,
+          "cv_f1_by_fold": [
+            0.6382978723404256,
+            0.6666666666666666,
+            0.5384615384615384,
+            0.7058823529411765,
+            0.5106382978723404
+          ],
+          "rank": 16
+        },
+        {
+          "candidate": 22,
+          "params": {
+            "colsample_bytree": 0.7032314694286762,
+            "gamma": 0.9669703427654042,
+            "learning_rate": 0.014815291961726667,
+            "max_depth": 8,
+            "min_child_weight": 8.565810076915604,
+            "n_estimators": 558,
+            "reg_alpha": 0.7074175265925507,
+            "reg_lambda": 0.6445292819898173,
+            "subsample": 0.7918851907267654
+          },
+          "cv_f1_mean": 0.6399666803784452,
+          "cv_f1_sd": 0.07440506056763739,
+          "cv_f1_by_fold": [
+            0.7058823529411765,
+            0.625,
+            0.6181818181818182,
+            0.7307692307692307,
+            0.52
+          ],
+          "rank": 2
+        },
+        {
+          "candidate": 23,
+          "params": {
+            "colsample_bytree": 0.8657541403376177,
+            "gamma": 0.9698464416462277,
+            "learning_rate": 0.10268113524001563,
+            "max_depth": 7,
+            "min_child_weight": 1.1477200030393464,
+            "n_estimators": 222,
+            "reg_alpha": 0.04894582607044077,
+            "reg_lambda": 0.14364243145872801,
+            "subsample": 0.6418546828590533
+          },
+          "cv_f1_mean": 0.5954320189614307,
+          "cv_f1_sd": 0.0920315732725044,
+          "cv_f1_by_fold": [
+            0.6153846153846154,
+            0.6666666666666666,
+            0.5714285714285714,
+            0.6923076923076923,
+            0.43137254901960786
+          ],
+          "rank": 20
+        },
+        {
+          "candidate": 24,
+          "params": {
+            "colsample_bytree": 0.7747011410731509,
+            "gamma": 2.9087207953877376,
+            "learning_rate": 0.010601796094075416,
+            "max_depth": 3,
+            "min_child_weight": 7.571787700275163,
+            "n_estimators": 575,
+            "reg_alpha": 0.02885216362925592,
+            "reg_lambda": 2.6728241130668615,
+            "subsample": 0.9010939396384833
+          },
+          "cv_f1_mean": 0.6270209677917425,
+          "cv_f1_sd": 0.07065264257607815,
+          "cv_f1_by_fold": [
+            0.6382978723404256,
+            0.6666666666666666,
+            0.5660377358490566,
+            0.7307692307692307,
+            0.5333333333333333
+          ],
+          "rank": 8
+        }
+      ]
+    }
+  },
+  "test_metrics": {
+    "83/17 RF basic": {
+      "cut": "83/17",
+      "F1": 0.627906976744186,
+      "precision": 0.6585365853658537,
+      "accuracy": 0.7557251908396947,
+      "specificity": 0.8372093023255814,
+      "recall": 0.6,
+      "ROC AUC": 0.8015503875968992,
+      "MCC": 0.44774597773576846,
+      "log loss": 0.5285460307334613,
+      "balanced accuracy": 0.7186046511627907,
+      "average precision": 0.6431609461800505,
+      "TN": 72,
+      "FP": 14,
+      "FN": 18,
+      "TP": 27
+    },
+    "83/17 RF tuned": {
+      "cut": "83/17",
+      "F1": 0.6744186046511628,
+      "precision": 0.7073170731707317,
+      "accuracy": 0.7862595419847328,
+      "specificity": 0.8604651162790697,
+      "recall": 0.6444444444444445,
+      "ROC AUC": 0.8229974160206718,
+      "MCC": 0.5170778017114017,
+      "log loss": 0.48798439029982726,
+      "balanced accuracy": 0.7524547803617572,
+      "average precision": 0.6818637255379284,
+      "TN": 74,
+      "FP": 12,
+      "FN": 16,
+      "TP": 29
+    },
+    "83/17 XGB basic": {
+      "cut": "83/17",
+      "F1": 0.6382978723404256,
+      "precision": 0.6122448979591837,
+      "accuracy": 0.7404580152671756,
+      "specificity": 0.7790697674418605,
+      "recall": 0.6666666666666666,
+      "ROC AUC": 0.7723514211886304,
+      "MCC": 0.43745023149683837,
+      "log loss": 0.8659445259127432,
+      "balanced accuracy": 0.7228682170542635,
+      "average precision": 0.6198215866050403,
+      "TN": 67,
+      "FP": 19,
+      "FN": 15,
+      "TP": 30
+    },
+    "83/17 XGB tuned": {
+      "cut": "83/17",
+      "F1": 0.6444444444444445,
+      "precision": 0.6444444444444445,
+      "accuracy": 0.7557251908396947,
+      "specificity": 0.813953488372093,
+      "recall": 0.6444444444444445,
+      "ROC AUC": 0.8222222222222222,
+      "MCC": 0.45839793281653746,
+      "log loss": 0.4991630335866124,
+      "balanced accuracy": 0.7291989664082688,
+      "average precision": 0.6755682772949555,
+      "TN": 70,
+      "FP": 16,
+      "FN": 16,
+      "TP": 29
+    },
+    "67/33 RF basic": {
+      "cut": "67/33",
+      "F1": 0.6292134831460674,
+      "precision": 0.691358024691358,
+      "accuracy": 0.7411764705882353,
+      "specificity": 0.8417721518987342,
+      "recall": 0.5773195876288659,
+      "ROC AUC": 0.8154117186480491,
+      "MCC": 0.43702509694702474,
+      "log loss": 0.5123146547064885,
+      "balanced accuracy": 0.7095458697638001,
+      "average precision": 0.6863417390908311,
+      "TN": 133,
+      "FP": 25,
+      "FN": 41,
+      "TP": 56
+    },
+    "67/33 RF tuned": {
+      "cut": "67/33",
+      "F1": 0.6127167630057804,
+      "precision": 0.6973684210526315,
+      "accuracy": 0.7372549019607844,
+      "specificity": 0.8544303797468354,
+      "recall": 0.5463917525773195,
+      "ROC AUC": 0.8287224324677019,
+      "MCC": 0.4254345858095537,
+      "log loss": 0.495484622099551,
+      "balanced accuracy": 0.7004110661620775,
+      "average precision": 0.721998277998062,
+      "TN": 135,
+      "FP": 23,
+      "FN": 44,
+      "TP": 53
+    },
+    "67/33 XGB basic": {
+      "cut": "67/33",
+      "F1": 0.6338797814207651,
+      "precision": 0.6744186046511628,
+      "accuracy": 0.7372549019607844,
+      "specificity": 0.8227848101265823,
+      "recall": 0.5979381443298969,
+      "ROC AUC": 0.796359128278742,
+      "MCC": 0.43203411360953153,
+      "log loss": 0.7779658870126424,
+      "balanced accuracy": 0.7103614772282396,
+      "average precision": 0.6775592389637106,
+      "TN": 130,
+      "FP": 28,
+      "FN": 39,
+      "TP": 58
+    },
+    "67/33 XGB tuned": {
+      "cut": "67/33",
+      "F1": 0.651685393258427,
+      "precision": 0.7160493827160493,
+      "accuracy": 0.7568627450980392,
+      "specificity": 0.8544303797468354,
+      "recall": 0.5979381443298969,
+      "ROC AUC": 0.8140414981077907,
+      "MCC": 0.4717258286055928,
+      "log loss": 0.5195462870036669,
+      "balanced accuracy": 0.7261842620383662,
+      "average precision": 0.6855766223459256,
+      "TN": 135,
+      "FP": 23,
+      "FN": 39,
+      "TP": 58
+    }
+  },
+  "curve_metrics": {
+    "83/17 RF basic": {
+      "cut": "83/17",
+      "F1": 0.6,
+      "precision": 0.6,
+      "accuracy": 0.751937984496124,
+      "specificity": 0.8202247191011236,
+      "recall": 0.6,
+      "ROC AUC": 0.8308988764044944,
+      "MCC": 0.4202247191011236,
+      "log loss": 0.4651534432140851,
+      "balanced accuracy": 0.7101123595505618,
+      "average precision": 0.6514248408421328,
+      "TN": 73,
+      "FP": 16,
+      "FN": 16,
+      "TP": 24
+    },
+    "83/17 RF tuned": {
+      "cut": "83/17",
+      "F1": 0.5714285714285714,
+      "precision": 0.5945945945945946,
+      "accuracy": 0.7441860465116279,
+      "specificity": 0.8314606741573034,
+      "recall": 0.55,
+      "ROC AUC": 0.8311797752808989,
+      "MCC": 0.39010363333751585,
+      "log loss": 0.4716746185885197,
+      "balanced accuracy": 0.6907303370786517,
+      "average precision": 0.6758192737551281,
+      "TN": 74,
+      "FP": 15,
+      "FN": 18,
+      "TP": 22
+    },
+    "83/17 XGB basic": {
+      "cut": "83/17",
+      "F1": 0.6170212765957447,
+      "precision": 0.5370370370370371,
+      "accuracy": 0.7209302325581395,
+      "specificity": 0.7191011235955056,
+      "recall": 0.725,
+      "ROC AUC": 0.8132022471910112,
+      "MCC": 0.41636993179128,
+      "log loss": 0.7167262431950929,
+      "balanced accuracy": 0.7220505617977528,
+      "average precision": 0.6268401653022029,
+      "TN": 64,
+      "FP": 25,
+      "FN": 11,
+      "TP": 29
+    },
+    "83/17 XGB tuned": {
+      "cut": "83/17",
+      "F1": 0.6024096385542169,
+      "precision": 0.5813953488372093,
+      "accuracy": 0.7441860465116279,
+      "specificity": 0.797752808988764,
+      "recall": 0.625,
+      "ROC AUC": 0.8379213483146067,
+      "MCC": 0.41478978024748003,
+      "log loss": 0.47207141327444274,
+      "balanced accuracy": 0.711376404494382,
+      "average precision": 0.6736801985963802,
+      "TN": 71,
+      "FP": 18,
+      "FN": 15,
+      "TP": 25
+    },
+    "67/33 RF basic": {
+      "cut": "67/33",
+      "F1": 0.5806451612903226,
+      "precision": 0.75,
+      "accuracy": 0.7523809523809524,
+      "specificity": 0.9104477611940298,
+      "recall": 0.47368421052631576,
+      "ROC AUC": 0.7778868813825609,
+      "MCC": 0.439603888023619,
+      "log loss": 0.5354612516613679,
+      "balanced accuracy": 0.6920659858601728,
+      "average precision": 0.6944197606299418,
+      "TN": 61,
+      "FP": 6,
+      "FN": 20,
+      "TP": 18
+    },
+    "67/33 RF tuned": {
+      "cut": "67/33",
+      "F1": 0.5483870967741935,
+      "precision": 0.7083333333333334,
+      "accuracy": 0.7333333333333333,
+      "specificity": 0.8955223880597015,
+      "recall": 0.4473684210526316,
+      "ROC AUC": 0.7973291437549097,
+      "MCC": 0.3924071515793654,
+      "log loss": 0.5177318832745659,
+      "balanced accuracy": 0.6714454045561665,
+      "average precision": 0.719884010203087,
+      "TN": 60,
+      "FP": 7,
+      "FN": 21,
+      "TP": 17
+    },
+    "67/33 XGB basic": {
+      "cut": "67/33",
+      "F1": 0.53125,
+      "precision": 0.6538461538461539,
+      "accuracy": 0.7142857142857143,
+      "specificity": 0.8656716417910447,
+      "recall": 0.4473684210526316,
+      "ROC AUC": 0.7297721916732129,
+      "MCC": 0.3485209603852442,
+      "log loss": 0.7945702099870794,
+      "balanced accuracy": 0.6565200314218381,
+      "average precision": 0.6783797887952535,
+      "TN": 58,
+      "FP": 9,
+      "FN": 21,
+      "TP": 17
+    },
+    "67/33 XGB tuned": {
+      "cut": "67/33",
+      "F1": 0.6470588235294118,
+      "precision": 0.7333333333333333,
+      "accuracy": 0.7714285714285715,
+      "specificity": 0.8805970149253731,
+      "recall": 0.5789473684210527,
+      "ROC AUC": 0.8032207384131971,
+      "MCC": 0.4888385002637798,
+      "log loss": 0.5105729948940032,
+      "balanced accuracy": 0.7297721916732129,
+      "average precision": 0.7436640639019174,
+      "TN": 59,
+      "FP": 8,
+      "FN": 16,
+      "TP": 22
+    }
+  },
+  "age_error_by_cut_curve_hold": {
+    "83/17": {
+      "picked_fit": "83/17 XGB basic",
+      "picked_by": "highest F1 on this cut's curve hold, ties broken by lower log loss",
+      "bands": {
+        "18–29": {
+          "errors": 14,
+          "n": 61,
+          "error rate": 0.22950819672131148
+        },
+        "30–39": {
+          "errors": 11,
+          "n": 30,
+          "error rate": 0.36666666666666664
+        },
+        "40–49": {
+          "errors": 6,
+          "n": 20,
+          "error rate": 0.3
+        },
+        "50–59": {
+          "errors": 3,
+          "n": 13,
+          "error rate": 0.23076923076923078
+        },
+        "60+": {
+          "errors": 2,
+          "n": 5,
+          "error rate": 0.4
+        },
+        "Missing / Out-of-range": {
+          "errors": 0,
+          "n": 0,
+          "error rate": null
+        }
+      }
+    },
+    "67/33": {
+      "picked_fit": "67/33 XGB tuned",
+      "picked_by": "highest F1 on this cut's curve hold, ties broken by lower log loss",
+      "bands": {
+        "18–29": {
+          "errors": 7,
+          "n": 44,
+          "error rate": 0.1590909090909091
+        },
+        "30–39": {
+          "errors": 4,
+          "n": 23,
+          "error rate": 0.17391304347826086
+        },
+        "40–49": {
+          "errors": 9,
+          "n": 22,
+          "error rate": 0.4090909090909091
+        },
+        "50–59": {
+          "errors": 1,
+          "n": 7,
+          "error rate": 0.14285714285714285
+        },
+        "60+": {
+          "errors": 3,
+          "n": 9,
+          "error rate": 0.3333333333333333
+        },
+        "Missing / Out-of-range": {
+          "errors": 0,
+          "n": 0,
+          "error rate": null
+        }
+      }
+    }
+  },
+  "staged_log_loss": {
+    "83/17 RF basic": {
+      "cut": "83/17",
+      "axis": "trees",
+      "total": 100,
+      "fit_log_loss_at_end": 0.13576869105027306,
+      "curve_log_loss_at_end": 0.4651534432140851,
+      "curve_log_loss_minimum": 0.44816071716698647,
+      "curve_log_loss_minimum_at": 9
+    },
+    "83/17 RF tuned": {
+      "cut": "83/17",
+      "axis": "trees",
+      "total": 201,
+      "fit_log_loss_at_end": 0.31114113913074654,
+      "curve_log_loss_at_end": 0.4716746185885197,
+      "curve_log_loss_minimum": 0.45479042468239544,
+      "curve_log_loss_minimum_at": 18
+    },
+    "83/17 XGB basic": {
+      "cut": "83/17",
+      "axis": "boosting rounds",
+      "total": 100,
+      "fit_log_loss_at_end": 0.028220290398654396,
+      "curve_log_loss_at_end": 0.7167262431950929,
+      "curve_log_loss_minimum": 0.480567289373806,
+      "curve_log_loss_minimum_at": 11
+    },
+    "83/17 XGB tuned": {
+      "cut": "83/17",
+      "axis": "boosting rounds",
+      "total": 558,
+      "fit_log_loss_at_end": 0.36384318670239174,
+      "curve_log_loss_at_end": 0.47207141327444274,
+      "curve_log_loss_minimum": 0.47053351938895954,
+      "curve_log_loss_minimum_at": 384
+    },
+    "67/33 RF basic": {
+      "cut": "67/33",
+      "axis": "trees",
+      "total": 100,
+      "fit_log_loss_at_end": 0.12745747444242417,
+      "curve_log_loss_at_end": 0.5354612516613679,
+      "curve_log_loss_minimum": 0.5354612516613679,
+      "curve_log_loss_minimum_at": 100
+    },
+    "67/33 RF tuned": {
+      "cut": "67/33",
+      "axis": "trees",
+      "total": 772,
+      "fit_log_loss_at_end": 0.35025936269960584,
+      "curve_log_loss_at_end": 0.5177318832745659,
+      "curve_log_loss_minimum": 0.5174591681187625,
+      "curve_log_loss_minimum_at": 749
+    },
+    "67/33 XGB basic": {
+      "cut": "67/33",
+      "axis": "boosting rounds",
+      "total": 100,
+      "fit_log_loss_at_end": 0.026455312207371955,
+      "curve_log_loss_at_end": 0.7945702099870794,
+      "curve_log_loss_minimum": 0.5409348834083453,
+      "curve_log_loss_minimum_at": 10
+    },
+    "67/33 XGB tuned": {
+      "cut": "67/33",
+      "axis": "boosting rounds",
+      "total": 260,
+      "fit_log_loss_at_end": 0.36513101010974763,
+      "curve_log_loss_at_end": 0.5105729948940032,
+      "curve_log_loss_minimum": 0.5080650575275875,
+      "curve_log_loss_minimum_at": 34
+    }
+  },
+  "feature_ranks": {
+    "83/17 RF basic": {
+      "cut": "83/17",
+      "importance_kind": "Impurity importance",
+      "ranks": [
+        {
+          "rank": 1,
+          "feature": "glucose",
+          "importance": 0.26578315010861114
+        },
+        {
+          "rank": 2,
+          "feature": "bmi",
+          "importance": 0.14168883865647602
+        },
+        {
+          "rank": 3,
+          "feature": "age",
+          "importance": 0.12289979995357599
+        },
+        {
+          "rank": 4,
+          "feature": "dpf",
+          "importance": 0.10915908372271026
+        },
+        {
+          "rank": 5,
+          "feature": "pregnancies",
+          "importance": 0.08271269472105024
+        },
+        {
+          "rank": 6,
+          "feature": "insulin",
+          "importance": 0.0772675420387023
+        },
+        {
+          "rank": 7,
+          "feature": "blood_pressure",
+          "importance": 0.07507338702345323
+        },
+        {
+          "rank": 8,
+          "feature": "skin_thickness",
+          "importance": 0.07459126711946786
+        },
+        {
+          "rank": 9,
+          "feature": "insulin_missing",
+          "importance": 0.013478002809696358
+        },
+        {
+          "rank": 10,
+          "feature": "skin_thickness_missing",
+          "importance": 0.011092633842964652
+        },
+        {
+          "rank": 11,
+          "feature": "blood_pressure_missing",
+          "importance": 0.008238035681217474
+        },
+        {
+          "rank": 12,
+          "feature": "glucose_missing",
+          "importance": 0.006683704948144567
+        },
+        {
+          "rank": 13,
+          "feature": "bmi_missing",
+          "importance": 0.005219490444920025
+        },
+        {
+          "rank": 14,
+          "feature": "pregnancies_missing",
+          "importance": 0.004701545561263351
+        },
+        {
+          "rank": 15,
+          "feature": "age_missing",
+          "importance": 0.0014108233677465353
+        }
+      ]
+    },
+    "83/17 RF tuned": {
+      "cut": "83/17",
+      "importance_kind": "Impurity importance",
+      "ranks": [
+        {
+          "rank": 1,
+          "feature": "glucose",
+          "importance": 0.3220774865300574
+        },
+        {
+          "rank": 2,
+          "feature": "bmi",
+          "importance": 0.148350241095381
+        },
+        {
+          "rank": 3,
+          "feature": "age",
+          "importance": 0.13347468922424519
+        },
+        {
+          "rank": 4,
+          "feature": "dpf",
+          "importance": 0.0911501417754264
+        },
+        {
+          "rank": 5,
+          "feature": "insulin",
+          "importance": 0.07898873944690987
+        },
+        {
+          "rank": 6,
+          "feature": "pregnancies",
+          "importance": 0.07092709852030482
+        },
+        {
+          "rank": 7,
+          "feature": "skin_thickness",
+          "importance": 0.06046438109597102
+        },
+        {
+          "rank": 8,
+          "feature": "blood_pressure",
+          "importance": 0.055327454891261424
+        },
+        {
+          "rank": 9,
+          "feature": "skin_thickness_missing",
+          "importance": 0.0095534568358104
+        },
+        {
+          "rank": 10,
+          "feature": "blood_pressure_missing",
+          "importance": 0.00710953894199755
+        },
+        {
+          "rank": 11,
+          "feature": "glucose_missing",
+          "importance": 0.007009097513902736
+        },
+        {
+          "rank": 12,
+          "feature": "insulin_missing",
+          "importance": 0.00620030657432567
+        },
+        {
+          "rank": 13,
+          "feature": "bmi_missing",
+          "importance": 0.004419465123767004
+        },
+        {
+          "rank": 14,
+          "feature": "pregnancies_missing",
+          "importance": 0.003933915140412048
+        },
+        {
+          "rank": 15,
+          "feature": "age_missing",
+          "importance": 0.0010139872902274044
+        }
+      ]
+    },
+    "83/17 XGB basic": {
+      "cut": "83/17",
+      "importance_kind": "Share of total gain",
+      "ranks": [
+        {
+          "rank": 1,
+          "feature": "glucose",
+          "importance": 0.3350136731486137
+        },
+        {
+          "rank": 2,
+          "feature": "bmi",
+          "importance": 0.17219518600343212
+        },
+        {
+          "rank": 3,
+          "feature": "age",
+          "importance": 0.13538853635606649
+        },
+        {
+          "rank": 4,
+          "feature": "dpf",
+          "importance": 0.13265751359192246
+        },
+        {
+          "rank": 5,
+          "feature": "blood_pressure",
+          "importance": 0.07413152034973372
+        },
+        {
+          "rank": 6,
+          "feature": "pregnancies",
+          "importance": 0.05246277239450379
+        },
+        {
+          "rank": 7,
+          "feature": "insulin",
+          "importance": 0.043148993433004657
+        },
+        {
+          "rank": 8,
+          "feature": "skin_thickness",
+          "importance": 0.03299123340666603
+        },
+        {
+          "rank": 9,
+          "feature": "skin_thickness_missing",
+          "importance": 0.0165764442570241
+        },
+        {
+          "rank": 10,
+          "feature": "insulin_missing",
+          "importance": 0.0022484594017631036
+        },
+        {
+          "rank": 11,
+          "feature": "glucose_missing",
+          "importance": 0.0014104385377718494
+        },
+        {
+          "rank": 12,
+          "feature": "blood_pressure_missing",
+          "importance": 0.0008887266816278797
+        },
+        {
+          "rank": 13,
+          "feature": "bmi_missing",
+          "importance": 0.000886502437870113
+        },
+        {
+          "rank": 14,
+          "feature": "pregnancies_missing",
+          "importance": 0.0
+        },
+        {
+          "rank": 15,
+          "feature": "age_missing",
+          "importance": 0.0
+        }
+      ]
+    },
+    "83/17 XGB tuned": {
+      "cut": "83/17",
+      "importance_kind": "Share of total gain",
+      "ranks": [
+        {
+          "rank": 1,
+          "feature": "glucose",
+          "importance": 0.4512381289517598
+        },
+        {
+          "rank": 2,
+          "feature": "bmi",
+          "importance": 0.1734591399493406
+        },
+        {
+          "rank": 3,
+          "feature": "age",
+          "importance": 0.1411342838163473
+        },
+        {
+          "rank": 4,
+          "feature": "dpf",
+          "importance": 0.07698977633953569
+        },
+        {
+          "rank": 5,
+          "feature": "pregnancies",
+          "importance": 0.05283586393458968
+        },
+        {
+          "rank": 6,
+          "feature": "insulin",
+          "importance": 0.04125273731785554
+        },
+        {
+          "rank": 7,
+          "feature": "blood_pressure",
+          "importance": 0.02818390050243623
+        },
+        {
+          "rank": 8,
+          "feature": "skin_thickness",
+          "importance": 0.02002408102894298
+        },
+        {
+          "rank": 9,
+          "feature": "insulin_missing",
+          "importance": 0.00829246314595764
+        },
+        {
+          "rank": 10,
+          "feature": "skin_thickness_missing",
+          "importance": 0.006589625013234599
+        },
+        {
+          "rank": 11,
+          "feature": "pregnancies_missing",
+          "importance": 0.0
+        },
+        {
+          "rank": 12,
+          "feature": "glucose_missing",
+          "importance": 0.0
+        },
+        {
+          "rank": 13,
+          "feature": "blood_pressure_missing",
+          "importance": 0.0
+        },
+        {
+          "rank": 14,
+          "feature": "bmi_missing",
+          "importance": 0.0
+        },
+        {
+          "rank": 15,
+          "feature": "age_missing",
+          "importance": 0.0
+        }
+      ]
+    },
+    "67/33 RF basic": {
+      "cut": "67/33",
+      "importance_kind": "Impurity importance",
+      "ranks": [
+        {
+          "rank": 1,
+          "feature": "glucose",
+          "importance": 0.26256147882292863
+        },
+        {
+          "rank": 2,
+          "feature": "bmi",
+          "importance": 0.1385031225515095
+        },
+        {
+          "rank": 3,
+          "feature": "age",
+          "importance": 0.13162004665398908
+        },
+        {
+          "rank": 4,
+          "feature": "dpf",
+          "importance": 0.10076234677505262
+        },
+        {
+          "rank": 5,
+          "feature": "insulin",
+          "importance": 0.08740631000382702
+        },
+        {
+          "rank": 6,
+          "feature": "skin_thickness",
+          "importance": 0.07813761891350601
+        },
+        {
+          "rank": 7,
+          "feature": "blood_pressure",
+          "importance": 0.07790417742326078
+        },
+        {
+          "rank": 8,
+          "feature": "pregnancies",
+          "importance": 0.07167674201260332
+        },
+        {
+          "rank": 9,
+          "feature": "skin_thickness_missing",
+          "importance": 0.014111500220851345
+        },
+        {
+          "rank": 10,
+          "feature": "insulin_missing",
+          "importance": 0.012320698490521354
+        },
+        {
+          "rank": 11,
+          "feature": "glucose_missing",
+          "importance": 0.009582573201342877
+        },
+        {
+          "rank": 12,
+          "feature": "blood_pressure_missing",
+          "importance": 0.0066707484252519576
+        },
+        {
+          "rank": 13,
+          "feature": "pregnancies_missing",
+          "importance": 0.004773392307893771
+        },
+        {
+          "rank": 14,
+          "feature": "bmi_missing",
+          "importance": 0.003969244197461727
+        }
+      ]
+    },
+    "67/33 RF tuned": {
+      "cut": "67/33",
+      "importance_kind": "Impurity importance",
+      "ranks": [
+        {
+          "rank": 1,
+          "feature": "glucose",
+          "importance": 0.4494502356228657
+        },
+        {
+          "rank": 2,
+          "feature": "age",
+          "importance": 0.1399099510526788
+        },
+        {
+          "rank": 3,
+          "feature": "bmi",
+          "importance": 0.1388150626468389
+        },
+        {
+          "rank": 4,
+          "feature": "insulin",
+          "importance": 0.07876062714817614
+        },
+        {
+          "rank": 5,
+          "feature": "dpf",
+          "importance": 0.05560831538469567
+        },
+        {
+          "rank": 6,
+          "feature": "skin_thickness",
+          "importance": 0.05437508097770884
+        },
+        {
+          "rank": 7,
+          "feature": "pregnancies",
+          "importance": 0.04443668950205771
+        },
+        {
+          "rank": 8,
+          "feature": "blood_pressure",
+          "importance": 0.025223686449304197
+        },
+        {
+          "rank": 9,
+          "feature": "skin_thickness_missing",
+          "importance": 0.005474146957099818
+        },
+        {
+          "rank": 10,
+          "feature": "glucose_missing",
+          "importance": 0.0032244603467749453
+        },
+        {
+          "rank": 11,
+          "feature": "insulin_missing",
+          "importance": 0.002151744671082094
+        },
+        {
+          "rank": 12,
+          "feature": "blood_pressure_missing",
+          "importance": 0.0012603545270686483
+        },
+        {
+          "rank": 13,
+          "feature": "pregnancies_missing",
+          "importance": 0.0007546535648272318
+        },
+        {
+          "rank": 14,
+          "feature": "bmi_missing",
+          "importance": 0.0005549911488214083
+        }
+      ]
+    },
+    "67/33 XGB basic": {
+      "cut": "67/33",
+      "importance_kind": "Share of total gain",
+      "ranks": [
+        {
+          "rank": 1,
+          "feature": "glucose",
+          "importance": 0.3552226265242185
+        },
+        {
+          "rank": 2,
+          "feature": "bmi",
+          "importance": 0.1487005222180463
+        },
+        {
+          "rank": 3,
+          "feature": "age",
+          "importance": 0.11867939294772313
+        },
+        {
+          "rank": 4,
+          "feature": "dpf",
+          "importance": 0.10670596358454054
+        },
+        {
+          "rank": 5,
+          "feature": "pregnancies",
+          "importance": 0.0765301168364608
+        },
+        {
+          "rank": 6,
+          "feature": "skin_thickness",
+          "importance": 0.06658470235123692
+        },
+        {
+          "rank": 7,
+          "feature": "blood_pressure",
+          "importance": 0.05827975967582734
+        },
+        {
+          "rank": 8,
+          "feature": "insulin",
+          "importance": 0.04325796652104418
+        },
+        {
+          "rank": 9,
+          "feature": "skin_thickness_missing",
+          "importance": 0.01844993029795471
+        },
+        {
+          "rank": 10,
+          "feature": "glucose_missing",
+          "importance": 0.00392990103792125
+        },
+        {
+          "rank": 11,
+          "feature": "insulin_missing",
+          "importance": 0.0036591180050263203
+        },
+        {
+          "rank": 12,
+          "feature": "pregnancies_missing",
+          "importance": 0.0
+        },
+        {
+          "rank": 13,
+          "feature": "blood_pressure_missing",
+          "importance": 0.0
+        },
+        {
+          "rank": 14,
+          "feature": "bmi_missing",
+          "importance": 0.0
+        }
+      ]
+    },
+    "67/33 XGB tuned": {
+      "cut": "67/33",
+      "importance_kind": "Share of total gain",
+      "ranks": [
+        {
+          "rank": 1,
+          "feature": "glucose",
+          "importance": 0.5295445871474879
+        },
+        {
+          "rank": 2,
+          "feature": "bmi",
+          "importance": 0.14455515614448433
+        },
+        {
+          "rank": 3,
+          "feature": "age",
+          "importance": 0.13993443348312457
+        },
+        {
+          "rank": 4,
+          "feature": "insulin",
+          "importance": 0.05610654466648362
+        },
+        {
+          "rank": 5,
+          "feature": "dpf",
+          "importance": 0.04143878293842932
+        },
+        {
+          "rank": 6,
+          "feature": "pregnancies",
+          "importance": 0.03104791853737997
+        },
+        {
+          "rank": 7,
+          "feature": "skin_thickness",
+          "importance": 0.02470318412641612
+        },
+        {
+          "rank": 8,
+          "feature": "blood_pressure",
+          "importance": 0.015968736547855248
+        },
+        {
+          "rank": 9,
+          "feature": "skin_thickness_missing",
+          "importance": 0.010604663981091965
+        },
+        {
+          "rank": 10,
+          "feature": "insulin_missing",
+          "importance": 0.006095992427247011
+        },
+        {
+          "rank": 11,
+          "feature": "pregnancies_missing",
+          "importance": 0.0
+        },
+        {
+          "rank": 12,
+          "feature": "glucose_missing",
+          "importance": 0.0
+        },
+        {
+          "rank": 13,
+          "feature": "blood_pressure_missing",
+          "importance": 0.0
+        },
+        {
+          "rank": 14,
+          "feature": "bmi_missing",
+          "importance": 0.0
+        }
+      ]
+    }
+  },
+  "exploratory_charts_cut": "83/17",
+  "pearson_lower_triangle_fit_part": {
+    "glucose": {
+      "pregnancies": 0.07263166057071262
+    },
+    "blood_pressure": {
+      "pregnancies": 0.1425323151417783,
+      "glucose": 0.21797366192481307
+    },
+    "skin_thickness": {
+      "pregnancies": 0.11198797998742058,
+      "glucose": 0.24515596414995963,
+      "blood_pressure": 0.19887823057745466
+    },
+    "insulin": {
+      "pregnancies": 0.06999995542471937,
+      "glucose": 0.5644673765385998,
+      "blood_pressure": 0.09119557104297936,
+      "skin_thickness": 0.19949606091878602
+    },
+    "bmi": {
+      "pregnancies": 0.032968234549977264,
+      "glucose": 0.2412713150024737,
+      "blood_pressure": 0.23714453815227204,
+      "skin_thickness": 0.6551094238729654,
+      "insulin": 0.22203565151751295
+    },
+    "dpf": {
+      "pregnancies": -0.06234779044398352,
+      "glucose": 0.07327522328696426,
+      "blood_pressure": -0.06803479669043443,
+      "skin_thickness": 0.09033020964273412,
+      "insulin": 0.10743849455140715,
+      "bmi": 0.11873460085850825
+    },
+    "age": {
+      "pregnancies": 0.5310837518099651,
+      "glucose": 0.26783908072968804,
+      "blood_pressure": 0.26836211354534967,
+      "skin_thickness": 0.18425512576498193,
+      "insulin": 0.25298418091259306,
+      "bmi": 0.01298317502043434,
+      "dpf": -0.00822974062673198
+    }
+  },
+  "positive_rate_by_pregnancy_and_glucose_fit_part": {
+    "bands": {
+      "0": {
+        "<100": {
+          "positive_rate": 0.08333333333333333,
+          "n": 12
+        },
+        "100–139": {
+          "positive_rate": 0.3333333333333333,
+          "n": 45
+        },
+        "≥140": {
+          "positive_rate": 0.7058823529411765,
+          "n": 17
+        }
+      },
+      "1–2": {
+        "<100": {
+          "positive_rate": 0.03773584905660377,
+          "n": 53
+        },
+        "100–139": {
+          "positive_rate": 0.15151515151515152,
+          "n": 66
+        },
+        "≥140": {
+          "positive_rate": 0.7777777777777778,
+          "n": 27
+        }
+      },
+      "3–5": {
+        "<100": {
+          "positive_rate": 0.06666666666666667,
+          "n": 30
+        },
+        "100–139": {
+          "positive_rate": 0.3137254901960784,
+          "n": 51
+        },
+        "≥140": {
+          "positive_rate": 0.631578947368421,
+          "n": 38
+        }
+      },
+      "6+": {
+        "<100": {
+          "positive_rate": 0.18181818181818182,
+          "n": 22
+        },
+        "100–139": {
+          "positive_rate": 0.4189189189189189,
+          "n": 74
+        },
+        "≥140": {
+          "positive_rate": 0.85,
+          "n": 40
+        }
+      }
+    },
+    "excluded_records": 41
+  },
+  "settings": {
+    "83/17 RF basic": {
+      "cut": "83/17",
+      "preprocessing": {
+        "flagged columns": [
+          "pregnancies",
+          "glucose",
+          "blood_pressure",
+          "skin_thickness",
+          "insulin",
+          "bmi",
+          "age"
+        ],
+        "median.pregnancies": 3.0,
+        "median.glucose": 116.5,
+        "median.blood_pressure": 72.0,
+        "median.skin_thickness": 29.0,
+        "median.insulin": 130.0,
+        "median.bmi": 32.0,
+        "median.dpf": 0.3745,
+        "median.age": 29.0,
+        "median.pregnancies_missing": 0.0,
+        "median.glucose_missing": 0.0,
+        "median.blood_pressure_missing": 0.0,
+        "median.skin_thickness_missing": 0.0,
+        "median.insulin_missing": 1.0,
+        "median.bmi_missing": 0.0,
+        "median.age_missing": 0.0,
+        "min.pregnancies": 0.0,
+        "min.glucose": 44.0,
+        "min.blood_pressure": 24.0,
+        "min.skin_thickness": 7.0,
+        "min.insulin": 14.0,
+        "min.bmi": 18.2,
+        "min.dpf": 0.085,
+        "min.age": 21.0,
+        "min.pregnancies_missing": 0.0,
+        "min.glucose_missing": 0.0,
+        "min.blood_pressure_missing": 0.0,
+        "min.skin_thickness_missing": 0.0,
+        "min.insulin_missing": 0.0,
+        "min.bmi_missing": 0.0,
+        "min.age_missing": 0.0,
+        "max.pregnancies": 17.0,
+        "max.glucose": 199.0,
+        "max.blood_pressure": 122.0,
+        "max.skin_thickness": 99.0,
+        "max.insulin": 846.0,
+        "max.bmi": 67.1,
+        "max.dpf": 2.42,
+        "max.age": 72.0,
+        "max.pregnancies_missing": 1.0,
+        "max.glucose_missing": 1.0,
+        "max.blood_pressure_missing": 1.0,
+        "max.skin_thickness_missing": 1.0,
+        "max.insulin_missing": 1.0,
+        "max.bmi_missing": 1.0,
+        "max.age_missing": 1.0
+      },
+      "random_forest": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 701,
+        "verbose": 0,
+        "warm_start": false,
+        "(trees fitted)": 100
+      }
+    },
+    "83/17 RF tuned": {
+      "cut": "83/17",
+      "preprocessing": {
+        "flagged columns": [
+          "pregnancies",
+          "glucose",
+          "blood_pressure",
+          "skin_thickness",
+          "insulin",
+          "bmi",
+          "age"
+        ],
+        "median.pregnancies": 3.0,
+        "median.glucose": 116.5,
+        "median.blood_pressure": 72.0,
+        "median.skin_thickness": 29.0,
+        "median.insulin": 130.0,
+        "median.bmi": 32.0,
+        "median.dpf": 0.3745,
+        "median.age": 29.0,
+        "median.pregnancies_missing": 0.0,
+        "median.glucose_missing": 0.0,
+        "median.blood_pressure_missing": 0.0,
+        "median.skin_thickness_missing": 0.0,
+        "median.insulin_missing": 1.0,
+        "median.bmi_missing": 0.0,
+        "median.age_missing": 0.0,
+        "min.pregnancies": 0.0,
+        "min.glucose": 44.0,
+        "min.blood_pressure": 24.0,
+        "min.skin_thickness": 7.0,
+        "min.insulin": 14.0,
+        "min.bmi": 18.2,
+        "min.dpf": 0.085,
+        "min.age": 21.0,
+        "min.pregnancies_missing": 0.0,
+        "min.glucose_missing": 0.0,
+        "min.blood_pressure_missing": 0.0,
+        "min.skin_thickness_missing": 0.0,
+        "min.insulin_missing": 0.0,
+        "min.bmi_missing": 0.0,
+        "min.age_missing": 0.0,
+        "max.pregnancies": 17.0,
+        "max.glucose": 199.0,
+        "max.blood_pressure": 122.0,
+        "max.skin_thickness": 99.0,
+        "max.insulin": 846.0,
+        "max.bmi": 67.1,
+        "max.dpf": 2.42,
+        "max.age": 72.0,
+        "max.pregnancies_missing": 1.0,
+        "max.glucose_missing": 1.0,
+        "max.blood_pressure_missing": 1.0,
+        "max.skin_thickness_missing": 1.0,
+        "max.insulin_missing": 1.0,
+        "max.bmi_missing": 1.0,
+        "max.age_missing": 1.0
+      },
+      "random_forest": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 12,
+        "max_features": "log2",
+        "max_leaf_nodes": null,
+        "max_samples": 0.8,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 12,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 201,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 701,
+        "verbose": 0,
+        "warm_start": false,
+        "(trees fitted)": 201
+      }
+    },
+    "83/17 XGB basic": {
+      "cut": "83/17",
+      "preprocessing": {
+        "flagged columns": [
+          "pregnancies",
+          "glucose",
+          "blood_pressure",
+          "skin_thickness",
+          "insulin",
+          "bmi",
+          "age"
+        ],
+        "median.pregnancies": 3.0,
+        "median.glucose": 116.5,
+        "median.blood_pressure": 72.0,
+        "median.skin_thickness": 29.0,
+        "median.insulin": 130.0,
+        "median.bmi": 32.0,
+        "median.dpf": 0.3745,
+        "median.age": 29.0,
+        "median.pregnancies_missing": 0.0,
+        "median.glucose_missing": 0.0,
+        "median.blood_pressure_missing": 0.0,
+        "median.skin_thickness_missing": 0.0,
+        "median.insulin_missing": 1.0,
+        "median.bmi_missing": 0.0,
+        "median.age_missing": 0.0,
+        "min.pregnancies": 0.0,
+        "min.glucose": 44.0,
+        "min.blood_pressure": 24.0,
+        "min.skin_thickness": 7.0,
+        "min.insulin": 14.0,
+        "min.bmi": 18.2,
+        "min.dpf": 0.085,
+        "min.age": 21.0,
+        "min.pregnancies_missing": 0.0,
+        "min.glucose_missing": 0.0,
+        "min.blood_pressure_missing": 0.0,
+        "min.skin_thickness_missing": 0.0,
+        "min.insulin_missing": 0.0,
+        "min.bmi_missing": 0.0,
+        "min.age_missing": 0.0,
+        "max.pregnancies": 17.0,
+        "max.glucose": 199.0,
+        "max.blood_pressure": 122.0,
+        "max.skin_thickness": 99.0,
+        "max.insulin": 846.0,
+        "max.bmi": 67.1,
+        "max.dpf": 2.42,
+        "max.age": 72.0,
+        "max.pregnancies_missing": 1.0,
+        "max.glucose_missing": 1.0,
+        "max.blood_pressure_missing": 1.0,
+        "max.skin_thickness_missing": 1.0,
+        "max.insulin_missing": 1.0,
+        "max.bmi_missing": 1.0,
+        "max.age_missing": 1.0
+      },
+      "xgboost_wrapper": {
+        "objective": "binary:logistic",
+        "enable_categorical": false,
+        "eval_metric": "logloss",
+        "missing": null,
+        "n_jobs": 1,
+        "random_state": 701,
+        "nthread": 1
+      },
+      "xgboost_booster": {
+        "generic_param.device": "cpu",
+        "generic_param.nthread": "1",
+        "generic_param.seed": "701",
+        "generic_param.seed_per_iteration": "0",
+        "generic_param.validate_parameters": "1",
+        "booster.gbtree_model_param.num_parallel_tree": "1",
+        "booster.gbtree_model_param.num_trees": "100",
+        "booster.gbtree_train_param.process_type": "default",
+        "booster.gbtree_train_param.tree_method": "auto",
+        "booster.gbtree_train_param.updater": "grow_quantile_histmaker",
+        "booster.gbtree_train_param.updater_seq": "grow_quantile_histmaker",
+        "booster.name": "gbtree",
+        "booster.specified_updater": false,
+        "booster.tree_train_param.cache_opt": "1",
+        "booster.tree_train_param.colsample_bylevel": "1",
+        "booster.tree_train_param.colsample_bynode": "1",
+        "booster.tree_train_param.colsample_bytree": "1",
+        "booster.tree_train_param.gamma": "0",
+        "booster.tree_train_param.grow_policy": "depthwise",
+        "booster.tree_train_param.interaction_constraints": "",
+        "booster.tree_train_param.learning_rate": "0.300000012",
+        "booster.tree_train_param.max_bin": "256",
+        "booster.tree_train_param.max_delta_step": "0",
+        "booster.tree_train_param.max_depth": "6",
+        "booster.tree_train_param.max_leaves": "0",
+        "booster.tree_train_param.min_child_weight": "1",
+        "booster.tree_train_param.monotone_constraints": "()",
+        "booster.tree_train_param.reg_alpha": "0",
+        "booster.tree_train_param.reg_lambda": "1",
+        "booster.tree_train_param.sampling_method": "uniform",
+        "booster.tree_train_param.sketch_ratio": "2",
+        "booster.tree_train_param.sparse_threshold": "0.20000000000000001",
+        "booster.tree_train_param.subsample": "1",
+        "booster.updater[0].hist_train_param.extmem_single_page": "0",
+        "booster.updater[0].hist_train_param.max_cached_hist_node": "18446744073709551615",
+        "booster.updater[0].name": "grow_quantile_histmaker",
+        "learner_model_param.base_score": "[3.604651E-1]",
+        "learner_model_param.boost_from_average": "1",
+        "learner_model_param.num_class": "0",
+        "learner_model_param.num_feature": "15",
+        "learner_model_param.num_target": "1",
+        "learner_train_param.booster": "gbtree",
+        "learner_train_param.disable_default_eval_metric": "0",
+        "learner_train_param.objective": "binary:logistic",
+        "metrics[0].name": "logloss",
+        "objective.name": "binary:logistic",
+        "objective.reg_loss_param.scale_pos_weight": "1",
+        "(boosted rounds)": 100,
+        "(xgboost version)": "3.1.2"
+      }
+    },
+    "83/17 XGB tuned": {
+      "cut": "83/17",
+      "preprocessing": {
+        "flagged columns": [
+          "pregnancies",
+          "glucose",
+          "blood_pressure",
+          "skin_thickness",
+          "insulin",
+          "bmi",
+          "age"
+        ],
+        "median.pregnancies": 3.0,
+        "median.glucose": 116.5,
+        "median.blood_pressure": 72.0,
+        "median.skin_thickness": 29.0,
+        "median.insulin": 130.0,
+        "median.bmi": 32.0,
+        "median.dpf": 0.3745,
+        "median.age": 29.0,
+        "median.pregnancies_missing": 0.0,
+        "median.glucose_missing": 0.0,
+        "median.blood_pressure_missing": 0.0,
+        "median.skin_thickness_missing": 0.0,
+        "median.insulin_missing": 1.0,
+        "median.bmi_missing": 0.0,
+        "median.age_missing": 0.0,
+        "min.pregnancies": 0.0,
+        "min.glucose": 44.0,
+        "min.blood_pressure": 24.0,
+        "min.skin_thickness": 7.0,
+        "min.insulin": 14.0,
+        "min.bmi": 18.2,
+        "min.dpf": 0.085,
+        "min.age": 21.0,
+        "min.pregnancies_missing": 0.0,
+        "min.glucose_missing": 0.0,
+        "min.blood_pressure_missing": 0.0,
+        "min.skin_thickness_missing": 0.0,
+        "min.insulin_missing": 0.0,
+        "min.bmi_missing": 0.0,
+        "min.age_missing": 0.0,
+        "max.pregnancies": 17.0,
+        "max.glucose": 199.0,
+        "max.blood_pressure": 122.0,
+        "max.skin_thickness": 99.0,
+        "max.insulin": 846.0,
+        "max.bmi": 67.1,
+        "max.dpf": 2.42,
+        "max.age": 72.0,
+        "max.pregnancies_missing": 1.0,
+        "max.glucose_missing": 1.0,
+        "max.blood_pressure_missing": 1.0,
+        "max.skin_thickness_missing": 1.0,
+        "max.insulin_missing": 1.0,
+        "max.bmi_missing": 1.0,
+        "max.age_missing": 1.0
+      },
+      "xgboost_wrapper": {
+        "objective": "binary:logistic",
+        "colsample_bytree": 0.7032314694286762,
+        "enable_categorical": false,
+        "eval_metric": "logloss",
+        "gamma": 0.9669703427654042,
+        "learning_rate": 0.014815291961726667,
+        "max_depth": 8,
+        "min_child_weight": 8.565810076915604,
+        "missing": null,
+        "n_estimators": 558,
+        "n_jobs": 1,
+        "random_state": 701,
+        "reg_alpha": 0.7074175265925507,
+        "reg_lambda": 0.6445292819898173,
+        "subsample": 0.7918851907267654,
+        "nthread": 1
+      },
+      "xgboost_booster": {
+        "generic_param.device": "cpu",
+        "generic_param.nthread": "1",
+        "generic_param.seed": "701",
+        "generic_param.seed_per_iteration": "0",
+        "generic_param.validate_parameters": "1",
+        "booster.gbtree_model_param.num_parallel_tree": "1",
+        "booster.gbtree_model_param.num_trees": "558",
+        "booster.gbtree_train_param.process_type": "default",
+        "booster.gbtree_train_param.tree_method": "auto",
+        "booster.gbtree_train_param.updater": "grow_quantile_histmaker",
+        "booster.gbtree_train_param.updater_seq": "grow_quantile_histmaker",
+        "booster.name": "gbtree",
+        "booster.specified_updater": false,
+        "booster.tree_train_param.cache_opt": "1",
+        "booster.tree_train_param.colsample_bylevel": "1",
+        "booster.tree_train_param.colsample_bynode": "1",
+        "booster.tree_train_param.colsample_bytree": "0.703231454",
+        "booster.tree_train_param.gamma": "0.966970325",
+        "booster.tree_train_param.grow_policy": "depthwise",
+        "booster.tree_train_param.interaction_constraints": "",
+        "booster.tree_train_param.learning_rate": "0.0148152923",
+        "booster.tree_train_param.max_bin": "256",
+        "booster.tree_train_param.max_delta_step": "0",
+        "booster.tree_train_param.max_depth": "8",
+        "booster.tree_train_param.max_leaves": "0",
+        "booster.tree_train_param.min_child_weight": "8.5658102",
+        "booster.tree_train_param.monotone_constraints": "()",
+        "booster.tree_train_param.reg_alpha": "0.707417548",
+        "booster.tree_train_param.reg_lambda": "0.644529283",
+        "booster.tree_train_param.sampling_method": "uniform",
+        "booster.tree_train_param.sketch_ratio": "2",
+        "booster.tree_train_param.sparse_threshold": "0.20000000000000001",
+        "booster.tree_train_param.subsample": "0.791885197",
+        "booster.updater[0].hist_train_param.extmem_single_page": "0",
+        "booster.updater[0].hist_train_param.max_cached_hist_node": "18446744073709551615",
+        "booster.updater[0].name": "grow_quantile_histmaker",
+        "learner_model_param.base_score": "[3.604651E-1]",
+        "learner_model_param.boost_from_average": "1",
+        "learner_model_param.num_class": "0",
+        "learner_model_param.num_feature": "15",
+        "learner_model_param.num_target": "1",
+        "learner_train_param.booster": "gbtree",
+        "learner_train_param.disable_default_eval_metric": "0",
+        "learner_train_param.objective": "binary:logistic",
+        "metrics[0].name": "logloss",
+        "objective.name": "binary:logistic",
+        "objective.reg_loss_param.scale_pos_weight": "1",
+        "(boosted rounds)": 558,
+        "(xgboost version)": "3.1.2"
+      }
+    },
+    "67/33 RF basic": {
+      "cut": "67/33",
+      "preprocessing": {
+        "flagged columns": [
+          "pregnancies",
+          "glucose",
+          "blood_pressure",
+          "skin_thickness",
+          "insulin",
+          "bmi"
+        ],
+        "median.pregnancies": 3.0,
+        "median.glucose": 117.0,
+        "median.blood_pressure": 72.0,
+        "median.skin_thickness": 28.0,
+        "median.insulin": 130.0,
+        "median.bmi": 31.6,
+        "median.dpf": 0.369,
+        "median.age": 28.0,
+        "median.pregnancies_missing": 0.0,
+        "median.glucose_missing": 0.0,
+        "median.blood_pressure_missing": 0.0,
+        "median.skin_thickness_missing": 0.0,
+        "median.insulin_missing": 1.0,
+        "median.bmi_missing": 0.0,
+        "min.pregnancies": 0.0,
+        "min.glucose": 57.0,
+        "min.blood_pressure": 24.0,
+        "min.skin_thickness": 7.0,
+        "min.insulin": 16.0,
+        "min.bmi": 18.2,
+        "min.dpf": 0.084,
+        "min.age": 21.0,
+        "min.pregnancies_missing": 0.0,
+        "min.glucose_missing": 0.0,
+        "min.blood_pressure_missing": 0.0,
+        "min.skin_thickness_missing": 0.0,
+        "min.insulin_missing": 0.0,
+        "min.bmi_missing": 0.0,
+        "max.pregnancies": 13.0,
+        "max.glucose": 199.0,
+        "max.blood_pressure": 122.0,
+        "max.skin_thickness": 99.0,
+        "max.insulin": 846.0,
+        "max.bmi": 67.1,
+        "max.dpf": 2.288,
+        "max.age": 72.0,
+        "max.pregnancies_missing": 1.0,
+        "max.glucose_missing": 1.0,
+        "max.blood_pressure_missing": 1.0,
+        "max.skin_thickness_missing": 1.0,
+        "max.insulin_missing": 1.0,
+        "max.bmi_missing": 1.0
+      },
+      "random_forest": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 701,
+        "verbose": 0,
+        "warm_start": false,
+        "(trees fitted)": 100
+      }
+    },
+    "67/33 RF tuned": {
+      "cut": "67/33",
+      "preprocessing": {
+        "flagged columns": [
+          "pregnancies",
+          "glucose",
+          "blood_pressure",
+          "skin_thickness",
+          "insulin",
+          "bmi"
+        ],
+        "median.pregnancies": 3.0,
+        "median.glucose": 117.0,
+        "median.blood_pressure": 72.0,
+        "median.skin_thickness": 28.0,
+        "median.insulin": 130.0,
+        "median.bmi": 31.6,
+        "median.dpf": 0.369,
+        "median.age": 28.0,
+        "median.pregnancies_missing": 0.0,
+        "median.glucose_missing": 0.0,
+        "median.blood_pressure_missing": 0.0,
+        "median.skin_thickness_missing": 0.0,
+        "median.insulin_missing": 1.0,
+        "median.bmi_missing": 0.0,
+        "min.pregnancies": 0.0,
+        "min.glucose": 57.0,
+        "min.blood_pressure": 24.0,
+        "min.skin_thickness": 7.0,
+        "min.insulin": 16.0,
+        "min.bmi": 18.2,
+        "min.dpf": 0.084,
+        "min.age": 21.0,
+        "min.pregnancies_missing": 0.0,
+        "min.glucose_missing": 0.0,
+        "min.blood_pressure_missing": 0.0,
+        "min.skin_thickness_missing": 0.0,
+        "min.insulin_missing": 0.0,
+        "min.bmi_missing": 0.0,
+        "max.pregnancies": 13.0,
+        "max.glucose": 199.0,
+        "max.blood_pressure": 122.0,
+        "max.skin_thickness": 99.0,
+        "max.insulin": 846.0,
+        "max.bmi": 67.1,
+        "max.dpf": 2.288,
+        "max.age": 72.0,
+        "max.pregnancies_missing": 1.0,
+        "max.glucose_missing": 1.0,
+        "max.blood_pressure_missing": 1.0,
+        "max.skin_thickness_missing": 1.0,
+        "max.insulin_missing": 1.0,
+        "max.bmi_missing": 1.0
+      },
+      "random_forest": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "entropy",
+        "max_depth": 4,
+        "max_features": 0.5,
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 2,
+        "min_samples_split": 6,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 772,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 701,
+        "verbose": 0,
+        "warm_start": false,
+        "(trees fitted)": 772
+      }
+    },
+    "67/33 XGB basic": {
+      "cut": "67/33",
+      "preprocessing": {
+        "flagged columns": [
+          "pregnancies",
+          "glucose",
+          "blood_pressure",
+          "skin_thickness",
+          "insulin",
+          "bmi"
+        ],
+        "median.pregnancies": 3.0,
+        "median.glucose": 117.0,
+        "median.blood_pressure": 72.0,
+        "median.skin_thickness": 28.0,
+        "median.insulin": 130.0,
+        "median.bmi": 31.6,
+        "median.dpf": 0.369,
+        "median.age": 28.0,
+        "median.pregnancies_missing": 0.0,
+        "median.glucose_missing": 0.0,
+        "median.blood_pressure_missing": 0.0,
+        "median.skin_thickness_missing": 0.0,
+        "median.insulin_missing": 1.0,
+        "median.bmi_missing": 0.0,
+        "min.pregnancies": 0.0,
+        "min.glucose": 57.0,
+        "min.blood_pressure": 24.0,
+        "min.skin_thickness": 7.0,
+        "min.insulin": 16.0,
+        "min.bmi": 18.2,
+        "min.dpf": 0.084,
+        "min.age": 21.0,
+        "min.pregnancies_missing": 0.0,
+        "min.glucose_missing": 0.0,
+        "min.blood_pressure_missing": 0.0,
+        "min.skin_thickness_missing": 0.0,
+        "min.insulin_missing": 0.0,
+        "min.bmi_missing": 0.0,
+        "max.pregnancies": 13.0,
+        "max.glucose": 199.0,
+        "max.blood_pressure": 122.0,
+        "max.skin_thickness": 99.0,
+        "max.insulin": 846.0,
+        "max.bmi": 67.1,
+        "max.dpf": 2.288,
+        "max.age": 72.0,
+        "max.pregnancies_missing": 1.0,
+        "max.glucose_missing": 1.0,
+        "max.blood_pressure_missing": 1.0,
+        "max.skin_thickness_missing": 1.0,
+        "max.insulin_missing": 1.0,
+        "max.bmi_missing": 1.0
+      },
+      "xgboost_wrapper": {
+        "objective": "binary:logistic",
+        "enable_categorical": false,
+        "eval_metric": "logloss",
+        "missing": null,
+        "n_jobs": 1,
+        "random_state": 701,
+        "nthread": 1
+      },
+      "xgboost_booster": {
+        "generic_param.device": "cpu",
+        "generic_param.nthread": "1",
+        "generic_param.seed": "701",
+        "generic_param.seed_per_iteration": "0",
+        "generic_param.validate_parameters": "1",
+        "booster.gbtree_model_param.num_parallel_tree": "1",
+        "booster.gbtree_model_param.num_trees": "100",
+        "booster.gbtree_train_param.process_type": "default",
+        "booster.gbtree_train_param.tree_method": "auto",
+        "booster.gbtree_train_param.updater": "grow_quantile_histmaker",
+        "booster.gbtree_train_param.updater_seq": "grow_quantile_histmaker",
+        "booster.name": "gbtree",
+        "booster.specified_updater": false,
+        "booster.tree_train_param.cache_opt": "1",
+        "booster.tree_train_param.colsample_bylevel": "1",
+        "booster.tree_train_param.colsample_bynode": "1",
+        "booster.tree_train_param.colsample_bytree": "1",
+        "booster.tree_train_param.gamma": "0",
+        "booster.tree_train_param.grow_policy": "depthwise",
+        "booster.tree_train_param.interaction_constraints": "",
+        "booster.tree_train_param.learning_rate": "0.300000012",
+        "booster.tree_train_param.max_bin": "256",
+        "booster.tree_train_param.max_delta_step": "0",
+        "booster.tree_train_param.max_depth": "6",
+        "booster.tree_train_param.max_leaves": "0",
+        "booster.tree_train_param.min_child_weight": "1",
+        "booster.tree_train_param.monotone_constraints": "()",
+        "booster.tree_train_param.reg_alpha": "0",
+        "booster.tree_train_param.reg_lambda": "1",
+        "booster.tree_train_param.sampling_method": "uniform",
+        "booster.tree_train_param.sketch_ratio": "2",
+        "booster.tree_train_param.sparse_threshold": "0.20000000000000001",
+        "booster.tree_train_param.subsample": "1",
+        "booster.updater[0].hist_train_param.extmem_single_page": "0",
+        "booster.updater[0].hist_train_param.max_cached_hist_node": "18446744073709551615",
+        "booster.updater[0].name": "grow_quantile_histmaker",
+        "learner_model_param.base_score": "[3.2692307E-1]",
+        "learner_model_param.boost_from_average": "1",
+        "learner_model_param.num_class": "0",
+        "learner_model_param.num_feature": "14",
+        "learner_model_param.num_target": "1",
+        "learner_train_param.booster": "gbtree",
+        "learner_train_param.disable_default_eval_metric": "0",
+        "learner_train_param.objective": "binary:logistic",
+        "metrics[0].name": "logloss",
+        "objective.name": "binary:logistic",
+        "objective.reg_loss_param.scale_pos_weight": "1",
+        "(boosted rounds)": 100,
+        "(xgboost version)": "3.1.2"
+      }
+    },
+    "67/33 XGB tuned": {
+      "cut": "67/33",
+      "preprocessing": {
+        "flagged columns": [
+          "pregnancies",
+          "glucose",
+          "blood_pressure",
+          "skin_thickness",
+          "insulin",
+          "bmi"
+        ],
+        "median.pregnancies": 3.0,
+        "median.glucose": 117.0,
+        "median.blood_pressure": 72.0,
+        "median.skin_thickness": 28.0,
+        "median.insulin": 130.0,
+        "median.bmi": 31.6,
+        "median.dpf": 0.369,
+        "median.age": 28.0,
+        "median.pregnancies_missing": 0.0,
+        "median.glucose_missing": 0.0,
+        "median.blood_pressure_missing": 0.0,
+        "median.skin_thickness_missing": 0.0,
+        "median.insulin_missing": 1.0,
+        "median.bmi_missing": 0.0,
+        "min.pregnancies": 0.0,
+        "min.glucose": 57.0,
+        "min.blood_pressure": 24.0,
+        "min.skin_thickness": 7.0,
+        "min.insulin": 16.0,
+        "min.bmi": 18.2,
+        "min.dpf": 0.084,
+        "min.age": 21.0,
+        "min.pregnancies_missing": 0.0,
+        "min.glucose_missing": 0.0,
+        "min.blood_pressure_missing": 0.0,
+        "min.skin_thickness_missing": 0.0,
+        "min.insulin_missing": 0.0,
+        "min.bmi_missing": 0.0,
+        "max.pregnancies": 13.0,
+        "max.glucose": 199.0,
+        "max.blood_pressure": 122.0,
+        "max.skin_thickness": 99.0,
+        "max.insulin": 846.0,
+        "max.bmi": 67.1,
+        "max.dpf": 2.288,
+        "max.age": 72.0,
+        "max.pregnancies_missing": 1.0,
+        "max.glucose_missing": 1.0,
+        "max.blood_pressure_missing": 1.0,
+        "max.skin_thickness_missing": 1.0,
+        "max.insulin_missing": 1.0,
+        "max.bmi_missing": 1.0
+      },
+      "xgboost_wrapper": {
+        "objective": "binary:logistic",
+        "colsample_bytree": 0.8238047298142308,
+        "enable_categorical": false,
+        "eval_metric": "logloss",
+        "gamma": 3.8403769671683614,
+        "learning_rate": 0.17812780181430646,
+        "max_depth": 7,
+        "min_child_weight": 7.35637846380051,
+        "missing": null,
+        "n_estimators": 260,
+        "n_jobs": 1,
+        "random_state": 701,
+        "reg_alpha": 0.0021524752648168504,
+        "reg_lambda": 0.23362448614098702,
+        "subsample": 0.8466822666806508,
+        "nthread": 1
+      },
+      "xgboost_booster": {
+        "generic_param.device": "cpu",
+        "generic_param.nthread": "1",
+        "generic_param.seed": "701",
+        "generic_param.seed_per_iteration": "0",
+        "generic_param.validate_parameters": "1",
+        "booster.gbtree_model_param.num_parallel_tree": "1",
+        "booster.gbtree_model_param.num_trees": "260",
+        "booster.gbtree_train_param.process_type": "default",
+        "booster.gbtree_train_param.tree_method": "auto",
+        "booster.gbtree_train_param.updater": "grow_quantile_histmaker",
+        "booster.gbtree_train_param.updater_seq": "grow_quantile_histmaker",
+        "booster.name": "gbtree",
+        "booster.specified_updater": false,
+        "booster.tree_train_param.cache_opt": "1",
+        "booster.tree_train_param.colsample_bylevel": "1",
+        "booster.tree_train_param.colsample_bynode": "1",
+        "booster.tree_train_param.colsample_bytree": "0.823804736",
+        "booster.tree_train_param.gamma": "3.84037685",
+        "booster.tree_train_param.grow_policy": "depthwise",
+        "booster.tree_train_param.interaction_constraints": "",
+        "booster.tree_train_param.learning_rate": "0.178127795",
+        "booster.tree_train_param.max_bin": "256",
+        "booster.tree_train_param.max_delta_step": "0",
+        "booster.tree_train_param.max_depth": "7",
+        "booster.tree_train_param.max_leaves": "0",
+        "booster.tree_train_param.min_child_weight": "7.35637856",
+        "booster.tree_train_param.monotone_constraints": "()",
+        "booster.tree_train_param.reg_alpha": "0.0021524753",
+        "booster.tree_train_param.reg_lambda": "0.233624488",
+        "booster.tree_train_param.sampling_method": "uniform",
+        "booster.tree_train_param.sketch_ratio": "2",
+        "booster.tree_train_param.sparse_threshold": "0.20000000000000001",
+        "booster.tree_train_param.subsample": "0.84668225",
+        "booster.updater[0].hist_train_param.extmem_single_page": "0",
+        "booster.updater[0].hist_train_param.max_cached_hist_node": "18446744073709551615",
+        "booster.updater[0].name": "grow_quantile_histmaker",
+        "learner_model_param.base_score": "[3.2692307E-1]",
+        "learner_model_param.boost_from_average": "1",
+        "learner_model_param.num_class": "0",
+        "learner_model_param.num_feature": "14",
+        "learner_model_param.num_target": "1",
+        "learner_train_param.booster": "gbtree",
+        "learner_train_param.disable_default_eval_metric": "0",
+        "learner_train_param.objective": "binary:logistic",
+        "metrics[0].name": "logloss",
+        "objective.name": "binary:logistic",
+        "objective.reg_loss_param.scale_pos_weight": "1",
+        "(boosted rounds)": 260,
+        "(xgboost version)": "3.1.2"
+      }
+    }
+  },
+  "charts": [
+    "charts/01_class_balance.png",
+    "charts/02_outcome_violins.png",
+    "charts/03_pearson_lower_triangle.png",
+    "charts/04_positive_rate_glucose_by_pregnancy.png",
+    "charts/05_confusion_83_17_rf_basic.png",
+    "charts/05_confusion_83_17_rf_tuned.png",
+    "charts/05_confusion_83_17_xgb_basic.png",
+    "charts/05_confusion_83_17_xgb_tuned.png",
+    "charts/05_confusion_67_33_rf_basic.png",
+    "charts/05_confusion_67_33_rf_tuned.png",
+    "charts/05_confusion_67_33_xgb_basic.png",
+    "charts/05_confusion_67_33_xgb_tuned.png",
+    "charts/06_trees_83_17_rf_basic.png",
+    "charts/06_trees_83_17_rf_tuned.png",
+    "charts/06_boosting_rounds_83_17_xgb_basic.png",
+    "charts/06_boosting_rounds_83_17_xgb_tuned.png",
+    "charts/06_trees_67_33_rf_basic.png",
+    "charts/06_trees_67_33_rf_tuned.png",
+    "charts/06_boosting_rounds_67_33_xgb_basic.png",
+    "charts/06_boosting_rounds_67_33_xgb_tuned.png",
+    "charts/07_feature_ranks_83_17.png",
+    "charts/07_feature_ranks_67_33.png",
+    "charts/08_age_error_curve_83_17.png",
+    "charts/08_age_error_curve_67_33.png"
+  ],
+  "versions": {
+    "numpy": "2.2.5",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "sklearn": "1.8.0",
+    "xgboost": "3.1.2",
+    "matplotlib": "3.10.3"
+  }
+}

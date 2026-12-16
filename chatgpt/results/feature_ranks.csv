@@ -1,0 +1,17 @@
+rank,feature,importance,display_name,missing_flag
+1,glucose,0.25820267096124977,Glucose,False
+2,bmi,0.1550221076709703,BMI,False
+3,age,0.12770476627460592,Age,False
+4,pedigree,0.10589468632515242,Diabetes pedigree,False
+5,insulin,0.08410746191641108,Insulin,False
+6,pregnancies,0.08162215773165249,Pregnancies,False
+7,pressure,0.0714118974037045,Blood pressure,False
+8,skin,0.07103998814144093,Skin thickness,False
+9,skin_isna,0.011076427695680058,Skin thickness missing,True
+10,insulin_isna,0.009267254909852963,Insulin missing,True
+11,glucose_isna,0.007774487893322846,Glucose missing,True
+12,pressure_isna,0.0076958192269856425,Blood pressure missing,True
+13,bmi_isna,0.004364149779634664,BMI missing,True
+14,pregnancies_isna,0.004041334959653162,Pregnancies missing,True
+15,age_isna,0.0007747891096832362,Age missing,True
+16,pedigree_isna,0.0,Diabetes pedigree missing,True

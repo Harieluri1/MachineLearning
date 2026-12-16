@@ -1,0 +1,8737 @@
+{
+  "age_errors": [
+    {
+      "FN": 8,
+      "FP": 4,
+      "age": "18-29",
+      "errors": 12,
+      "rate": 0.18181818181818182,
+      "records": 66
+    },
+    {
+      "FN": 3,
+      "FP": 2,
+      "age": "30-39",
+      "errors": 5,
+      "rate": 0.1724137931034483,
+      "records": 29
+    },
+    {
+      "FN": 3,
+      "FP": 6,
+      "age": "40-49",
+      "errors": 9,
+      "rate": 0.375,
+      "records": 24
+    },
+    {
+      "FN": 2,
+      "FP": 1,
+      "age": "50-59",
+      "errors": 3,
+      "rate": 0.75,
+      "records": 4
+    },
+    {
+      "FN": 0,
+      "FP": 3,
+      "age": "60-100",
+      "errors": 3,
+      "rate": 0.375,
+      "records": 8
+    },
+    {
+      "FN": 0,
+      "FP": 0,
+      "age": "Missing / Out of range",
+      "errors": 0,
+      "rate": null,
+      "records": 0
+    }
+  ],
+  "all_fit_count": 508,
+  "all_fits_path": "results/all_fits.json",
+  "combined_pdf": "charts/model_charts.pdf",
+  "curve_scores": [
+    {
+      "F1": 0.6511627906976745,
+      "FN": 12,
+      "FP": 18,
+      "MCC": 0.4806409357808266,
+      "ROC_AUC": 0.835814606741573,
+      "TN": 71,
+      "TP": 28,
+      "accuracy": 0.7674418604651163,
+      "average_precision": 0.6838068329968258,
+      "balanced_accuracy": 0.748876404494382,
+      "cut": "83-17",
+      "family": "RF",
+      "log_loss": 0.4647025491489757,
+      "n": 129,
+      "precision": 0.6086956521739131,
+      "recall": 0.7,
+      "specificity": 0.797752808988764,
+      "variant": "plain"
+    },
+    {
+      "F1": 0.6170212765957447,
+      "FN": 11,
+      "FP": 25,
+      "MCC": 0.41636993179128,
+      "ROC_AUC": 0.8132022471910112,
+      "TN": 64,
+      "TP": 29,
+      "accuracy": 0.7209302325581395,
+      "average_precision": 0.6268401653022029,
+      "balanced_accuracy": 0.7220505617977528,
+      "cut": "83-17",
+      "family": "XGB",
+      "log_loss": 0.7167262426033657,
+      "n": 129,
+      "precision": 0.5370370370370371,
+      "recall": 0.725,
+      "specificity": 0.7191011235955056,
+      "variant": "plain"
+    },
+    {
+      "F1": 0.6153846153846154,
+      "FN": 18,
+      "FP": 7,
+      "MCC": 0.46381618380596706,
+      "ROC_AUC": 0.7702278083267871,
+      "TN": 60,
+      "TP": 20,
+      "accuracy": 0.7619047619047619,
+      "average_precision": 0.697628883251932,
+      "balanced_accuracy": 0.7109190887666929,
+      "cut": "67-33",
+      "family": "RF",
+      "log_loss": 0.5415117099824852,
+      "n": 105,
+      "precision": 0.7407407407407407,
+      "recall": 0.5263157894736842,
+      "specificity": 0.8955223880597015,
+      "variant": "tuned"
+    },
+    {
+      "F1": 0.5882352941176471,
+      "FN": 18,
+      "FP": 10,
+      "MCC": 0.4010982566266911,
+      "ROC_AUC": 0.7643362136684996,
+      "TN": 57,
+      "TP": 20,
+      "accuracy": 0.7333333333333333,
+      "average_precision": 0.7037797950562271,
+      "balanced_accuracy": 0.6885310290652003,
+      "cut": "67-33",
+      "family": "XGB",
+      "log_loss": 0.547941701692431,
+      "n": 105,
+      "precision": 0.6666666666666666,
+      "recall": 0.5263157894736842,
+      "specificity": 0.8507462686567164,
+      "variant": "tuned"
+    },
+    {
+      "F1": 0.5882352941176471,
+      "FN": 15,
+      "FP": 20,
+      "MCC": 0.38845790661453006,
+      "ROC_AUC": 0.8348314606741573,
+      "TN": 69,
+      "TP": 25,
+      "accuracy": 0.7286821705426356,
+      "average_precision": 0.674959095574325,
+      "balanced_accuracy": 0.7001404494382022,
+      "cut": "83-17",
+      "family": "XGB",
+      "log_loss": 0.4775497655961581,
+      "n": 129,
+      "precision": 0.5555555555555556,
+      "recall": 0.625,
+      "specificity": 0.7752808988764045,
+      "variant": "tuned"
+    },
+    {
+      "F1": 0.5846153846153846,
+      "FN": 19,
+      "FP": 8,
+      "MCC": 0.4184710261713055,
+      "ROC_AUC": 0.7674783974862529,
+      "TN": 59,
+      "TP": 19,
+      "accuracy": 0.7428571428571429,
+      "average_precision": 0.694361603777712,
+      "balanced_accuracy": 0.6902985074626866,
+      "cut": "67-33",
+      "family": "RF",
+      "log_loss": 0.5490319838819218,
+      "n": 105,
+      "precision": 0.7037037037037037,
+      "recall": 0.5,
+      "specificity": 0.8805970149253731,
+      "variant": "plain"
+    },
+    {
+      "F1": 0.5714285714285714,
+      "FN": 18,
+      "FP": 15,
+      "MCC": 0.39010363333751585,
+      "ROC_AUC": 0.8376404494382023,
+      "TN": 74,
+      "TP": 22,
+      "accuracy": 0.7441860465116279,
+      "average_precision": 0.6610293546866488,
+      "balanced_accuracy": 0.6907303370786517,
+      "cut": "83-17",
+      "family": "RF",
+      "log_loss": 0.4609793131821758,
+      "n": 129,
+      "precision": 0.5945945945945946,
+      "recall": 0.55,
+      "specificity": 0.8314606741573034,
+      "variant": "tuned"
+    },
+    {
+      "F1": 0.53125,
+      "FN": 21,
+      "FP": 9,
+      "MCC": 0.3485209603852442,
+      "ROC_AUC": 0.7297721916732129,
+      "TN": 58,
+      "TP": 17,
+      "accuracy": 0.7142857142857143,
+      "average_precision": 0.6783797887952535,
+      "balanced_accuracy": 0.6565200314218381,
+      "cut": "67-33",
+      "family": "XGB",
+      "log_loss": 0.7945702105100247,
+      "n": 105,
+      "precision": 0.6538461538461539,
+      "recall": 0.4473684210526316,
+      "specificity": 0.8656716417910447,
+      "variant": "plain"
+    }
+  ],
+  "curves": [
+    {
+      "curve_F1": 0.5432098765432098,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8540540540540541,
+      "step": 1,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5420560747663551,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8470588235294118,
+      "step": 2,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5432098765432098,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9016393442622951,
+      "step": 3,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6021505376344086,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9219143576826196,
+      "step": 4,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5609756097560976,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.967741935483871,
+      "step": 5,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5684210526315789,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9583333333333334,
+      "step": 6,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5747126436781609,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.975609756097561,
+      "step": 7,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5869565217391305,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9841269841269841,
+      "step": 8,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5476190476190477,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9837837837837838,
+      "step": 9,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6086956521739131,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.986737400530504,
+      "step": 10,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.4878048780487805,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9838709677419355,
+      "step": 11,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5287356321839081,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9893048128342246,
+      "step": 12,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.4819277108433735,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.989247311827957,
+      "step": 13,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5681818181818182,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9893048128342246,
+      "step": 14,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5411764705882353,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.989247311827957,
+      "step": 15,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6222222222222222,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9893048128342246,
+      "step": 16,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5783132530120482,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9919571045576407,
+      "step": 17,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9893048128342246,
+      "step": 18,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5783132530120482,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9919571045576407,
+      "step": 19,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5952380952380952,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9946524064171123,
+      "step": 20,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5783132530120482,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9973190348525469,
+      "step": 21,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9973190348525469,
+      "step": 22,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5432098765432098,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9973190348525469,
+      "step": 23,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9973190348525469,
+      "step": 24,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5679012345679012,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 25,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6046511627906976,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 26,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6024096385542169,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 27,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6024096385542169,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 28,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 29,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6046511627906976,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 30,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6097560975609756,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 31,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6046511627906976,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 32,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6024096385542169,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 33,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.611764705882353,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 34,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 35,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6097560975609756,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 36,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5925925925925926,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 37,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6190476190476191,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 38,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6265060240963856,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9973045822102425,
+      "step": 39,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6352941176470588,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 40,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6172839506172839,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 41,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6265060240963856,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 42,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6097560975609756,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 43,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6097560975609756,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 44,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5925925925925926,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 45,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6428571428571429,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 46,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5822784810126582,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 47,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6352941176470588,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 48,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6024096385542169,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 49,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.627906976744186,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 50,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.627906976744186,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 51,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6436781609195402,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 52,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6190476190476191,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 53,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.627906976744186,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 54,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.611764705882353,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 55,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.627906976744186,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 56,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.627906976744186,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 57,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.627906976744186,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 58,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.627906976744186,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 59,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6436781609195402,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 60,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.627906976744186,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 61,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6363636363636364,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 62,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6436781609195402,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 63,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6363636363636364,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 64,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6436781609195402,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 65,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6363636363636364,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 66,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6363636363636364,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 67,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6363636363636364,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 68,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6363636363636364,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 69,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6363636363636364,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 70,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6363636363636364,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 71,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6363636363636364,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 72,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6363636363636364,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 73,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6292134831460674,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 74,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6292134831460674,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 75,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6292134831460674,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 76,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6436781609195402,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 77,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6292134831460674,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 78,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6363636363636364,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 79,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6363636363636364,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 80,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6206896551724138,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 81,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6363636363636364,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 82,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6352941176470588,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 83,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.627906976744186,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 84,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.627906976744186,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 85,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6436781609195402,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 86,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.611764705882353,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 87,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6436781609195402,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 88,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6352941176470588,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 89,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6352941176470588,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 90,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6352941176470588,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 91,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6511627906976745,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 92,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6511627906976745,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 93,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6511627906976745,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 94,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6352941176470588,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 95,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6511627906976745,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 96,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6511627906976745,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 97,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6511627906976745,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 98,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6511627906976745,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 99,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6511627906976745,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 100,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.7230769230769231,
+      "step": 1,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5647058823529412,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.7632311977715878,
+      "step": 2,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5432098765432098,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.7932011331444759,
+      "step": 3,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5822784810126582,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8045325779036827,
+      "step": 4,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5569620253164557,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8361581920903954,
+      "step": 5,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5185185185185185,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8342857142857143,
+      "step": 6,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5853658536585366,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8376068376068376,
+      "step": 7,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5681818181818182,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8539325842696629,
+      "step": 8,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5853658536585366,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8450704225352113,
+      "step": 9,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6206896551724138,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8490028490028491,
+      "step": 10,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5853658536585366,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8587570621468926,
+      "step": 11,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5853658536585366,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.856338028169014,
+      "step": 12,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6097560975609756,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.864406779661017,
+      "step": 13,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6046511627906976,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8619718309859155,
+      "step": 14,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6024096385542169,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8595505617977528,
+      "step": 15,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.856338028169014,
+      "step": 16,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5783132530120482,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8587570621468926,
+      "step": 17,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5609756097560976,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8651685393258427,
+      "step": 18,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5609756097560976,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8676056338028169,
+      "step": 19,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5609756097560976,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8676056338028169,
+      "step": 20,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5853658536585366,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8659217877094972,
+      "step": 21,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5783132530120482,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8683473389355743,
+      "step": 22,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5822784810126582,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8757062146892656,
+      "step": 23,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5822784810126582,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8838526912181303,
+      "step": 24,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5679012345679012,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8820224719101124,
+      "step": 25,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5609756097560976,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8845070422535212,
+      "step": 26,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5679012345679012,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8788732394366198,
+      "step": 27,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5679012345679012,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8870056497175142,
+      "step": 28,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5679012345679012,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8870056497175142,
+      "step": 29,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5679012345679012,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8870056497175142,
+      "step": 30,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8806818181818182,
+      "step": 31,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8863636363636364,
+      "step": 32,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8870056497175142,
+      "step": 33,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8813559322033898,
+      "step": 34,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8813559322033898,
+      "step": 35,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8863636363636364,
+      "step": 36,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.88,
+      "step": 37,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8831908831908832,
+      "step": 38,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8831908831908832,
+      "step": 39,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8774928774928775,
+      "step": 40,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5569620253164557,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8895184135977338,
+      "step": 41,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8895184135977338,
+      "step": 42,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8895184135977338,
+      "step": 43,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5822784810126582,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8920454545454546,
+      "step": 44,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5822784810126582,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8863636363636364,
+      "step": 45,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5822784810126582,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8870056497175142,
+      "step": 46,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8806818181818182,
+      "step": 47,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8806818181818182,
+      "step": 48,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5569620253164557,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8863636363636364,
+      "step": 49,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5679012345679012,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8838526912181303,
+      "step": 50,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5569620253164557,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8813559322033898,
+      "step": 51,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.55,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8845070422535212,
+      "step": 52,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.55,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8863636363636364,
+      "step": 53,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5679012345679012,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8926553672316384,
+      "step": 54,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8920454545454546,
+      "step": 55,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8857142857142857,
+      "step": 56,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8857142857142857,
+      "step": 57,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8857142857142857,
+      "step": 58,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8863636363636364,
+      "step": 59,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8920454545454546,
+      "step": 60,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5822784810126582,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8951841359773371,
+      "step": 61,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8895184135977338,
+      "step": 62,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5822784810126582,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8926553672316384,
+      "step": 63,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8926553672316384,
+      "step": 64,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.895774647887324,
+      "step": 65,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.898876404494382,
+      "step": 66,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5432098765432098,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.895774647887324,
+      "step": 67,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5432098765432098,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8888888888888888,
+      "step": 68,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5432098765432098,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8895184135977338,
+      "step": 69,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5432098765432098,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8863636363636364,
+      "step": 70,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5432098765432098,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8888888888888888,
+      "step": 71,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.55,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8888888888888888,
+      "step": 72,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5569620253164557,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8914285714285715,
+      "step": 73,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5569620253164557,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8945868945868946,
+      "step": 74,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5569620253164557,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8945868945868946,
+      "step": 75,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.55,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8945868945868946,
+      "step": 76,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.55,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8945868945868946,
+      "step": 77,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5432098765432098,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8977272727272727,
+      "step": 78,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5432098765432098,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8977272727272727,
+      "step": 79,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5432098765432098,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9008498583569405,
+      "step": 80,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.55,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8977272727272727,
+      "step": 81,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5432098765432098,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9008498583569405,
+      "step": 82,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5432098765432098,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9008498583569405,
+      "step": 83,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.55,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9008498583569405,
+      "step": 84,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5569620253164557,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9008498583569405,
+      "step": 85,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5641025641025641,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9008498583569405,
+      "step": 86,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5641025641025641,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.903954802259887,
+      "step": 87,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5822784810126582,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.903954802259887,
+      "step": 88,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5569620253164557,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.903954802259887,
+      "step": 89,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5569620253164557,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9008498583569405,
+      "step": 90,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8977272727272727,
+      "step": 91,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5641025641025641,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.903954802259887,
+      "step": 92,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5641025641025641,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.903954802259887,
+      "step": 93,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5569620253164557,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9008498583569405,
+      "step": 94,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5569620253164557,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.903954802259887,
+      "step": 95,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5641025641025641,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.903954802259887,
+      "step": 96,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5641025641025641,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9008498583569405,
+      "step": 97,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5641025641025641,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.8977272727272727,
+      "step": 98,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9008498583569405,
+      "step": 99,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "83-17",
+      "family": "RF",
+      "fit_F1": 0.9008498583569405,
+      "step": 100,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.4482758620689655,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.555984555984556,
+      "step": 1,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5915492957746479,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7579617834394905,
+      "step": 2,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.631578947368421,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.823170731707317,
+      "step": 3,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.8495575221238938,
+      "step": 4,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6329113924050633,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.8588235294117647,
+      "step": 5,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6075949367088608,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.8908045977011494,
+      "step": 6,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6419753086419753,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.9034090909090909,
+      "step": 7,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6506024096385542,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.9222222222222223,
+      "step": 8,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6588235294117647,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.9385474860335196,
+      "step": 9,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6428571428571429,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.9408450704225352,
+      "step": 10,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6744186046511628,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.9464788732394366,
+      "step": 11,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6744186046511628,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.9497206703910615,
+      "step": 12,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6823529411764706,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.95,
+      "step": 13,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6744186046511628,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.9584487534626038,
+      "step": 14,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6744186046511628,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.9584487534626038,
+      "step": 15,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6818181818181818,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.96398891966759,
+      "step": 16,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6818181818181818,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.9753424657534246,
+      "step": 17,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6666666666666666,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.9809264305177112,
+      "step": 18,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6666666666666666,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.9809264305177112,
+      "step": 19,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6739130434782609,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.9809264305177112,
+      "step": 20,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6666666666666666,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.9781420765027322,
+      "step": 21,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6739130434782609,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.9836956521739131,
+      "step": 22,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6666666666666666,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.986449864498645,
+      "step": 23,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6739130434782609,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.986449864498645,
+      "step": 24,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6521739130434783,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.9891304347826086,
+      "step": 25,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6521739130434783,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.991869918699187,
+      "step": 26,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6593406593406593,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.991869918699187,
+      "step": 27,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6521739130434783,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.9973045822102425,
+      "step": 28,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6593406593406593,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.9973045822102425,
+      "step": 29,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6451612903225806,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.9973045822102425,
+      "step": 30,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6521739130434783,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.9973045822102425,
+      "step": 31,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6382978723404256,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.9973045822102425,
+      "step": 32,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6382978723404256,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.9973045822102425,
+      "step": 33,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6382978723404256,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.9973045822102425,
+      "step": 34,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6236559139784946,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 35,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6236559139784946,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 36,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6236559139784946,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 37,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6236559139784946,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 38,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6236559139784946,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 39,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 40,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 41,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 42,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6105263157894737,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 43,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 44,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 45,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 46,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6105263157894737,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 47,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6105263157894737,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 48,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 49,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6105263157894737,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 50,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6041666666666666,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 51,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6041666666666666,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 52,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6041666666666666,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 53,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6041666666666666,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 54,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6041666666666666,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 55,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6041666666666666,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 56,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6105263157894737,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 57,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6105263157894737,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 58,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6105263157894737,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 59,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6105263157894737,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 60,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6105263157894737,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 61,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6105263157894737,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 62,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 63,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 64,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 65,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6105263157894737,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 66,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6105263157894737,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 67,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6105263157894737,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 68,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6105263157894737,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 69,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6105263157894737,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 70,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 71,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6105263157894737,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 72,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 73,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 74,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 75,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6105263157894737,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 76,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 77,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6236559139784946,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 78,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6105263157894737,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 79,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6105263157894737,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 80,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 81,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 82,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 83,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 84,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6236559139784946,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 85,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 86,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6236559139784946,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 87,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 88,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6236559139784946,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 89,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 90,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6236559139784946,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 91,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6236559139784946,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 92,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6236559139784946,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 93,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6236559139784946,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 94,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 95,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6236559139784946,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 96,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 97,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 98,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 99,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6170212765957447,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 100,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.0,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.0,
+      "step": 1,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.0,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.0,
+      "step": 2,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.2553191489361702,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.24413145539906103,
+      "step": 3,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.36363636363636365,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.44715447154471544,
+      "step": 4,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.36363636363636365,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.49606299212598426,
+      "step": 5,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.46875,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.5597014925373134,
+      "step": 6,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.49230769230769234,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.5608856088560885,
+      "step": 7,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.48484848484848486,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.5857142857142857,
+      "step": 8,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.48484848484848486,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.615916955017301,
+      "step": 9,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5142857142857142,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.6468646864686468,
+      "step": 10,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5352112676056338,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.6601941747572816,
+      "step": 11,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5352112676056338,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.6709677419354839,
+      "step": 12,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5277777777777778,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.6688102893890675,
+      "step": 13,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.56,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.6730769230769231,
+      "step": 14,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5675675675675675,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.6773162939297125,
+      "step": 15,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5675675675675675,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.6833855799373041,
+      "step": 16,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.56,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.6915887850467289,
+      "step": 17,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6052631578947368,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.6875,
+      "step": 18,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5974025974025974,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7134146341463414,
+      "step": 19,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5897435897435898,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7151515151515152,
+      "step": 20,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7190332326283988,
+      "step": 21,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5897435897435898,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7228915662650602,
+      "step": 22,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7272727272727273,
+      "step": 23,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5897435897435898,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7267267267267268,
+      "step": 24,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5897435897435898,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7321428571428571,
+      "step": 25,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7283582089552239,
+      "step": 26,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7337278106508875,
+      "step": 27,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5822784810126582,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7396449704142012,
+      "step": 28,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.575,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7321428571428571,
+      "step": 29,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5609756097560976,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7402985074626866,
+      "step": 30,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5609756097560976,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7425149700598802,
+      "step": 31,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5609756097560976,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.75,
+      "step": 32,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5609756097560976,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.746268656716418,
+      "step": 33,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5609756097560976,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.746268656716418,
+      "step": 34,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5542168674698795,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7551622418879056,
+      "step": 35,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.757396449704142,
+      "step": 36,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5542168674698795,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7551622418879056,
+      "step": 37,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.757396449704142,
+      "step": 38,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7529411764705882,
+      "step": 39,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.750733137829912,
+      "step": 40,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6046511627906976,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7660818713450293,
+      "step": 41,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7624633431085044,
+      "step": 42,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7674418604651163,
+      "step": 43,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5813953488372093,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7710144927536232,
+      "step": 44,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5813953488372093,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7745664739884393,
+      "step": 45,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7758620689655172,
+      "step": 46,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7758620689655172,
+      "step": 47,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5952380952380952,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7679083094555874,
+      "step": 48,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5952380952380952,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.7793696275071633,
+      "step": 49,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "83-17",
+      "family": "XGB",
+      "fit_F1": 0.782608695652174,
+      "step": 50,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.4533333333333333,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.85,
+      "step": 1,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5411764705882353,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.8664495114006515,
+      "step": 2,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.4864864864864865,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.9588014981273408,
+      "step": 3,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.9458483754512635,
+      "step": 4,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5142857142857142,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.9588014981273408,
+      "step": 5,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6075949367088608,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.96,
+      "step": 6,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5753424657534246,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.9696969696969697,
+      "step": 7,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6172839506172839,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.9925925925925926,
+      "step": 8,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5352112676056338,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.9850746268656716,
+      "step": 9,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5974025974025974,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.9926470588235294,
+      "step": 10,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5507246376811594,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.988929889298893,
+      "step": 11,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5945945945945946,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.9926470588235294,
+      "step": 12,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.988929889298893,
+      "step": 13,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6052631578947368,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.9852941176470589,
+      "step": 14,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6301369863013698,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.988929889298893,
+      "step": 15,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.64,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.9926470588235294,
+      "step": 16,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6197183098591549,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.988929889298893,
+      "step": 17,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.64,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.9963369963369964,
+      "step": 18,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.647887323943662,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.9926470588235294,
+      "step": 19,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6216216216216216,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.9926470588235294,
+      "step": 20,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6571428571428571,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.9926470588235294,
+      "step": 21,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6388888888888888,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.9926470588235294,
+      "step": 22,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.647887323943662,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.9926470588235294,
+      "step": 23,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6216216216216216,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.9963369963369964,
+      "step": 24,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6285714285714286,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 25,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6111111111111112,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 26,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6086956521739131,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 27,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5915492957746479,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 28,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6176470588235294,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 29,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5753424657534246,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 30,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5633802816901409,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 31,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5633802816901409,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 32,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 33,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 34,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 35,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5833333333333334,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 36,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5797101449275363,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 37,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5797101449275363,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 38,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 39,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6086956521739131,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 40,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6176470588235294,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 41,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6197183098591549,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 42,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6176470588235294,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 43,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6285714285714286,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 44,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6086956521739131,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 45,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5915492957746479,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 46,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 47,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 48,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6268656716417911,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 49,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6086956521739131,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 50,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6363636363636364,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 51,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6197183098591549,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 52,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6470588235294118,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 53,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6470588235294118,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 54,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6470588235294118,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 55,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6197183098591549,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 56,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6086956521739131,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 57,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 58,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 59,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5915492957746479,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 60,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6086956521739131,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 61,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 62,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6086956521739131,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 63,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 64,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 65,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6086956521739131,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 66,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6176470588235294,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 67,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6176470588235294,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 68,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6176470588235294,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 69,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 70,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5797101449275363,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 71,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5797101449275363,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 72,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5797101449275363,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 73,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5797101449275363,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 74,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 75,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 76,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 77,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 78,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 79,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 80,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 81,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 82,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5757575757575758,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 83,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 84,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 85,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 86,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 87,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 88,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6060606060606061,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 89,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 90,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 91,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 92,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 93,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 94,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5757575757575758,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 95,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 96,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 97,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 98,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 99,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 1.0,
+      "step": 100,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7115384615384616,
+      "step": 1,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5405405405405406,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7394366197183099,
+      "step": 2,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5507246376811594,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.708171206225681,
+      "step": 3,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5161290322580645,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.702928870292887,
+      "step": 4,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5483870967741935,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.711864406779661,
+      "step": 5,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5161290322580645,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7398373983739838,
+      "step": 6,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5079365079365079,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7325102880658436,
+      "step": 7,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7302904564315352,
+      "step": 8,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.53125,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7258064516129032,
+      "step": 9,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7430830039525692,
+      "step": 10,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5757575757575758,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.752,
+      "step": 11,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7380952380952381,
+      "step": 12,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5757575757575758,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7272727272727273,
+      "step": 13,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5797101449275363,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7401574803149606,
+      "step": 14,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7228915662650602,
+      "step": 15,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7309236947791165,
+      "step": 16,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5588235294117647,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.744,
+      "step": 17,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5671641791044776,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7509881422924901,
+      "step": 18,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7372549019607844,
+      "step": 19,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5671641791044776,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7450980392156863,
+      "step": 20,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5671641791044776,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.746031746031746,
+      "step": 21,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5373134328358209,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.744,
+      "step": 22,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5373134328358209,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.744,
+      "step": 23,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7368421052631579,
+      "step": 24,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5538461538461539,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7317073170731707,
+      "step": 25,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7389558232931727,
+      "step": 26,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7338709677419355,
+      "step": 27,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.728744939271255,
+      "step": 28,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7338709677419355,
+      "step": 29,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7258064516129032,
+      "step": 30,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.728744939271255,
+      "step": 31,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7317073170731707,
+      "step": 32,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7317073170731707,
+      "step": 33,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7338709677419355,
+      "step": 34,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7419354838709677,
+      "step": 35,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.736,
+      "step": 36,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7389558232931727,
+      "step": 37,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7419354838709677,
+      "step": 38,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.59375,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7419354838709677,
+      "step": 39,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7419354838709677,
+      "step": 40,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6060606060606061,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7389558232931727,
+      "step": 41,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6060606060606061,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.736,
+      "step": 42,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7469879518072289,
+      "step": 43,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.59375,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7317073170731707,
+      "step": 44,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6060606060606061,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7469879518072289,
+      "step": 45,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7419354838709677,
+      "step": 46,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6060606060606061,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.744,
+      "step": 47,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7389558232931727,
+      "step": 48,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.744,
+      "step": 49,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.746031746031746,
+      "step": 50,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.749003984063745,
+      "step": 51,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.744,
+      "step": 52,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6060606060606061,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.749003984063745,
+      "step": 53,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.749003984063745,
+      "step": 54,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6060606060606061,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.744,
+      "step": 55,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6060606060606061,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7389558232931727,
+      "step": 56,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6060606060606061,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7338709677419355,
+      "step": 57,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6060606060606061,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7469879518072289,
+      "step": 58,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6060606060606061,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7419354838709677,
+      "step": 59,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6060606060606061,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7389558232931727,
+      "step": 60,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6060606060606061,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7449392712550608,
+      "step": 61,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6060606060606061,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7368421052631579,
+      "step": 62,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7389558232931727,
+      "step": 63,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.744,
+      "step": 64,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.749003984063745,
+      "step": 65,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.749003984063745,
+      "step": 66,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.749003984063745,
+      "step": 67,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7469879518072289,
+      "step": 68,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7419354838709677,
+      "step": 69,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7419354838709677,
+      "step": 70,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6060606060606061,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7419354838709677,
+      "step": 71,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6060606060606061,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7419354838709677,
+      "step": 72,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6060606060606061,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7469879518072289,
+      "step": 73,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7368421052631579,
+      "step": 74,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7368421052631579,
+      "step": 75,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7368421052631579,
+      "step": 76,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7419354838709677,
+      "step": 77,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7479674796747967,
+      "step": 78,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7389558232931727,
+      "step": 79,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7419354838709677,
+      "step": 80,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6060606060606061,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7479674796747967,
+      "step": 81,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6060606060606061,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7479674796747967,
+      "step": 82,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6060606060606061,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7449392712550608,
+      "step": 83,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6060606060606061,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7469879518072289,
+      "step": 84,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6060606060606061,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.75,
+      "step": 85,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6060606060606061,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7469879518072289,
+      "step": 86,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7469879518072289,
+      "step": 87,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.75,
+      "step": 88,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6060606060606061,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.75,
+      "step": 89,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7530364372469636,
+      "step": 90,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7530364372469636,
+      "step": 91,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7449392712550608,
+      "step": 92,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7449392712550608,
+      "step": 93,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.75,
+      "step": 94,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.75,
+      "step": 95,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.75,
+      "step": 96,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7449392712550608,
+      "step": 97,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7550200803212851,
+      "step": 98,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7530364372469636,
+      "step": 99,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "RF",
+      "fit_F1": 0.7530364372469636,
+      "step": 100,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.30434782608695654,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.4431818181818182,
+      "step": 1,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.4,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6919431279620853,
+      "step": 2,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.46153846153846156,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.8034188034188035,
+      "step": 3,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.8421052631578947,
+      "step": 4,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.49122807017543857,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.8740157480314961,
+      "step": 5,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.4666666666666667,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.890625,
+      "step": 6,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.4918032786885246,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.916030534351145,
+      "step": 7,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5614035087719298,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.9555555555555556,
+      "step": 8,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5483870967741935,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.9481481481481482,
+      "step": 9,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5573770491803278,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.9446494464944649,
+      "step": 10,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5483870967741935,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.9558823529411765,
+      "step": 11,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.9703703703703703,
+      "step": 12,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.9739776951672863,
+      "step": 13,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.9925925925925926,
+      "step": 14,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5757575757575758,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.9925925925925926,
+      "step": 15,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5757575757575758,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.9925925925925926,
+      "step": 16,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5538461538461539,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.9888475836431226,
+      "step": 17,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.9888475836431226,
+      "step": 18,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6153846153846154,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.9888475836431226,
+      "step": 19,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.59375,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.9925925925925926,
+      "step": 20,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5396825396825397,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.9925925925925926,
+      "step": 21,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5573770491803278,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.9925925925925926,
+      "step": 22,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.9925925925925926,
+      "step": 23,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.6031746031746031,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.9925925925925926,
+      "step": 24,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.59375,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.9925925925925926,
+      "step": 25,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.9925925925925926,
+      "step": 26,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5806451612903226,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.996309963099631,
+      "step": 27,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.996309963099631,
+      "step": 28,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.996309963099631,
+      "step": 29,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 30,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 31,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 32,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 33,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.59375,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 34,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 35,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 36,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 37,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 38,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 39,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 40,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 41,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 42,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.59375,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 43,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.59375,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 44,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.59375,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 45,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.59375,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 46,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.59375,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 47,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 48,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 49,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 50,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 51,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 52,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 53,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 54,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 55,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 56,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5396825396825397,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 57,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 58,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 59,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 60,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 61,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 62,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 63,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5396825396825397,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 64,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 65,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 66,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5396825396825397,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 67,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 68,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 69,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 70,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 71,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 72,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 73,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 74,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 75,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5396825396825397,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 76,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 77,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 78,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 79,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 80,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5625,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 81,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5538461538461539,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 82,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5538461538461539,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 83,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5538461538461539,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 84,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5538461538461539,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 85,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5538461538461539,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 86,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5538461538461539,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 87,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5538461538461539,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 88,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5538461538461539,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 89,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5538461538461539,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 90,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5538461538461539,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 91,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5538461538461539,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 92,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5538461538461539,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 93,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5538461538461539,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 94,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5538461538461539,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 95,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5538461538461539,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 96,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5538461538461539,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 97,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5538461538461539,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 98,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.5538461538461539,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 99,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.53125,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 1.0,
+      "step": 100,
+      "variant": "plain"
+    },
+    {
+      "curve_F1": 0.0,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.0,
+      "step": 1,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.0,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.0,
+      "step": 2,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.0,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.0,
+      "step": 3,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.0,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.0,
+      "step": 4,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.0,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.0,
+      "step": 5,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.0,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.0,
+      "step": 6,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.0,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.0,
+      "step": 7,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.0,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.0,
+      "step": 8,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.0,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.0,
+      "step": 9,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.0,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.0,
+      "step": 10,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.0,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.0,
+      "step": 11,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.0,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.0,
+      "step": 12,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.0,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.0,
+      "step": 13,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.0,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.0,
+      "step": 14,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.0,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.0,
+      "step": 15,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.0,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.0,
+      "step": 16,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.0,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.0,
+      "step": 17,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.0,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.0,
+      "step": 18,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.0,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.0,
+      "step": 19,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.22727272727272727,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.21052631578947367,
+      "step": 20,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.22727272727272727,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.31901840490797545,
+      "step": 21,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.30434782608695654,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.3493975903614458,
+      "step": 22,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.3404255319148936,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.378698224852071,
+      "step": 23,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.3404255319148936,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.39766081871345027,
+      "step": 24,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.40816326530612246,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.42045454545454547,
+      "step": 25,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.40816326530612246,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.42045454545454547,
+      "step": 26,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.40816326530612246,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.43820224719101125,
+      "step": 27,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.44,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.44692737430167595,
+      "step": 28,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.44,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.46153846153846156,
+      "step": 29,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.44,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.46994535519125685,
+      "step": 30,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.44,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.46994535519125685,
+      "step": 31,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.44,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.46994535519125685,
+      "step": 32,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.44,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.4782608695652174,
+      "step": 33,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.44,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.4864864864864865,
+      "step": 34,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.44,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.5026737967914439,
+      "step": 35,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.44,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.5235602094240838,
+      "step": 36,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.44,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.5235602094240838,
+      "step": 37,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.44,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.538860103626943,
+      "step": 38,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.43137254901960786,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.5463917525773195,
+      "step": 39,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.43137254901960786,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.5671641791044776,
+      "step": 40,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.46153846153846156,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.5812807881773399,
+      "step": 41,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.46153846153846156,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.5812807881773399,
+      "step": 42,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.46153846153846156,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.5893719806763285,
+      "step": 43,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.46153846153846156,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.5961538461538461,
+      "step": 44,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.4528301886792453,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6028708133971292,
+      "step": 45,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.4444444444444444,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6232558139534884,
+      "step": 46,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.4727272727272727,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6296296296296297,
+      "step": 47,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6267281105990783,
+      "step": 48,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6267281105990783,
+      "step": 49,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.49122807017543857,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6301369863013698,
+      "step": 50,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.49122807017543857,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6363636363636364,
+      "step": 51,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.49122807017543857,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6334841628959276,
+      "step": 52,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.49122807017543857,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6334841628959276,
+      "step": 53,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.49122807017543857,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6334841628959276,
+      "step": 54,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5172413793103449,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6396396396396397,
+      "step": 55,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5172413793103449,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6396396396396397,
+      "step": 56,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5423728813559322,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6457399103139013,
+      "step": 57,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5172413793103449,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6517857142857143,
+      "step": 58,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5423728813559322,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6517857142857143,
+      "step": 59,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5423728813559322,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6548672566371682,
+      "step": 60,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5423728813559322,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6548672566371682,
+      "step": 61,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5666666666666667,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6607929515418502,
+      "step": 62,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5666666666666667,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6753246753246753,
+      "step": 63,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.576271186440678,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6695278969957081,
+      "step": 64,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5901639344262295,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6724137931034483,
+      "step": 65,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5666666666666667,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6781115879828327,
+      "step": 66,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5666666666666667,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6781115879828327,
+      "step": 67,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5666666666666667,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6752136752136753,
+      "step": 68,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5483870967741935,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6723404255319149,
+      "step": 69,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5483870967741935,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6752136752136753,
+      "step": 70,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6723404255319149,
+      "step": 71,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6808510638297872,
+      "step": 72,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5714285714285714,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6835443037974683,
+      "step": 73,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5806451612903226,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6808510638297872,
+      "step": 74,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6031746031746031,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6779661016949152,
+      "step": 75,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.59375,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6779661016949152,
+      "step": 76,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6031746031746031,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6779661016949152,
+      "step": 77,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6031746031746031,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6808510638297872,
+      "step": 78,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.59375,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6808510638297872,
+      "step": 79,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.59375,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6864406779661016,
+      "step": 80,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6031746031746031,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6864406779661016,
+      "step": 81,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6031746031746031,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.694560669456067,
+      "step": 82,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6031746031746031,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6835443037974683,
+      "step": 83,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6031746031746031,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.694560669456067,
+      "step": 84,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6031746031746031,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6864406779661016,
+      "step": 85,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5806451612903226,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6919831223628692,
+      "step": 86,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5806451612903226,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6919831223628692,
+      "step": 87,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5573770491803278,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6974789915966386,
+      "step": 88,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5806451612903226,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.702928870292887,
+      "step": 89,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6031746031746031,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7083333333333334,
+      "step": 90,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6031746031746031,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.6974789915966386,
+      "step": 91,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6031746031746031,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.702928870292887,
+      "step": 92,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6031746031746031,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7053941908713693,
+      "step": 93,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6031746031746031,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7083333333333334,
+      "step": 94,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6031746031746031,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7053941908713693,
+      "step": 95,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6031746031746031,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7053941908713693,
+      "step": 96,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6031746031746031,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7053941908713693,
+      "step": 97,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6031746031746031,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7053941908713693,
+      "step": 98,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6031746031746031,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7083333333333334,
+      "step": 99,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6031746031746031,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7083333333333334,
+      "step": 100,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6031746031746031,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7053941908713693,
+      "step": 101,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.59375,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7053941908713693,
+      "step": 102,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.59375,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7053941908713693,
+      "step": 103,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7053941908713693,
+      "step": 104,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7053941908713693,
+      "step": 105,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.59375,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7053941908713693,
+      "step": 106,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.59375,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7053941908713693,
+      "step": 107,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7053941908713693,
+      "step": 108,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7053941908713693,
+      "step": 109,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.59375,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7053941908713693,
+      "step": 110,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.59375,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7078189300411523,
+      "step": 111,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7024793388429752,
+      "step": 112,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7024793388429752,
+      "step": 113,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7078189300411523,
+      "step": 114,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7183673469387755,
+      "step": 115,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7235772357723578,
+      "step": 116,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7235772357723578,
+      "step": 117,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7206477732793523,
+      "step": 118,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7206477732793523,
+      "step": 119,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7235772357723578,
+      "step": 120,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7235772357723578,
+      "step": 121,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7235772357723578,
+      "step": 122,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7235772357723578,
+      "step": 123,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728744939271255,
+      "step": 124,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728744939271255,
+      "step": 125,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728744939271255,
+      "step": 126,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728744939271255,
+      "step": 127,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728744939271255,
+      "step": 128,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7235772357723578,
+      "step": 129,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7235772357723578,
+      "step": 130,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7235772357723578,
+      "step": 131,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7235772357723578,
+      "step": 132,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7235772357723578,
+      "step": 133,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7235772357723578,
+      "step": 134,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.726530612244898,
+      "step": 135,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7213114754098361,
+      "step": 136,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7213114754098361,
+      "step": 137,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7317073170731707,
+      "step": 138,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7317073170731707,
+      "step": 139,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7317073170731707,
+      "step": 140,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7317073170731707,
+      "step": 141,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7317073170731707,
+      "step": 142,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7346938775510204,
+      "step": 143,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7295081967213115,
+      "step": 144,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7295081967213115,
+      "step": 145,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7295081967213115,
+      "step": 146,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7377049180327869,
+      "step": 147,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7346938775510204,
+      "step": 148,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728744939271255,
+      "step": 149,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.726530612244898,
+      "step": 150,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7295081967213115,
+      "step": 151,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.726530612244898,
+      "step": 152,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.726530612244898,
+      "step": 153,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.726530612244898,
+      "step": 154,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5757575757575758,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.726530612244898,
+      "step": 155,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5757575757575758,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7235772357723578,
+      "step": 156,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5757575757575758,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7235772357723578,
+      "step": 157,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5757575757575758,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7235772357723578,
+      "step": 158,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5757575757575758,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7235772357723578,
+      "step": 159,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5757575757575758,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7235772357723578,
+      "step": 160,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728744939271255,
+      "step": 161,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5757575757575758,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728744939271255,
+      "step": 162,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5757575757575758,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728744939271255,
+      "step": 163,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5757575757575758,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728744939271255,
+      "step": 164,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5757575757575758,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728744939271255,
+      "step": 165,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728744939271255,
+      "step": 166,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728744939271255,
+      "step": 167,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728744939271255,
+      "step": 168,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5757575757575758,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728744939271255,
+      "step": 169,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728744939271255,
+      "step": 170,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5846153846153846,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728744939271255,
+      "step": 171,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5757575757575758,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728744939271255,
+      "step": 172,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5757575757575758,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7338709677419355,
+      "step": 173,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5757575757575758,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7309236947791165,
+      "step": 174,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5757575757575758,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7309236947791165,
+      "step": 175,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5757575757575758,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7258064516129032,
+      "step": 176,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5757575757575758,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7258064516129032,
+      "step": 177,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5671641791044776,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7309236947791165,
+      "step": 178,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5757575757575758,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7338709677419355,
+      "step": 179,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5757575757575758,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7338709677419355,
+      "step": 180,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5671641791044776,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7338709677419355,
+      "step": 181,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5671641791044776,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7338709677419355,
+      "step": 182,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5671641791044776,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7338709677419355,
+      "step": 183,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5671641791044776,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7258064516129032,
+      "step": 184,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728744939271255,
+      "step": 185,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728744939271255,
+      "step": 186,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5970149253731343,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7346938775510204,
+      "step": 187,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.6060606060606061,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7317073170731707,
+      "step": 188,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728744939271255,
+      "step": 189,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728744939271255,
+      "step": 190,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728744939271255,
+      "step": 191,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728744939271255,
+      "step": 192,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728744939271255,
+      "step": 193,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7338709677419355,
+      "step": 194,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7338709677419355,
+      "step": 195,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7338709677419355,
+      "step": 196,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.728,
+      "step": 197,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7309236947791165,
+      "step": 198,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.736,
+      "step": 199,
+      "variant": "tuned"
+    },
+    {
+      "curve_F1": 0.5882352941176471,
+      "cut": "67-33",
+      "family": "XGB",
+      "fit_F1": 0.7410358565737052,
+      "step": 200,
+      "variant": "tuned"
+    }
+  ],
+  "feature_ranks": [
+    {
+      "display_name": "Glucose",
+      "feature": "glucose",
+      "importance": 0.25820267096124977,
+      "missing_flag": false,
+      "rank": 1
+    },
+    {
+      "display_name": "BMI",
+      "feature": "bmi",
+      "importance": 0.1550221076709703,
+      "missing_flag": false,
+      "rank": 2
+    },
+    {
+      "display_name": "Age",
+      "feature": "age",
+      "importance": 0.12770476627460592,
+      "missing_flag": false,
+      "rank": 3
+    },
+    {
+      "display_name": "Diabetes pedigree",
+      "feature": "pedigree",
+      "importance": 0.10589468632515242,
+      "missing_flag": false,
+      "rank": 4
+    },
+    {
+      "display_name": "Insulin",
+      "feature": "insulin",
+      "importance": 0.08410746191641108,
+      "missing_flag": false,
+      "rank": 5
+    },
+    {
+      "display_name": "Pregnancies",
+      "feature": "pregnancies",
+      "importance": 0.08162215773165249,
+      "missing_flag": false,
+      "rank": 6
+    },
+    {
+      "display_name": "Blood pressure",
+      "feature": "pressure",
+      "importance": 0.0714118974037045,
+      "missing_flag": false,
+      "rank": 7
+    },
+    {
+      "display_name": "Skin thickness",
+      "feature": "skin",
+      "importance": 0.07103998814144093,
+      "missing_flag": false,
+      "rank": 8
+    },
+    {
+      "display_name": "Skin thickness missing",
+      "feature": "skin_isna",
+      "importance": 0.011076427695680058,
+      "missing_flag": true,
+      "rank": 9
+    },
+    {
+      "display_name": "Insulin missing",
+      "feature": "insulin_isna",
+      "importance": 0.009267254909852963,
+      "missing_flag": true,
+      "rank": 10
+    },
+    {
+      "display_name": "Glucose missing",
+      "feature": "glucose_isna",
+      "importance": 0.007774487893322846,
+      "missing_flag": true,
+      "rank": 11
+    },
+    {
+      "display_name": "Blood pressure missing",
+      "feature": "pressure_isna",
+      "importance": 0.0076958192269856425,
+      "missing_flag": true,
+      "rank": 12
+    },
+    {
+      "display_name": "BMI missing",
+      "feature": "bmi_isna",
+      "importance": 0.004364149779634664,
+      "missing_flag": true,
+      "rank": 13
+    },
+    {
+      "display_name": "Pregnancies missing",
+      "feature": "pregnancies_isna",
+      "importance": 0.004041334959653162,
+      "missing_flag": true,
+      "rank": 14
+    },
+    {
+      "display_name": "Age missing",
+      "feature": "age_isna",
+      "importance": 0.0007747891096832362,
+      "missing_flag": true,
+      "rank": 15
+    },
+    {
+      "display_name": "Diabetes pedigree missing",
+      "feature": "pedigree_isna",
+      "importance": 0.0,
+      "missing_flag": true,
+      "rank": 16
+    }
+  ],
+  "figures": [
+    "charts/01_records.png",
+    "charts/02_violins.png",
+    "charts/03_pearson.png",
+    "charts/04_bands.png",
+    "charts/05_curve_scores.png",
+    "charts/06_age_errors.png",
+    "charts/07_feature_ranks.png",
+    "charts/confusion/67-33_RF_plain.png",
+    "charts/confusion/67-33_RF_tuned.png",
+    "charts/confusion/67-33_XGB_plain.png",
+    "charts/confusion/67-33_XGB_tuned.png",
+    "charts/confusion/83-17_RF_plain.png",
+    "charts/confusion/83-17_RF_tuned.png",
+    "charts/confusion/83-17_XGB_plain.png",
+    "charts/confusion/83-17_XGB_tuned.png",
+    "charts/curve_67-33_RF_plain.png",
+    "charts/curve_67-33_RF_tuned.png",
+    "charts/curve_67-33_XGB_plain.png",
+    "charts/curve_67-33_XGB_tuned.png",
+    "charts/curve_83-17_RF_plain.png",
+    "charts/curve_83-17_RF_tuned.png",
+    "charts/curve_83-17_XGB_plain.png",
+    "charts/curve_83-17_XGB_tuned.png"
+  ],
+  "final_fits": [
+    {
+      "cut": "83-17",
+      "family": "RF",
+      "importance": {
+        "age": 0.12770476627460592,
+        "age_isna": 0.0007747891096832362,
+        "bmi": 0.1550221076709703,
+        "bmi_isna": 0.004364149779634664,
+        "glucose": 0.25820267096124977,
+        "glucose_isna": 0.007774487893322846,
+        "insulin": 0.08410746191641108,
+        "insulin_isna": 0.009267254909852963,
+        "pedigree": 0.10589468632515242,
+        "pedigree_isna": 0.0,
+        "pregnancies": 0.08162215773165249,
+        "pregnancies_isna": 0.004041334959653162,
+        "pressure": 0.0714118974037045,
+        "pressure_isna": 0.0076958192269856425,
+        "skin": 0.07103998814144093,
+        "skin_isna": 0.011076427695680058
+      },
+      "params": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "criterion": "gini",
+        "max_features": "sqrt",
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "random_state": 701
+      },
+      "rows": 516,
+      "stage": "plain"
+    },
+    {
+      "cut": "83-17",
+      "draw": 1,
+      "family": "RF",
+      "importance": {
+        "age": 0.13651307677032778,
+        "age_isna": 0.0,
+        "bmi": 0.1586739037808397,
+        "bmi_isna": 0.0013437265232129566,
+        "glucose": 0.305744213989098,
+        "glucose_isna": 0.0014877778363454172,
+        "insulin": 0.07947558010571382,
+        "insulin_isna": 0.01022483427717626,
+        "pedigree": 0.10017460833983188,
+        "pedigree_isna": 0.0,
+        "pregnancies": 0.07275381208275526,
+        "pregnancies_isna": 0.0003952878287081563,
+        "pressure": 0.06096678434907318,
+        "pressure_isna": 0.003805431217373346,
+        "skin": 0.05678343680475639,
+        "skin_isna": 0.01165752609478798
+      },
+      "params": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "criterion": "entropy",
+        "max_features": "sqrt",
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 4,
+        "min_samples_split": 5,
+        "min_weight_fraction_leaf": 0.0,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "random_state": 701
+      },
+      "rows": 516,
+      "stage": "tuned"
+    },
+    {
+      "cut": "83-17",
+      "family": "XGB",
+      "importance": {
+        "age": 0.08285342901945114,
+        "age_isna": 0.0,
+        "bmi": 0.09114966541528702,
+        "bmi_isna": 0.11121474206447601,
+        "glucose": 0.19017468392848969,
+        "glucose_isna": 0.0884721502661705,
+        "insulin": 0.07415325939655304,
+        "insulin_isna": 0.021698221564292908,
+        "pedigree": 0.07331425696611404,
+        "pedigree_isna": 0.0,
+        "pregnancies": 0.059293992817401886,
+        "pregnancies_isna": 0.0,
+        "pressure": 0.05602440610527992,
+        "pressure_isna": 0.027873445302248,
+        "skin": 0.05445871502161026,
+        "skin_isna": 0.06931903958320618
+      },
+      "params": {
+        "base_score": 0.3604651,
+        "booster": "gbtree",
+        "colsample_bylevel": 1.0,
+        "colsample_bynode": 1.0,
+        "colsample_bytree": 1.0,
+        "device": "cpu",
+        "eval_metric": "logloss",
+        "gamma": 0.0,
+        "grow_policy": "depthwise",
+        "importance_type": "gain",
+        "learning_rate": 0.300000012,
+        "max_bin": 256,
+        "max_depth": 6,
+        "min_child_weight": 1.0,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "nthread": 1,
+        "objective": "binary:logistic",
+        "random_state": 701,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "tree_method": "hist"
+      },
+      "rows": 516,
+      "stage": "plain"
+    },
+    {
+      "cut": "83-17",
+      "draw": 11,
+      "family": "XGB",
+      "importance": {
+        "age": 0.11009868234395981,
+        "age_isna": 0.0,
+        "bmi": 0.10121899098157883,
+        "bmi_isna": 0.0,
+        "glucose": 0.26994672417640686,
+        "glucose_isna": 0.05999941751360893,
+        "insulin": 0.09957075864076614,
+        "insulin_isna": 0.02513638325035572,
+        "pedigree": 0.09060879051685333,
+        "pedigree_isna": 0.0,
+        "pregnancies": 0.08461116999387741,
+        "pregnancies_isna": 0.0,
+        "pressure": 0.055621568113565445,
+        "pressure_isna": 0.0,
+        "skin": 0.0616803802549839,
+        "skin_isna": 0.04150713235139847
+      },
+      "params": {
+        "base_score": 0.3604651,
+        "booster": "gbtree",
+        "colsample_bylevel": 1.0,
+        "colsample_bynode": 1.0,
+        "colsample_bytree": 1.0,
+        "device": "cpu",
+        "eval_metric": "logloss",
+        "gamma": 0.0,
+        "grow_policy": "depthwise",
+        "importance_type": "gain",
+        "learning_rate": 0.100000001,
+        "max_bin": 256,
+        "max_depth": 3,
+        "min_child_weight": 3.0,
+        "n_estimators": 50,
+        "n_jobs": 1,
+        "nthread": 1,
+        "objective": "binary:logistic",
+        "random_state": 701,
+        "reg_alpha": 0.100000001,
+        "reg_lambda": 1.0,
+        "sampling_method": "uniform",
+        "subsample": 0.699999988,
+        "tree_method": "hist"
+      },
+      "rows": 516,
+      "stage": "tuned"
+    },
+    {
+      "cut": "67-33",
+      "family": "RF",
+      "importance": {
+        "age": 0.14083957647383222,
+        "age_isna": 0.0,
+        "bmi": 0.1348635915353852,
+        "bmi_isna": 0.004149985541319961,
+        "glucose": 0.2619948130721847,
+        "glucose_isna": 0.007404355509820757,
+        "insulin": 0.09533372746479263,
+        "insulin_isna": 0.012648528337757146,
+        "pedigree": 0.09890182418452975,
+        "pedigree_isna": 0.0,
+        "pregnancies": 0.07245277576925145,
+        "pregnancies_isna": 0.004372359700816921,
+        "pressure": 0.06893454985206765,
+        "pressure_isna": 0.005826061404563396,
+        "skin": 0.07973337728594315,
+        "skin_isna": 0.012544473867735077
+      },
+      "params": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "criterion": "gini",
+        "max_features": "sqrt",
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "random_state": 701
+      },
+      "rows": 416,
+      "stage": "plain"
+    },
+    {
+      "cut": "67-33",
+      "draw": 22,
+      "family": "RF",
+      "importance": {
+        "age": 0.14320967366460446,
+        "age_isna": 0.0,
+        "bmi": 0.13881838453218173,
+        "bmi_isna": 0.00032990863312128203,
+        "glucose": 0.46532577300060685,
+        "glucose_isna": 0.005093823733610654,
+        "insulin": 0.07335975029330201,
+        "insulin_isna": 0.00475118920518807,
+        "pedigree": 0.04165494457725662,
+        "pedigree_isna": 0.0,
+        "pregnancies": 0.04189558334510553,
+        "pregnancies_isna": 0.0006797719025055328,
+        "pressure": 0.02013016919584616,
+        "pressure_isna": 0.0025201086785748184,
+        "skin": 0.05591182532146073,
+        "skin_isna": 0.006319093916635669
+      },
+      "params": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "criterion": "gini",
+        "max_depth": 4,
+        "max_features": 0.5,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 5,
+        "min_weight_fraction_leaf": 0.0,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "random_state": 701
+      },
+      "rows": 416,
+      "stage": "tuned"
+    },
+    {
+      "cut": "67-33",
+      "family": "XGB",
+      "importance": {
+        "age": 0.0760771632194519,
+        "age_isna": 0.0,
+        "bmi": 0.0877564325928688,
+        "bmi_isna": 0.0,
+        "glucose": 0.2213481217622757,
+        "glucose_isna": 0.10958468168973923,
+        "insulin": 0.06609544157981873,
+        "insulin_isna": 0.029152555391192436,
+        "pedigree": 0.05805813521146774,
+        "pedigree_isna": 0.0,
+        "pregnancies": 0.10409905016422272,
+        "pregnancies_isna": 0.0,
+        "pressure": 0.04710498824715614,
+        "pressure_isna": 0.0,
+        "skin": 0.07210501283407211,
+        "skin_isna": 0.12861835956573486
+      },
+      "params": {
+        "base_score": 0.32692307,
+        "booster": "gbtree",
+        "colsample_bylevel": 1.0,
+        "colsample_bynode": 1.0,
+        "colsample_bytree": 1.0,
+        "device": "cpu",
+        "eval_metric": "logloss",
+        "gamma": 0.0,
+        "grow_policy": "depthwise",
+        "importance_type": "gain",
+        "learning_rate": 0.300000012,
+        "max_bin": 256,
+        "max_depth": 6,
+        "min_child_weight": 1.0,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "nthread": 1,
+        "objective": "binary:logistic",
+        "random_state": 701,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "tree_method": "hist"
+      },
+      "rows": 416,
+      "stage": "plain"
+    },
+    {
+      "cut": "67-33",
+      "draw": 24,
+      "family": "XGB",
+      "importance": {
+        "age": 0.12548302114009857,
+        "age_isna": 0.0,
+        "bmi": 0.09970085322856903,
+        "bmi_isna": 0.0,
+        "glucose": 0.2818619906902313,
+        "glucose_isna": 0.0,
+        "insulin": 0.09356873482465744,
+        "insulin_isna": 0.04986312985420227,
+        "pedigree": 0.05880293250083923,
+        "pedigree_isna": 0.0,
+        "pregnancies": 0.09429597109556198,
+        "pregnancies_isna": 0.0,
+        "pressure": 0.044485870748758316,
+        "pressure_isna": 0.0,
+        "skin": 0.0801430344581604,
+        "skin_isna": 0.07179447263479233
+      },
+      "params": {
+        "base_score": 0.32692307,
+        "booster": "gbtree",
+        "colsample_bylevel": 1.0,
+        "colsample_bynode": 1.0,
+        "colsample_bytree": 0.699999988,
+        "device": "cpu",
+        "eval_metric": "logloss",
+        "gamma": 0.0,
+        "grow_policy": "depthwise",
+        "importance_type": "gain",
+        "learning_rate": 0.0299999993,
+        "max_bin": 256,
+        "max_depth": 4,
+        "min_child_weight": 5.0,
+        "n_estimators": 200,
+        "n_jobs": 1,
+        "nthread": 1,
+        "objective": "binary:logistic",
+        "random_state": 701,
+        "reg_alpha": 0.0,
+        "reg_lambda": 5.0,
+        "sampling_method": "uniform",
+        "subsample": 0.699999988,
+        "tree_method": "hist"
+      },
+      "rows": 416,
+      "stage": "tuned"
+    }
+  ],
+  "input": "../data/MLNN_assignment_data_2026A.xlsx",
+  "majority_baseline": {
+    "accuracy": 0.6507731958762887,
+    "class": 0,
+    "records": 505
+  },
+  "quality": {
+    "additional_duplicate_rows": 8,
+    "additional_masks": 649,
+    "duplicate_groups": 8,
+    "empty_cells": 0,
+    "feature_audit": {
+      "age": {
+        "additional_masks": 2,
+        "comma": 0,
+        "empty": 0,
+        "final_missing": 2,
+        "format_repairs": 0,
+        "missing_percent": 0.258,
+        "numeric": 776,
+        "placeholder": 0,
+        "quoted": 0,
+        "text_number": 0,
+        "unit": 0,
+        "word_zero": 0
+      },
+      "bmi": {
+        "additional_masks": 10,
+        "comma": 27,
+        "empty": 0,
+        "final_missing": 31,
+        "format_repairs": 85,
+        "missing_percent": 3.995,
+        "numeric": 670,
+        "placeholder": 21,
+        "quoted": 0,
+        "text_number": 0,
+        "unit": 58,
+        "word_zero": 0
+      },
+      "glucose": {
+        "additional_masks": 5,
+        "comma": 0,
+        "empty": 0,
+        "final_missing": 39,
+        "format_repairs": 66,
+        "missing_percent": 5.026,
+        "numeric": 676,
+        "placeholder": 34,
+        "quoted": 0,
+        "text_number": 0,
+        "unit": 66,
+        "word_zero": 0
+      },
+      "insulin": {
+        "additional_masks": 369,
+        "comma": 0,
+        "empty": 0,
+        "final_missing": 416,
+        "format_repairs": 16,
+        "missing_percent": 53.608,
+        "numeric": 713,
+        "placeholder": 47,
+        "quoted": 0,
+        "text_number": 0,
+        "unit": 0,
+        "word_zero": 16
+      },
+      "pedigree": {
+        "additional_masks": 0,
+        "comma": 82,
+        "empty": 0,
+        "final_missing": 0,
+        "format_repairs": 119,
+        "missing_percent": 0.0,
+        "numeric": 657,
+        "placeholder": 0,
+        "quoted": 37,
+        "text_number": 0,
+        "unit": 0,
+        "word_zero": 0
+      },
+      "pregnancies": {
+        "additional_masks": 0,
+        "comma": 0,
+        "empty": 0,
+        "final_missing": 25,
+        "format_repairs": 43,
+        "missing_percent": 3.222,
+        "numeric": 708,
+        "placeholder": 25,
+        "quoted": 43,
+        "text_number": 0,
+        "unit": 0,
+        "word_zero": 0
+      },
+      "pressure": {
+        "additional_masks": 33,
+        "comma": 0,
+        "empty": 0,
+        "final_missing": 63,
+        "format_repairs": 67,
+        "missing_percent": 8.119,
+        "numeric": 679,
+        "placeholder": 30,
+        "quoted": 0,
+        "text_number": 0,
+        "unit": 67,
+        "word_zero": 0
+      },
+      "skin": {
+        "additional_masks": 230,
+        "comma": 0,
+        "empty": 0,
+        "final_missing": 230,
+        "format_repairs": 0,
+        "missing_percent": 29.639,
+        "numeric": 776,
+        "placeholder": 0,
+        "quoted": 0,
+        "text_number": 0,
+        "unit": 0,
+        "word_zero": 0
+      }
+    },
+    "final_missing_measurements": 806,
+    "format_repairs": 396,
+    "mapped_outcome_counts": {
+      "0": 505,
+      "1": 271
+    },
+    "original_outcome_counts": {
+      "' false '": 43,
+      "' true '": 18,
+      "'0'": 69,
+      "'1'": 37,
+      "'Neg'": 34,
+      "'Negative'": 37,
+      "'No'": 30,
+      "'Pos'": 17,
+      "'Positive'": 16,
+      "'Yes'": 25,
+      "0": 292,
+      "1": 158
+    },
+    "outcome_repairs": 326,
+    "placeholder_spellings": {
+      "' missing '": 21,
+      "'-999'": 9,
+      "'? '": 25,
+      "'?'": 15,
+      "'N/A'": 56,
+      "'None'": 8,
+      "'missing'": 8,
+      "'n/a'": 9,
+      "'null'": 6
+    },
+    "placeholder_total": 157,
+    "raw_groups": 768,
+    "rows": 776,
+    "rows_removed": 0
+  },
+  "search_results": [
+    {
+      "cut": "83-17",
+      "draw": 1,
+      "family": "RF",
+      "mean_F1": 0.6309214978204969,
+      "mean_precision": 0.7060151802656547,
+      "selected": true
+    },
+    {
+      "cut": "83-17",
+      "draw": 2,
+      "family": "RF",
+      "mean_F1": 0.5921536796536797,
+      "mean_precision": 0.6708182621975725,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 3,
+      "family": "RF",
+      "mean_F1": 0.6230303199286216,
+      "mean_precision": 0.6905069489509718,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 4,
+      "family": "RF",
+      "mean_F1": 0.6007177363699102,
+      "mean_precision": 0.6837597885984982,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 5,
+      "family": "RF",
+      "mean_F1": 0.6039508544053909,
+      "mean_precision": 0.6845460408857648,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 6,
+      "family": "RF",
+      "mean_F1": 0.6159577814280222,
+      "mean_precision": 0.738668925277621,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 7,
+      "family": "RF",
+      "mean_F1": 0.6083976929208099,
+      "mean_precision": 0.6794240481740482,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 8,
+      "family": "RF",
+      "mean_F1": 0.6176854585977893,
+      "mean_precision": 0.712461317418214,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 9,
+      "family": "RF",
+      "mean_F1": 0.6238363171355499,
+      "mean_precision": 0.720954236143577,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 10,
+      "family": "RF",
+      "mean_F1": 0.6297061277463614,
+      "mean_precision": 0.7104611330698287,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 11,
+      "family": "RF",
+      "mean_F1": 0.6131507590582933,
+      "mean_precision": 0.6616299685265202,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 12,
+      "family": "RF",
+      "mean_F1": 0.6028663721808168,
+      "mean_precision": 0.7537724644171421,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 13,
+      "family": "RF",
+      "mean_F1": 0.6093301275629467,
+      "mean_precision": 0.6905209623112849,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 14,
+      "family": "RF",
+      "mean_F1": 0.6039508544053909,
+      "mean_precision": 0.6845460408857648,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 15,
+      "family": "RF",
+      "mean_F1": 0.6104103977723068,
+      "mean_precision": 0.6737398359898361,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 16,
+      "family": "RF",
+      "mean_F1": 0.5973178121013664,
+      "mean_precision": 0.6681843983551763,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 17,
+      "family": "RF",
+      "mean_F1": 0.6115489594946116,
+      "mean_precision": 0.6653884241384241,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 18,
+      "family": "RF",
+      "mean_F1": 0.599874515440894,
+      "mean_precision": 0.6685131471943617,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 19,
+      "family": "RF",
+      "mean_F1": 0.6249657106178845,
+      "mean_precision": 0.6801589067217544,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 20,
+      "family": "RF",
+      "mean_F1": 0.6051337856993746,
+      "mean_precision": 0.68058303966748,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 21,
+      "family": "RF",
+      "mean_F1": 0.6224387145527459,
+      "mean_precision": 0.6805054049264576,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 22,
+      "family": "RF",
+      "mean_F1": 0.6241519498779395,
+      "mean_precision": 0.7271022883926109,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 23,
+      "family": "RF",
+      "mean_F1": 0.6293078629882058,
+      "mean_precision": 0.7103646900027647,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 24,
+      "family": "RF",
+      "mean_F1": 0.618873842480759,
+      "mean_precision": 0.705326378827393,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 25,
+      "family": "RF",
+      "mean_F1": 0.6067857142857143,
+      "mean_precision": 0.6745791245791246,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 1,
+      "family": "XGB",
+      "mean_F1": 0.6112996023584258,
+      "mean_precision": 0.6356432022985503,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 2,
+      "family": "XGB",
+      "mean_F1": 0.5980594539868733,
+      "mean_precision": 0.6462891260785997,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 3,
+      "family": "XGB",
+      "mean_F1": 0.6211665094897258,
+      "mean_precision": 0.6539664836633561,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 4,
+      "family": "XGB",
+      "mean_F1": 0.6286207975853284,
+      "mean_precision": 0.6472486093281986,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 5,
+      "family": "XGB",
+      "mean_F1": 0.6339647414989881,
+      "mean_precision": 0.6872294372294372,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 6,
+      "family": "XGB",
+      "mean_F1": 0.6080322686461347,
+      "mean_precision": 0.7028148148148149,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 7,
+      "family": "XGB",
+      "mean_F1": 0.6247597402597402,
+      "mean_precision": 0.6645352495352496,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 8,
+      "family": "XGB",
+      "mean_F1": 0.614454045954046,
+      "mean_precision": 0.6424733471123626,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 9,
+      "family": "XGB",
+      "mean_F1": 0.6191593352883675,
+      "mean_precision": 0.6714757888636399,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 10,
+      "family": "XGB",
+      "mean_F1": 0.5978867735440518,
+      "mean_precision": 0.6195485665382969,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 11,
+      "family": "XGB",
+      "mean_F1": 0.6456876456876457,
+      "mean_precision": 0.6775262825904121,
+      "selected": true
+    },
+    {
+      "cut": "83-17",
+      "draw": 12,
+      "family": "XGB",
+      "mean_F1": 0.6227862295604231,
+      "mean_precision": 0.6670398970398971,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 13,
+      "family": "XGB",
+      "mean_F1": 0.6154339856916095,
+      "mean_precision": 0.7280596285434996,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 14,
+      "family": "XGB",
+      "mean_F1": 0.600548353562795,
+      "mean_precision": 0.7165790418573703,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 15,
+      "family": "XGB",
+      "mean_F1": 0.6192449951660477,
+      "mean_precision": 0.6626959247648903,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 16,
+      "family": "XGB",
+      "mean_F1": 0.6183459341910046,
+      "mean_precision": 0.6423918456271397,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 17,
+      "family": "XGB",
+      "mean_F1": 0.6164347506163018,
+      "mean_precision": 0.650047580413434,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 18,
+      "family": "XGB",
+      "mean_F1": 0.6134548293236819,
+      "mean_precision": 0.6609800362976406,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 19,
+      "family": "XGB",
+      "mean_F1": 0.6154165429165429,
+      "mean_precision": 0.6740749678249678,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 20,
+      "family": "XGB",
+      "mean_F1": 0.6078041102153989,
+      "mean_precision": 0.6567833671492209,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 21,
+      "family": "XGB",
+      "mean_F1": 0.6123648501730693,
+      "mean_precision": 0.6810107766629505,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 22,
+      "family": "XGB",
+      "mean_F1": 0.5981175813433877,
+      "mean_precision": 0.6736969870762974,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 23,
+      "family": "XGB",
+      "mean_F1": 0.6083820483314154,
+      "mean_precision": 0.6435392976535755,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 24,
+      "family": "XGB",
+      "mean_F1": 0.6394255666509671,
+      "mean_precision": 0.6887896825396825,
+      "selected": false
+    },
+    {
+      "cut": "83-17",
+      "draw": 25,
+      "family": "XGB",
+      "mean_F1": 0.6231274812301504,
+      "mean_precision": 0.6644444444444445,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 1,
+      "family": "RF",
+      "mean_F1": 0.6092600732600733,
+      "mean_precision": 0.6819213250517598,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 2,
+      "family": "RF",
+      "mean_F1": 0.6060800627943486,
+      "mean_precision": 0.6725672877846791,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 3,
+      "family": "RF",
+      "mean_F1": 0.6229945715660001,
+      "mean_precision": 0.6998229392091284,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 4,
+      "family": "RF",
+      "mean_F1": 0.6021531254011039,
+      "mean_precision": 0.6646926406926407,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 5,
+      "family": "RF",
+      "mean_F1": 0.6141057038199895,
+      "mean_precision": 0.6710144927536232,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 6,
+      "family": "RF",
+      "mean_F1": 0.5930299746506962,
+      "mean_precision": 0.7032996814286355,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 7,
+      "family": "RF",
+      "mean_F1": 0.5887231967885969,
+      "mean_precision": 0.6558821295663402,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 8,
+      "family": "RF",
+      "mean_F1": 0.6221604049086515,
+      "mean_precision": 0.6810144927536232,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 9,
+      "family": "RF",
+      "mean_F1": 0.5941750179973548,
+      "mean_precision": 0.6824560750865772,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 10,
+      "family": "RF",
+      "mean_F1": 0.6197182842189101,
+      "mean_precision": 0.7129667519181585,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 11,
+      "family": "RF",
+      "mean_F1": 0.5778815874175758,
+      "mean_precision": 0.6382775119617226,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 12,
+      "family": "RF",
+      "mean_F1": 0.593939393939394,
+      "mean_precision": 0.7570868347338935,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 13,
+      "family": "RF",
+      "mean_F1": 0.6148789697697261,
+      "mean_precision": 0.6998837479655893,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 14,
+      "family": "RF",
+      "mean_F1": 0.6141057038199895,
+      "mean_precision": 0.6710144927536232,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 15,
+      "family": "RF",
+      "mean_F1": 0.5796690856313498,
+      "mean_precision": 0.6317018633540373,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 16,
+      "family": "RF",
+      "mean_F1": 0.6136436058700209,
+      "mean_precision": 0.6746328502415458,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 17,
+      "family": "RF",
+      "mean_F1": 0.5777777777777777,
+      "mean_precision": 0.638003663003663,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 18,
+      "family": "RF",
+      "mean_F1": 0.608946677604594,
+      "mean_precision": 0.6822752533507683,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 19,
+      "family": "RF",
+      "mean_F1": 0.6207108565193671,
+      "mean_precision": 0.6990165631469978,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 20,
+      "family": "RF",
+      "mean_F1": 0.5916890849227936,
+      "mean_precision": 0.640148720844373,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 21,
+      "family": "RF",
+      "mean_F1": 0.6053574387917595,
+      "mean_precision": 0.6733064281256501,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 22,
+      "family": "RF",
+      "mean_F1": 0.623220062814367,
+      "mean_precision": 0.6842857142857144,
+      "selected": true
+    },
+    {
+      "cut": "67-33",
+      "draw": 23,
+      "family": "RF",
+      "mean_F1": 0.616704099821747,
+      "mean_precision": 0.7048715138229203,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 24,
+      "family": "RF",
+      "mean_F1": 0.594076146076146,
+      "mean_precision": 0.6951061584053911,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 25,
+      "family": "RF",
+      "mean_F1": 0.6049767779390421,
+      "mean_precision": 0.6506832298136647,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 1,
+      "family": "XGB",
+      "mean_F1": 0.567796971420147,
+      "mean_precision": 0.6046999227658897,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 2,
+      "family": "XGB",
+      "mean_F1": 0.5933697790678923,
+      "mean_precision": 0.6340483091787441,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 3,
+      "family": "XGB",
+      "mean_F1": 0.6093201644294081,
+      "mean_precision": 0.6429183135704875,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 4,
+      "family": "XGB",
+      "mean_F1": 0.6142168608334022,
+      "mean_precision": 0.64437513061651,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 5,
+      "family": "XGB",
+      "mean_F1": 0.6109536921151439,
+      "mean_precision": 0.675098814229249,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 6,
+      "family": "XGB",
+      "mean_F1": 0.6336881479207499,
+      "mean_precision": 0.7128260869565217,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 7,
+      "family": "XGB",
+      "mean_F1": 0.6206522911051213,
+      "mean_precision": 0.6489488772097467,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 8,
+      "family": "XGB",
+      "mean_F1": 0.5996644936983919,
+      "mean_precision": 0.6150262449420452,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 9,
+      "family": "XGB",
+      "mean_F1": 0.5845324242904708,
+      "mean_precision": 0.6135809842331581,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 10,
+      "family": "XGB",
+      "mean_F1": 0.6014890071493845,
+      "mean_precision": 0.6238205128205129,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 11,
+      "family": "XGB",
+      "mean_F1": 0.6074932126696833,
+      "mean_precision": 0.6458260869565218,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 12,
+      "family": "XGB",
+      "mean_F1": 0.6222960530124,
+      "mean_precision": 0.6613408330799635,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 13,
+      "family": "XGB",
+      "mean_F1": 0.6321930574601382,
+      "mean_precision": 0.7435996408132631,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 14,
+      "family": "XGB",
+      "mean_F1": 0.597731664470795,
+      "mean_precision": 0.7284819892869429,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 15,
+      "family": "XGB",
+      "mean_F1": 0.6118097081387661,
+      "mean_precision": 0.6391991176129108,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 16,
+      "family": "XGB",
+      "mean_F1": 0.5979389129389128,
+      "mean_precision": 0.6116402116402117,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 17,
+      "family": "XGB",
+      "mean_F1": 0.6256662316595724,
+      "mean_precision": 0.6505934065934066,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 18,
+      "family": "XGB",
+      "mean_F1": 0.6040840336134453,
+      "mean_precision": 0.6493788819875776,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 19,
+      "family": "XGB",
+      "mean_F1": 0.6018558372844087,
+      "mean_precision": 0.6444590835895184,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 20,
+      "family": "XGB",
+      "mean_F1": 0.6148759948423813,
+      "mean_precision": 0.6542039683344031,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 21,
+      "family": "XGB",
+      "mean_F1": 0.5880499325236167,
+      "mean_precision": 0.6232081816234739,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 22,
+      "family": "XGB",
+      "mean_F1": 0.6187243046368195,
+      "mean_precision": 0.7065311004784689,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 23,
+      "family": "XGB",
+      "mean_F1": 0.5969475040799301,
+      "mean_precision": 0.6074139194139194,
+      "selected": false
+    },
+    {
+      "cut": "67-33",
+      "draw": 24,
+      "family": "XGB",
+      "mean_F1": 0.6378127292083213,
+      "mean_precision": 0.6781871107958064,
+      "selected": true
+    },
+    {
+      "cut": "67-33",
+      "draw": 25,
+      "family": "XGB",
+      "mean_F1": 0.6100863350485991,
+      "mean_precision": 0.6539026915113871,
+      "selected": false
+    }
+  ],
+  "settings": {
+    "age_inclusive_range": [
+      18,
+      100
+    ],
+    "class_weights": false,
+    "classification_threshold": 0.5,
+    "curve_fraction": 0.2,
+    "cv_folds": 5,
+    "cv_method": "StratifiedGroupKFold",
+    "feature_order": [
+      "pregnancies",
+      "glucose",
+      "pressure",
+      "skin",
+      "insulin",
+      "bmi",
+      "pedigree",
+      "age",
+      "pregnancies_isna",
+      "glucose_isna",
+      "pressure_isna",
+      "skin_isna",
+      "insulin_isna",
+      "bmi_isna",
+      "pedigree_isna",
+      "age_isna"
+    ],
+    "figure_dpi": 300,
+    "final_selection": [
+      "curve F1",
+      "curve precision"
+    ],
+    "flags_before_imputation": true,
+    "grouping": "Identical original raw records",
+    "imputation": "median",
+    "n_jobs": 1,
+    "sample_weights": false,
+    "scaling": "MinMaxScaler",
+    "search_draws": 25,
+    "search_primary_metric": "F1",
+    "search_secondary_metric": "precision",
+    "seed": 701,
+    "shuffle": true,
+    "xgboost_eval_metric": "logloss",
+    "xgboost_nthread": 1,
+    "zero_mask_features": [
+      "insulin",
+      "bmi",
+      "glucose",
+      "pressure",
+      "skin"
+    ]
+  },
+  "sha256": "2ebd4e0a537735aef28b16509c9d0a053b90ffafb55f7833e9a26f9a95009b94",
+  "splits": {
+    "67-33": {
+      "curve": {
+        "groups": 103,
+        "positives": 38,
+        "rows": 105
+      },
+      "fit": {
+        "groups": 411,
+        "positives": 136,
+        "rows": 416
+      },
+      "test": {
+        "groups": 254,
+        "positives": 97,
+        "rows": 255
+      },
+      "train": {
+        "groups": 514,
+        "positives": 174,
+        "rows": 521
+      }
+    },
+    "83-17": {
+      "curve": {
+        "groups": 128,
+        "positives": 40,
+        "rows": 129
+      },
+      "fit": {
+        "groups": 509,
+        "positives": 186,
+        "rows": 516
+      },
+      "test": {
+        "groups": 131,
+        "positives": 45,
+        "rows": 131
+      },
+      "train": {
+        "groups": 637,
+        "positives": 226,
+        "rows": 645
+      }
+    }
+  },
+  "test_scores": [
+    {
+      "F1": 0.6444444444444445,
+      "FN": 16,
+      "FP": 16,
+      "MCC": 0.45839793281653746,
+      "ROC_AUC": 0.801937984496124,
+      "TN": 70,
+      "TP": 29,
+      "accuracy": 0.7557251908396947,
+      "average_precision": 0.6556489945136391,
+      "balanced_accuracy": 0.7291989664082688,
+      "cut": "83-17",
+      "family": "RF",
+      "log_loss": 0.512163586481266,
+      "precision": 0.6444444444444445,
+      "recall": 0.6444444444444445,
+      "specificity": 0.813953488372093,
+      "variant": "plain"
+    },
+    {
+      "F1": 0.627906976744186,
+      "FN": 18,
+      "FP": 14,
+      "MCC": 0.44774597773576846,
+      "ROC_AUC": 0.8260981912144703,
+      "TN": 72,
+      "TP": 27,
+      "accuracy": 0.7557251908396947,
+      "average_precision": 0.659482198128555,
+      "balanced_accuracy": 0.7186046511627907,
+      "cut": "83-17",
+      "family": "RF",
+      "log_loss": 0.48931887752048636,
+      "precision": 0.6585365853658537,
+      "recall": 0.6,
+      "specificity": 0.8372093023255814,
+      "variant": "tuned"
+    },
+    {
+      "F1": 0.6382978723404256,
+      "FN": 15,
+      "FP": 19,
+      "MCC": 0.43745023149683837,
+      "ROC_AUC": 0.7723514211886304,
+      "TN": 67,
+      "TP": 30,
+      "accuracy": 0.7404580152671756,
+      "average_precision": 0.6198215866050403,
+      "balanced_accuracy": 0.7228682170542635,
+      "cut": "83-17",
+      "family": "XGB",
+      "log_loss": 0.8659445264591793,
+      "precision": 0.6122448979591837,
+      "recall": 0.6666666666666666,
+      "specificity": 0.7790697674418605,
+      "variant": "plain"
+    },
+    {
+      "F1": 0.6373626373626373,
+      "FN": 16,
+      "FP": 17,
+      "MCC": 0.44447888239992817,
+      "ROC_AUC": 0.834625322997416,
+      "TN": 69,
+      "TP": 29,
+      "accuracy": 0.7480916030534351,
+      "average_precision": 0.6976795805650223,
+      "balanced_accuracy": 0.7233850129198967,
+      "cut": "83-17",
+      "family": "XGB",
+      "log_loss": 0.4928524642203032,
+      "precision": 0.6304347826086957,
+      "recall": 0.6444444444444445,
+      "specificity": 0.8023255813953488,
+      "variant": "tuned"
+    },
+    {
+      "F1": 0.6333333333333333,
+      "FN": 40,
+      "FP": 26,
+      "MCC": 0.4383543553501574,
+      "ROC_AUC": 0.8144656139892993,
+      "TN": 132,
+      "TP": 57,
+      "accuracy": 0.7411764705882353,
+      "average_precision": 0.6985747232890307,
+      "balanced_accuracy": 0.7115359519770326,
+      "cut": "67-33",
+      "family": "RF",
+      "log_loss": 0.5123339046176015,
+      "precision": 0.6867469879518072,
+      "recall": 0.5876288659793815,
+      "specificity": 0.8354430379746836,
+      "variant": "plain"
+    },
+    {
+      "F1": 0.6214689265536724,
+      "FN": 42,
+      "FP": 25,
+      "MCC": 0.4277033450614402,
+      "ROC_AUC": 0.8195223802688241,
+      "TN": 133,
+      "TP": 55,
+      "accuracy": 0.7372549019607844,
+      "average_precision": 0.7173215804458732,
+      "balanced_accuracy": 0.7043912305885424,
+      "cut": "67-33",
+      "family": "RF",
+      "log_loss": 0.5031735268687368,
+      "precision": 0.6875,
+      "recall": 0.5670103092783505,
+      "specificity": 0.8417721518987342,
+      "variant": "tuned"
+    },
+    {
+      "F1": 0.6338797814207651,
+      "FN": 39,
+      "FP": 28,
+      "MCC": 0.43203411360953153,
+      "ROC_AUC": 0.796359128278742,
+      "TN": 130,
+      "TP": 58,
+      "accuracy": 0.7372549019607844,
+      "average_precision": 0.6775592389637106,
+      "balanced_accuracy": 0.7103614772282396,
+      "cut": "67-33",
+      "family": "XGB",
+      "log_loss": 0.7779658878624588,
+      "precision": 0.6744186046511628,
+      "recall": 0.5979381443298969,
+      "specificity": 0.8227848101265823,
+      "variant": "plain"
+    },
+    {
+      "F1": 0.6440677966101694,
+      "FN": 40,
+      "FP": 23,
+      "MCC": 0.4625203771414617,
+      "ROC_AUC": 0.8132585149419287,
+      "TN": 135,
+      "TP": 57,
+      "accuracy": 0.7529411764705882,
+      "average_precision": 0.6839447719560084,
+      "balanced_accuracy": 0.7210296228631085,
+      "cut": "67-33",
+      "family": "XGB",
+      "log_loss": 0.5185882649596496,
+      "precision": 0.7125,
+      "recall": 0.5876288659793815,
+      "specificity": 0.8544303797468354,
+      "variant": "tuned"
+    }
+  ],
+  "winner": {
+    "curve_F1": 0.6511627906976745,
+    "curve_precision": 0.6086956521739131,
+    "cut": "83-17",
+    "family": "RF",
+    "variant": "plain"
+  }
+}

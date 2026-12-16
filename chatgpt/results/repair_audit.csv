@@ -1,0 +1,9 @@
+feature,numeric,empty,placeholder,quoted,unit,comma,word_zero,text_number,format_repairs,additional_masks,final_missing,missing_percent
+pregnancies,708,0,25,43,0,0,0,0,43,0,25,3.222
+glucose,676,0,34,0,66,0,0,0,66,5,39,5.026
+pressure,679,0,30,0,67,0,0,0,67,33,63,8.119
+skin,776,0,0,0,0,0,0,0,0,230,230,29.639
+insulin,713,0,47,0,0,0,16,0,16,369,416,53.608
+bmi,670,0,21,0,58,27,0,0,85,10,31,3.995
+pedigree,657,0,0,37,0,82,0,0,119,0,0,0.0
+age,776,0,0,0,0,0,0,0,0,2,2,0.258
